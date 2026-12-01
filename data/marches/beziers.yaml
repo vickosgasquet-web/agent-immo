@@ -1,0 +1,401 @@
+ville: Béziers
+code_insee: '34032'
+departement: '34'
+role: rendement (priorité 1)
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    34032
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    2021:
+      n: 912
+      mediane_eur_m2: 1361
+      q1_eur_m2: 1012
+      q3_eur_m2: 1830
+      mediane_prix: 78500
+      mediane_surface: 60.0
+    2022:
+      n: 972
+      mediane_eur_m2: 1548
+      q1_eur_m2: 1160
+      q3_eur_m2: 2000
+      mediane_prix: 86922
+      mediane_surface: 57.0
+    2023:
+      n: 815
+      mediane_eur_m2: 1571
+      q1_eur_m2: 1219
+      q3_eur_m2: 2115
+      mediane_prix: 90000
+      mediane_surface: 57.0
+    2024:
+      n: 769
+      mediane_eur_m2: 1619
+      q1_eur_m2: 1207
+      q3_eur_m2: 2152
+      mediane_prix: 90000
+      mediane_surface: 56.0
+    2025:
+      n: 908
+      mediane_eur_m2: 1673
+      q1_eur_m2: 1250
+      q3_eur_m2: 2172
+      mediane_prix: 91313
+      mediane_surface: 56.0
+  evolution_mediane:
+    1_an: 0.033
+    3_ans: 0.081
+    4_ans: 0.229
+  par_typologie_2024_2025:
+    T1:
+      n: 154
+      mediane_eur_m2: 1789
+      q1_eur_m2: 1474
+      q3_eur_m2: 2476
+      mediane_prix: 48000
+      mediane_surface: 27.0
+    T2:
+      n: 547
+      mediane_eur_m2: 1884
+      q1_eur_m2: 1364
+      q3_eur_m2: 2281
+      mediane_prix: 80000
+      mediane_surface: 42.0
+    T3:
+      n: 618
+      mediane_eur_m2: 1607
+      q1_eur_m2: 1215
+      q3_eur_m2: 2167
+      mediane_prix: 103000
+      mediane_surface: 62.0
+    T4+:
+      n: 358
+      mediane_eur_m2: 1385
+      q1_eur_m2: 1062
+      q3_eur_m2: 1788
+      mediane_prix: 120000
+      mediane_surface: 85.0
+  par_typologie_2021_2022:
+    T1:
+      n: 175
+      mediane_eur_m2: 1585
+      q1_eur_m2: 1205
+      q3_eur_m2: 1999
+      mediane_prix: 43500
+      mediane_surface: 28.0
+    T2:
+      n: 581
+      mediane_eur_m2: 1688
+      q1_eur_m2: 1225
+      q3_eur_m2: 2122
+      mediane_prix: 70550
+      mediane_surface: 42.0
+    T3:
+      n: 676
+      mediane_eur_m2: 1428
+      q1_eur_m2: 1067
+      q3_eur_m2: 1934
+      mediane_prix: 90000
+      mediane_surface: 62.0
+    T4+:
+      n: 452
+      mediane_eur_m2: 1222
+      q1_eur_m2: 990
+      q3_eur_m2: 1554
+      mediane_prix: 108000
+      mediane_surface: 87.0
+  par_distance_au_centre_2024_2025:
+    centre:
+    - 43.3415
+    - 3.215
+    zones:
+      hypercentre (< 600 m):
+        tous:
+          n: 543
+          mediane_eur_m2: 1414
+          q1_eur_m2: 1059
+          q3_eur_m2: 1898
+          mediane_prix: 82000
+          mediane_surface: 58.0
+        T1:
+          n: 59
+          mediane_eur_m2: 1667
+          q1_eur_m2: 1320
+          q3_eur_m2: 2154
+          mediane_prix: 44102
+          mediane_surface: 28.0
+        T2:
+          n: 163
+          mediane_eur_m2: 1458
+          q1_eur_m2: 1128
+          q3_eur_m2: 1940
+          mediane_prix: 62000
+          mediane_surface: 45.0
+        T3:
+          n: 206
+          mediane_eur_m2: 1316
+          q1_eur_m2: 1022
+          q3_eur_m2: 1782
+          mediane_prix: 88525
+          mediane_surface: 65.0
+      péricentre (600 m – 1,5 km):
+        tous:
+          n: 598
+          mediane_eur_m2: 1633
+          q1_eur_m2: 1250
+          q3_eur_m2: 2123
+          mediane_prix: 88000
+          mediane_surface: 56.0
+        T1:
+          n: 66
+          mediane_eur_m2: 1915
+          q1_eur_m2: 1479
+          q3_eur_m2: 2675
+          mediane_prix: 47000
+          mediane_surface: 25.0
+        T2:
+          n: 194
+          mediane_eur_m2: 1765
+          q1_eur_m2: 1259
+          q3_eur_m2: 2145
+          mediane_prix: 72000
+          mediane_surface: 42.5
+        T3:
+          n: 210
+          mediane_eur_m2: 1563
+          q1_eur_m2: 1218
+          q3_eur_m2: 2047
+          mediane_prix: 100000
+          mediane_surface: 63.0
+      périphérie (> 1,5 km):
+        tous:
+          n: 536
+          mediane_eur_m2: 1952
+          q1_eur_m2: 1489
+          q3_eur_m2: 2429
+          mediane_prix: 101100
+          mediane_surface: 56.0
+        T1:
+          n: 29
+          mediane_eur_m2: 1912
+          q1_eur_m2: 1564
+          q3_eur_m2: 2366
+          mediane_prix: 61000
+          mediane_surface: 35.0
+        T2:
+          n: 190
+          mediane_eur_m2: 2172
+          q1_eur_m2: 1903
+          q3_eur_m2: 2550
+          mediane_prix: 89500
+          mediane_surface: 41.0
+        T3:
+          n: 202
+          mediane_eur_m2: 2054
+          q1_eur_m2: 1518
+          q3_eur_m2: 2543
+          mediane_prix: 120170
+          mediane_surface: 60.0
+    centre_libelle: Allées Paul Riquet (coordonnées approximatives)
+prix_annonces_et_tendance_secondaires:
+  pap_prix_moyen_eur_m2:
+    valeur: 1956
+    evolution_1_an: 0.028
+    evolution_5_ans: 0.173
+    prevision_2026: +2 à +3 %
+    quartier_le_plus_cher: Rive Droite (2 906 €/m²)
+    source: pap.fr a31524 (via recherche web, page non lue directement)
+    date_consultation: '2026-12-01'
+  pap_prix_m2_au_2026_07_01:
+    valeur: 1948
+    source: pap.fr/vendeur/prix-m2/beziers-34500-g20599 (via recherche web)
+  realadvisor_2026_06:
+    valeur: 2284
+    source: realadvisor.fr (via recherche web)
+  remarque: 'Prix d''annonces / estimations, tous biens confondus : plus hauts que
+    la médiane DVF appartements. Référence de notation = DVF.'
+loyers:
+  carte_des_loyers_2025:
+    appartements_tous_types_eur_m2_cc: 11.16
+    intervalle_95:
+    - 8.81
+    - 14.13
+    nb_annonces: 18488
+    nature: loyer d'annonce prédit, charges comprises, location NUE, T3 2025
+    source: Carte des loyers 2025 (DHUP / ministère), chiffre relayé par recherche
+      web — CSV data.gouv non téléchargeable depuis la session
+    date_consultation: '2026-12-01'
+    confiance: moyenne
+  annonces_etudiantes_location_etudiant_fr:
+    moyenne_studio: 435
+    moyenne_T2: 515
+    exemples_meubles:
+    - studio 22 m² 375 €
+    - studio 26 m² 450 €
+    - T2 40 m² 600 €
+    - T2 62 m² 720 € CC
+    remarque: annonces non datées, CC/HC souvent non précisé
+    source: location-etudiant.fr (via recherche web)
+    confiance: faible
+  encadrement:
+    concerne: false
+    remarque: Béziers hors dispositif d'encadrement (à revérifier à chaque rafraîchissement)
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 13.0
+      central: 15.0
+      haut: 17.0
+    T2:
+      bas: 10.5
+      central: 12.0
+      haut: 13.5
+    T3:
+      bas: 9.0
+      central: 10.0
+      haut: 11.5
+    nature: 'HYPOTHÈSE (confiance faible) : carte des loyers nue CC ajustée (+ meublé
+      ~10-15 %, − charges ~1 €/m², petites surfaces plus chères), recoupée avec annonces
+      étudiantes'
+    a_remplacer_par: 3 comparables meublés récents par typologie (étape 4-5)
+insee:
+  source: INSEE, Dossier complet commune 34032 (RP 2023), insee.fr/fr/statistiques/2011101?geo=COM-34032
+  date_consultation: '2026-12-01'
+  population:
+    '2012': 72970
+    '2017': 77177
+    '2023': 81545
+  logements_vacants_pct:
+    '2012': 17.4
+    '2017': 16.6
+    '2023': 15.6
+  logements_vacants_nb_2023: 7614
+  locataires_pct_rp_2023: 58.1
+  dont_hlm_pct_2023: 16.2
+  anciennete_emmenagement_locataires_ans: 6.8
+  rp_1_piece_pct_2023: 4.8
+  rp_2_pieces_pct_2023: 17.0
+  chauffage_electrique_pct_rp_2023: 54.0
+  chomage_15_64_pct:
+    '2017': 23.4
+    '2023': 22.0
+  chomage_15_24_pct_2023: 36.5
+  niveau_vie_median_2023_eur: 18390
+  taux_pauvrete_2023_pct: 38.8
+  etudiants_15_64_pct_2023: 9.7
+  scolarises_18_24_2023: 2557
+  creations_entreprises_2025: 1798
+enseignement_superieur:
+  IUT_Beziers_etudiants:
+    valeur: 600
+    source: umontpellier.fr / onisep (via recherche web)
+    confiance: moyenne
+  polytech_genie_industriel: ouverture septembre 2026 (umontpellier.fr)
+  campus_quai_port_neuf:
+    capacite_etudiants: 500
+    source: banquedesterritoires.fr (via recherche web)
+fiscalite_locale:
+  taux_tfpb_communal: 0.4799
+  inchange_depuis: 2014
+  source: Ville de Béziers, délibération vote des taux 2025 (ville-beziers.fr)
+  taux_global_estime:
+    valeur: 0.5172
+    detail: 47,99 commune + 2,58 interco + 1,15 taxes spéciales — SECONDAIRE, à vérifier
+      sur un avis
+    confiance: faible
+  dmto_herault:
+    taux_departemental: 0.05
+    depuis: 2025-04 (ou 05)
+    jusqu_au: '2028-03-31'
+    source: legifiscal.fr, banquedesterritoires.fr (via recherche web)
+    impact: frais d'acquisition ~8 % confirmés comme hypothèse prudente
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1), consultée 2026-12-01
+  risques_commune:
+  - Inondation (crue torrentielle / montée rapide)
+  - Mouvements de terrain (cavités, éboulements, glissements, tassements)
+  - Séisme
+  - Feu de forêt
+  - Radon
+  - Risque industriel
+  - Rupture de barrage
+  pprn:
+    id: 34DDTM20110007
+    nom: PPRN Multi - Orb
+    modification: '2025-04-14'
+  atlas_zones_inondables:
+  - Orb-Jaur
+  - Libron
+  - +1 autre
+  sismicite: zone 2 - faible
+  radon: classe 1 (faible)
+  argiles_centre: exposition moyenne (point Allées Paul Riquet)
+  catnat:
+    total: 26
+    inondations: 19
+    secheresse: 5
+    dernieres:
+    - 2019-10 inondation
+    - 2021-07 sécheresse
+    - 2023-01 sécheresse
+  consigne: Vérifier le zonage PPRI à l'ADRESSE de chaque annonce (zone rouge = éliminatoire,
+    bleue = −5).
+qpv:
+  liste:
+  - Centre Ville (≈ 19 016 hab. en 2020)
+  - Iranget Grangette (≈ 3 871 hab.)
+  - Devèze (≈ 3 225 hab.)
+  source: INSEE Flash Occitanie déc. 2024 (insee.fr/fr/statistiques/8302476), contours
+    révisés au 01/01/2024
+  consigne: 'Le QPV Centre Ville couvre une grande partie du cœur de ville : vérifier
+    chaque adresse sur sig.ville.gouv.fr (pénalité −5).'
+projets:
+- nom: Pôle d'échanges multimodal de la gare
+  montant: 48,4 M€
+  livraison_prevue: fin 2025 (à confirmer)
+  source: préfecture Occitanie, CP 17/07/2024
+- nom: Campus Quai Port-Neuf (~500 étudiants)
+  source: Banque des Territoires
+- nom: Formation ingénieurs Polytech génie industriel
+  date: septembre 2026
+  source: umontpellier.fr
+- nom: Nouveau PLU de l'agglomération
+  date: lancé juillet 2025
+  source: ville-beziers.fr
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T1 hypercentre (médiane DVF)
+  typo: T1
+  surface: 28
+  prix: 44102
+  vacance: 1.5
+- nom: T2 hypercentre (médiane DVF)
+  typo: T2
+  surface: 45
+  prix: 62000
+- nom: T2 hypercentre (1er quartile DVF)
+  typo: T2
+  surface: 45
+  prix: 50760
+- nom: T2 péricentre (médiane DVF)
+  typo: T2
+  surface: 42.5
+  prix: 72000
+- nom: T2 périphérie (médiane DVF)
+  typo: T2
+  surface: 41
+  prix: 89500
+- nom: T3 hypercentre (médiane DVF)
+  typo: T3
+  surface: 65
+  prix: 88525
+- nom: T3 hypercentre (1er quartile DVF)
+  typo: T3
+  surface: 65
+  prix: 66430
