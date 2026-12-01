@@ -40,7 +40,8 @@ Béziers (priorité 1, rendement) · Lunel, Nîmes (intermédiaire) · Montpelli
 - Mensualité constante ; assurance sur capital initial.
 - Loyers HC. Grille €/m² de la fiche marché ; au-delà de la surface courante (T1 30, T2 50, T3 70, T4+ 90 m²),
   les m² comptent pour moitié ; T4+ = grille T3 × 0,9 (correctif du 2026-12-01 après faux positif).
-  Surface incohérente avec le nb de pièces → drapeau rouge. Loyer retenu = milieu entre fourchette basse et centrale ; à Montpellier,
+  Surface incohérente avec le nb de pièces → drapeau rouge. **Bien vendu loué : loyer du bail en cours prioritaire**
+  (location nue par défaut → micro-foncier/foncier réel, sans mobilier ; correctif du 2026-12-01). Loyer retenu = milieu entre fourchette basse et centrale ; à Montpellier,
   min(loyer de marché, loyer de référence majoré).
 - Charges propriétaire : copro non récupérable (60 % si non détaillé), copro récupérable pendant la
   vacance, taxe foncière, PNO 12 €/mois, entretien 5 % des loyers encaissés, CFE 300 € (meublé),

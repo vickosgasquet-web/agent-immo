@@ -1,20 +1,20 @@
 # Appartement 3 pièces loué – Saint-Nazaire (30200) — Saint-Nazaire
 
-> **Poubelle** · Note **12/100** · Cash-flow après impôt **-63 €/mois** (LMNP réel) · Analyse du 2026-12-01
+> **À surveiller** · Note **26/100** · Cash-flow après impôt **-7 €/mois** (foncier_reel) · Analyse du 2026-12-01
 > Annonce : https://www.superimmo.com/annonces/achat-appartement-48m-saint-nazaire-30200-x10tcge · id `saint-nazaire-20261201-001`
 
 ## Résumé
 
 1. 3 pièce(s), 48 m², 50 000 € (1 042 €/m²), DPE C, quartier inconnu.
-2. Loyer retenu 490 €/mois → rendement brut 11,76 %, cash-flow -63 €/mois après impôt.
-3. Verdict : **Poubelle** — Cash-flow -63 €/mois après impôt (< −50 €/mois).
+2. Loyer retenu 550 €/mois → rendement brut 13,20 %, cash-flow -7 €/mois après impôt.
+3. Verdict : **À surveiller** — À négocier : cash-flow ≥ 0 si achat ≤ 48 588 € (-3% vs affiché) ; note 26/100 ; infos manquantes : charges de copropriété, taxe foncière.
 
 ## Note détaillée
 
 | Critère | Points |
 |---|---:|
-| Cash-flow | 0.0 |
-| Stress | 0.0 |
+| Cash-flow | 10.4 |
+| Stress | 4.0 |
 | Prix vs DVF | 0.0 |
 | Demande locative | 3.0 |
 | DPE et travaux | 6.0 |
@@ -22,7 +22,7 @@
 | Copropriété | 0.0 |
 | Liquidité | 3.0 |
 | Pénalités | 0.0 |
-| **Total** | **12.0 / 100** |
+| **Total** | **26.4 / 100** |
 
 ## Faits (annonce et sources)
 
@@ -63,10 +63,9 @@
 
 ## Hypothèses
 
-- Loyer meublé HC : bas 480 € / central 500 € / haut 520 € → **retenu 490 €** (estimation : loyer en place 550 € CC moins 30 à 70 € de charges supposées, confiance faible).
-  - comparable : loyer en place 550 € charges comprises (annonce)
+- Loyer meublé HC : bas 550 € / central 550 € / haut 550 € → **retenu 550 €** (loyer du bail en cours indiqué dans l'annonce (location nue)).
 - Travaux : bas 0 € / **probable 3 000 €** / haut 8 000 € — confiance faible (estimation par défaut : photos/descriptif non encore analysés).
-- Copro retenue : 1 440 €/an (**hypothèse 30 €/m²**) ; taxe foncière retenue : 735 €/an (**hypothèse 1,5 mois de loyer**).
+- Copro retenue : 1 440 €/an (**hypothèse 30 €/m²**) ; taxe foncière retenue : 825 €/an (**hypothèse 1,5 mois de loyer**).
 
 ## Analyse financière
 
@@ -77,11 +76,11 @@
 | Prix d'achat | 50 000 € |
 | Frais de notaire (8,00 %) | 4 000 € |
 | Travaux (probable) | 3 000 € |
-| Mobilier | 7 500 € |
+| Mobilier | 0 € |
 | Frais de dossier | 1 000 € |
 | Garantie (1,20 % de l'emprunt) | 619 € |
-| **Coût total** | **66 119 €** |
-| Apport alloué | 14 500 € |
+| **Coût total** | **58 619 €** |
+| Apport alloué | 7 000 € |
 | **Emprunt** (25 ans, 3,90 %) | **51 619 €** |
 | Mensualité crédit | 269,62 € |
 | Assurance (0,30 %/an) | 12,90 € |
@@ -89,54 +88,53 @@
 
 #### Loyers
 
-- Loyer HC retenu : 490 €/mois → 5 880 €/an théorique
-- Vacance : 1 mois/an → **5 390 €/an encaissés**
-- Rendement brut (loyer × 12 / prix) : **11,76 %**
+- Loyer HC retenu : 550 €/mois → 6 600 €/an théorique
+- Vacance : 1 mois/an → **6 050 €/an encaissés**
+- Rendement brut (loyer × 12 / prix) : **13,20 %**
 
 #### Charges annuelles du propriétaire et cash-flow
 
-| Poste | Micro-BIC | LMNP réel |
+| Poste | Micro-foncier | Foncier réel |
 |---|---:|---:|
 | Copro non récupérable | 864 € | 864 € |
 | Copro récupérable payée pendant la vacance | 48 € | 48 € |
-| Taxe foncière | 735 € | 735 € |
+| Taxe foncière | 825 € | 825 € |
 | Assurance PNO | 144 € | 144 € |
-| Entretien (5 % loyers encaissés) | 270 € | 270 € |
-| CFE | 300 € | 300 € |
-| Expert-comptable (réel) | 0 € | 400 € |
-| **Total charges** | **2 360 €** | **2 760 €** |
+| Entretien (5 % loyers encaissés) | 302 € | 302 € |
+| **Total charges** | **2 184 €** | **2 184 €** |
 | Crédit + assurance (an) | 3 390 € | 3 390 € |
-| **Cash-flow avant impôt /mois** | **-30,07 €** | **-63,40 €** |
-| Impôt + PS année 1 | 876 € | 0 € |
-| Impôt + PS moyen (10 ans) | 876 € | 0 € |
-| **Cash-flow après impôt /mois** | **-103,06 €** | **-63,40 €** |
-| Rendement net (avant impôt / coût total) | 4,58 % | 3,98 % |
-| Rendement net-net | 3,26 % | 3,98 % |
+| **Cash-flow avant impôt /mois** | **39,68 €** | **39,68 €** |
+| Impôt + PS année 1 | 1 194 € | 485 € |
+| Impôt + PS moyen (10 ans) | 1 194 € | 555 € |
+| **Cash-flow après impôt /mois** | **-59,84 €** | **-6,57 €** |
+| Rendement net (avant impôt / coût total) | 6,60 % | 6,60 % |
+| Rendement net-net | 4,56 % | 5,65 % |
 
-Meilleur régime : **LMNP réel** → cash-flow après impôt **-63,40 €/mois**.
+Meilleur régime : **Foncier réel** → cash-flow après impôt **-6,57 €/mois**.
 
-**Prix d'achat maximal pour un cash-flow ≥ 0** (tout le reste inchangé) : **38 552 €** (-22,90 % vs prix affiché) — rendement brut correspondant 15,25 %.
+**Prix d'achat maximal pour un cash-flow ≥ 0** (tout le reste inchangé) : **48 588 €** (-2,82 % vs prix affiché) — rendement brut correspondant 13,58 %.
 
 #### Tests de résistance (chacun seul, meilleur régime, après impôt)
 
 | Test | Cash-flow /mois | Tient (≥ 0) ? |
 |---|---:|:---:|
-| Taux +1 pt | -92,54 € | ❌ |
-| Loyer -10 % | -106,07 € | ❌ |
-| Vacance 2 mois/an | -106,20 € | ❌ |
-| Travaux niveau haut | -91,10 € | ❌ |
+| Taux +1 pt | -24,37 € | ❌ |
+| Loyer -10 % | -40,96 € | ❌ |
+| Vacance 2 mois/an | -40,71 € | ❌ |
+| Travaux niveau haut | -29,90 € | ❌ |
 
 #### Impact sur la capacité d'emprunt
 
-- Capacité pour ce bien (loyer pondéré à 70,00 %) : 146 630 € → emprunt ✅ dans la limite
-- Taux d'endettement après achat : **12,32 %** (max 35,00 %)
-- Capacité restante pour un 2ᵉ bien (hors loyer de ce 2ᵉ bien) : 95 010 €
-- Apport restant après achat (hors réserve de 10 000 €) : 10 500 €
+- Capacité pour ce bien (loyer pondéré à 70,00 %) : 149 316 € → emprunt ✅ dans la limite
+- Taux d'endettement après achat : **12,10 %** (max 35,00 %)
+- Capacité restante pour un 2ᵉ bien (hors loyer de ce 2ᵉ bien) : 97 696 €
+- Apport restant après achat (hors réserve de 10 000 €) : 18 000 €
 
 ## Points forts
 - (à compléter)
 
 ## Drapeaux rouges et alertes
+- ⚠️ Vendu loué : loyer réel 550 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.
 - ⚠️ Commune sans fiche marché : scores ville à 0 (prudent).
 - ⚠️ Demande quartier non évaluée : 1/5 par défaut.
 
@@ -164,5 +162,5 @@ Meilleur régime : **LMNP réel** → cash-flow après impôt **-63,40 €/mois*
 ## Prix d'offre
 - Prix affiché : 50 000 € (1 042 €/m²).
 - Référence DVF (aucune donnée DVF pour la commune, 0 ventes) : médiane 0 €/m², 1er quartile 0 €/m² → valeur médiane du bien ≈ 0 €.
-- Prix maximal pour un cash-flow ≥ 0 : **38 552 €** (-22,90 % vs affiché).
-- Écart de 22,90 % : une offre à 38 552 € n'est crédible que si le vendeur est pressé (succession, bien qui traîne, travaux lourds à négocier).
+- Prix maximal pour un cash-flow ≥ 0 : **48 588 €** (-2,82 % vs affiché).
+- Fourchette d'offre suggérée : **47 131 € – 48 588 €**, argumentée par la référence DVF, les travaux et la durée de mise en vente.

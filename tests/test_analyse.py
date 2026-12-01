@@ -94,3 +94,13 @@ def test_a_negocier_et_badges():
     # très sous la médiane DVF, centre, DPE D, rien à signaler → opportunité
     r3 = analyser_annonce(annonce(prix=40_000), H)
     assert "opportunité" in r3["badges"]
+
+
+def test_bien_loue_utilise_le_loyer_du_bail():
+    r = analyser_annonce(annonce(pieces=1, surface=37, prix=59_000, occupe=True, bail_connu="loyer 430 € HC"), H)
+    assert r["loyer"]["retenu"] == 430 and r["loyer"]["bail"]
+    assert not r["bien"].meuble and r["bien"].mobilier == 0
+    assert set(r["analyse"].regimes) == {"micro_foncier", "foncier_reel"}
+    assert any("Vendu loué" in x for x in r["note"].alertes)
+    rm = analyser_annonce(annonce(pieces=1, surface=37, prix=59_000, occupe=True, bail_connu="bail meublé, 480 euros"), H)
+    assert rm["loyer"]["retenu"] == 480 and rm["bien"].meuble

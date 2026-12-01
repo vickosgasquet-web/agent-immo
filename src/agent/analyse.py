@@ -5,6 +5,7 @@ elle est remplacée par une valeur PRUDENTE, signalée, et génère une question
 """
 from __future__ import annotations
 
+import re
 from datetime import date
 from pathlib import Path
 
@@ -66,8 +67,33 @@ COEF_T4_PLUS = 0.9  # T4+ : grille T3 × 0,9 (peu de demande meublée sur les gr
 SURFACE_PLAUSIBLE = {1: (9, 40), 2: (25, 65), 3: (40, 90), 4: (55, 120)}
 
 
+def bail_en_cours(f: dict) -> dict | None:
+    """Bien vendu loué : loyer HC du bail en cours (faits.loyer_actuel_hc ou texte de faits.bail_connu).
+
+    Meublé seulement si l'annonce le dit ; sinon location NUE (prudent : pas de LMNP tant que le bail court)."""
+    if not f.get("occupe"):
+        return None
+    texte = str(f.get("bail_connu") or "")
+    loyer = f.get("loyer_actuel_hc")
+    if loyer is None:
+        m = re.search(r"(\d[\d\s\u202f]*)\s*(?:€|euros?)", texte)
+        loyer = float(re.sub(r"\D", "", m.group(1))) if m else None
+    if loyer is None:
+        return None
+    meuble = f.get("bail_meuble")
+    if meuble is None:
+        meuble = bool(re.search(r"meubl", texte, re.I))
+    return {"loyer": float(loyer), "meuble": bool(meuble)}
+
+
 def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
     f, hyp = a["faits"], (a.get("hypotheses") or {})
+    bail = bail_en_cours(f)
+    if bail:
+        c = bail["loyer"]
+        l = {"bas": c, "central": c, "haut": c, "retenu": c, "bail": True,
+             "source": f"loyer du bail en cours indiqué dans l'annonce ({'meublé' if bail['meuble'] else 'location nue'})"}
+        return l
     if hyp.get("loyer"):
         l = dict(hyp["loyer"])
     elif marche:
@@ -104,7 +130,15 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
     tf = f.get("taxe_fonciere")
     tf_ret = tf if tf is not None else 1.5 * loyer["retenu"]
     mobilier = h.mobilier_par_typo.get("studio" if f["pieces"] <= 1 else t, 6000)
-    bien = Bien(prix=f["prix"], surface=f["surface"], loyer_mensuel=loyer["retenu"],
+    bail = bail_en_cours(f)
+    if bail:
+        alertes.append(f"Vendu loué : loyer réel {bail['loyer']:.0f} € HC "
+                       f"({'meublé' if bail['meuble'] else 'location nue, donc pas de LMNP tant que le bail court'}) ; "
+                       "demander bail, date d'échéance, dépôt de garantie, historique de paiement.")
+    meuble = bail["meuble"] if bail else True
+    if not meuble:
+        mobilier = 0
+    bien = Bien(prix=f["prix"], surface=f["surface"], loyer_mensuel=loyer["retenu"], meuble=meuble,
                 charges_copro_annuelles=copro_ret, taxe_fonciere_annuelle=tf_ret,
                 frais_agence=0 if f.get("frais_agence_inclus", True) else (f.get("frais_agence") or 0),
                 travaux=travaux["probable"], travaux_haut=travaux["haut"], mobilier=mobilier,
