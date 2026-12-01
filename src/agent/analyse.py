@@ -58,6 +58,13 @@ def reference_dvf(f: dict, racine: Path = RACINE) -> dict:
     return {"mediane": s.mediane_m2, "q1": s.q1_m2, "n": s.n, "base": f"{t} commune, ventes {der - 1}–{der} (adresse inconnue)"}
 
 
+# Le loyer au m² baisse avec la surface : au-delà de la surface courante d'une typologie, les m² comptent pour moitié.
+SURFACE_MAX_LOYER = {"T1": 30, "T2": 50, "T3": 70, "T4+": 90}
+COEF_T4_PLUS = 0.9  # T4+ : grille T3 × 0,9 (peu de demande meublée sur les grands logements)
+# Surface plausible par nombre de pièces (règle anti-erreur n°4) : hors bornes → drapeau rouge.
+SURFACE_PLAUSIBLE = {1: (9, 40), 2: (25, 65), 3: (40, 90), 4: (55, 120)}
+
+
 def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
     f, hyp = a["faits"], (a.get("hypotheses") or {})
     if hyp.get("loyer"):
@@ -65,9 +72,12 @@ def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
     elif marche:
         t = typologie(f["pieces"])
         grille = marche["loyers"]["hypothese_meuble_hc_eur_m2"]
-        g = grille.get(t) or grille.get("T3")
-        l = {k: round(g[k] * f["surface"]) for k in ("bas", "central", "haut")}
-        l["source"] = f"hypothèse fiche marché {marche['ville']} ({t}, €/m² × surface), confiance faible"
+        g, coef = (grille[t], 1.0) if t in grille else (grille["T3"], COEF_T4_PLUS)
+        smax = SURFACE_MAX_LOYER[t]
+        s_eff = min(f["surface"], smax) + 0.5 * max(f["surface"] - smax, 0)
+        l = {k: round(g[k] * coef * s_eff) for k in ("bas", "central", "haut")}
+        l["source"] = (f"hypothèse fiche marché {marche['ville']} ({t}{' = T3 × 0,9' if coef < 1 else ''}, €/m² × "
+                       f"{s_eff:g} m² pondérés{' — m² au-delà de ' + str(smax) + ' m² comptés pour moitié' if f['surface'] > smax else ''}), confiance faible")
     else:
         raise SansFicheMarche(f"Pas de fiche marché pour {f['ville']} ({f['code_insee']}) ni de loyer d'hypothèse.")
     l["retenu"] = l["bas"] + (l["central"] - l["bas"]) * 0.5
@@ -134,6 +144,9 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
     dpe = (f.get("dpe") or "").upper()
     if dpe in ("F", "G"):
         drapeaux.append(f"DPE {dpe} : location interdite {'depuis 2025' if dpe == 'G' else 'en 2028'}")
+    smin, smax = SURFACE_PLAUSIBLE.get(min(f["pieces"], 4), (0, 1e9))
+    if not smin <= f["surface"] <= smax:
+        drapeaux.append(f"surface {f['surface']} m² incohérente avec {f['pieces']} pièce(s) : vérifier la surface Carrez")
     if ref["mediane"] and f["prix"] / f["surface"] < 0.5 * ref["mediane"]:
         drapeaux.append("prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)")
     if loyer.get("plafonne"):

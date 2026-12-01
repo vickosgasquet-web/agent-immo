@@ -38,7 +38,9 @@ Béziers (priorité 1, rendement) · Lunel, Nîmes (intermédiaire) · Montpelli
   + dossier 1 000 € + garantie 1,2 % de l'emprunt (elle-même empruntée).
 - Apport alloué = min(notaire + mobilier + travaux, 20 k€). Emprunt = coût total − apport.
 - Mensualité constante ; assurance sur capital initial.
-- Loyers HC. Loyer retenu = milieu entre fourchette basse et centrale ; à Montpellier,
+- Loyers HC. Grille €/m² de la fiche marché ; au-delà de la surface courante (T1 30, T2 50, T3 70, T4+ 90 m²),
+  les m² comptent pour moitié ; T4+ = grille T3 × 0,9 (correctif du 2026-12-01 après faux positif).
+  Surface incohérente avec le nb de pièces → drapeau rouge. Loyer retenu = milieu entre fourchette basse et centrale ; à Montpellier,
   min(loyer de marché, loyer de référence majoré).
 - Charges propriétaire : copro non récupérable (60 % si non détaillé), copro récupérable pendant la
   vacance, taxe foncière, PNO 12 €/mois, entretien 5 % des loyers encaissés, CFE 300 € (meublé),

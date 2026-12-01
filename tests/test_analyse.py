@@ -67,3 +67,14 @@ def test_commune_sans_fiche_marche_ecartee_sans_inventer():
     from agent.analyse import SansFicheMarche
     with pytest.raises(SansFicheMarche):
         analyser_annonce(annonce(ville="Sète", code_insee="34301"), H)
+
+
+def test_loyer_degressif_et_surface_incoherente():
+    petit = analyser_annonce(annonce(pieces=1, surface=25, prix=40_000), H)
+    grand = analyser_annonce(annonce(pieces=1, surface=54, prix=40_000), H)
+    # 54 m² en 1 pièce : 30 m² plein tarif + 24 m² à moitié → loyer < 54/25 × loyer du 25 m²
+    assert grand["loyer"]["retenu"] < petit["loyer"]["retenu"] * 54 / 25 * 0.8
+    assert any("incohérente" in d for d in grand["note"].drapeaux_rouges)
+    assert grand["note"].classement != "À visiter"
+    t5 = analyser_annonce(annonce(pieces=5, surface=100, prix=80_000), H)
+    assert "T3 × 0,9" in t5["loyer"]["source"]
