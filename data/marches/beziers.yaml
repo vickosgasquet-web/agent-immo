@@ -12,35 +12,35 @@ dvf:
     dépendances tolérées
   periode: 2021–2025
   par_annee:
-    2021:
+    '2021':
       n: 912
       mediane_eur_m2: 1361
       q1_eur_m2: 1012
       q3_eur_m2: 1830
       mediane_prix: 78500
       mediane_surface: 60.0
-    2022:
+    '2022':
       n: 972
       mediane_eur_m2: 1548
       q1_eur_m2: 1160
       q3_eur_m2: 2000
       mediane_prix: 86922
       mediane_surface: 57.0
-    2023:
+    '2023':
       n: 815
       mediane_eur_m2: 1571
       q1_eur_m2: 1219
       q3_eur_m2: 2115
       mediane_prix: 90000
       mediane_surface: 57.0
-    2024:
+    '2024':
       n: 769
       mediane_eur_m2: 1619
       q1_eur_m2: 1207
       q3_eur_m2: 2152
       mediane_prix: 90000
       mediane_surface: 56.0
-    2025:
+    '2025':
       n: 908
       mediane_eur_m2: 1673
       q1_eur_m2: 1250
@@ -289,6 +289,7 @@ insee:
   etudiants_15_64_pct_2023: 9.7
   scolarises_18_24_2023: 2557
   creations_entreprises_2025: 1798
+  locataires_pct_rp: 58.1
 enseignement_superieur:
   IUT_Beziers_etudiants:
     valeur: 600
@@ -399,3 +400,4 @@ biens_types:
   typo: T3
   surface: 65
   prix: 66430
+fichier: beziers

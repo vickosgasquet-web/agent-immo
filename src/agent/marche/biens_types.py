@@ -4,6 +4,7 @@ Sert à répondre à : l'autofinancement est-il possible dans cette ville, et à
 """
 from __future__ import annotations
 
+from agent.calculs.capacite import capacite_emprunt
 from agent.calculs.cashflow import Bien, analyser, prix_max_cashflow_nul
 from agent.config import Hypotheses
 
@@ -28,5 +29,6 @@ def evaluer(marche: dict, h: Hypotheses) -> list[dict]:
         res.append({"nom": bt["nom"], "prix": bt["prix"], "surface": bt["surface"], "loyer": loyer,
                     "rendement_brut": a.rendement_brut, "cf": a.meilleur.cf_apres_impot_mensuel,
                     "regime": a.meilleur.nom, "prix_max_cf0": pmax,
+                    "emprunt": a.financement.emprunt, "dans_capacite": a.financement.emprunt <= capacite_emprunt(h, loyer),
                     "decote_necessaire": None if pmax is None else pmax / bt["prix"] - 1})
     return res

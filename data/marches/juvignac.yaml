@@ -1,0 +1,250 @@
+ville: Juvignac
+code_insee: '34123'
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+fichier: juvignac
+role: métropole de Montpellier — patrimonial
+en_bref:
+- Commune de la **métropole de Montpellier**, hors encadrement des loyers (dispositif
+  limité à Montpellier).
+- 'Voir la synthèse comparative `data/marches/synthese-zones.md` : **aucun autofinancement
+  possible** au prix du marché (décote nécessaire > 59 %).'
+faits_prix_secondaires: []
+faits_loyers:
+- 'Pas de source spécifique : hypothèses dérivées de Montpellier (légèrement inférieures).'
+- 'Encadrement : **non concerné**.'
+faits_dynamique: []
+faits_fiscalite:
+- 'Taux de taxe foncière : non recherché à ce stade.'
+- 'Droits de mutation de l''Hérault à 5 % depuis avril/mai 2025, jusqu''au 31/03/2028
+  (legifiscal, Banque des Territoires) : hypothèse de frais à 8 % confirmée.'
+qpv:
+- Aucun QPV recensé sur la commune (INSEE, 2024).
+lecture:
+- 'Prix de 3 000 à 4 800 €/m² pour des loyers proches de Montpellier hors centre :
+  rendement brut de 3,3 à 5,5 %. **Hors cible pour l''autofinancement.**'
+avocat:
+- 'Les loyers sont des hypothèses dérivées : confiance très faible.'
+scores:
+- 'Demande ville et dynamique : à calculer si une annonce exceptionnelle s''y présente.'
+lacunes:
+- Loyers réels.
+- Taxe foncière.
+sources:
+- - DVF géolocalisées — data.gouv.fr
+  - https://files.data.gouv.fr/geo-dvf/latest/csv/
+- - INSEE — Dossier complet 34123
+  - https://www.insee.fr/fr/statistiques/2011101?geo=COM-34123
+- - API Géorisques
+  - https://georisques.gouv.fr/api/v1/gaspar/risques
+- - legifiscal — hausse DMTO 2025
+  - https://www.legifiscal.fr/actualites-fiscales/4107-frais-notaire-hausse-05-point-votee-27-departements.html
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    34123
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    '2021':
+      n: 81
+      mediane_eur_m2: 3139
+      q1_eur_m2: 2896
+      q3_eur_m2: 3391
+      mediane_prix: 181020
+      mediane_surface: 61.0
+    '2022':
+      n: 79
+      mediane_eur_m2: 3271
+      q1_eur_m2: 2889
+      q3_eur_m2: 3637
+      mediane_prix: 182000
+      mediane_surface: 59.0
+    '2023':
+      n: 73
+      mediane_eur_m2: 3308
+      q1_eur_m2: 3017
+      q3_eur_m2: 3574
+      mediane_prix: 166950
+      mediane_surface: 52.0
+    '2024':
+      n: 72
+      mediane_eur_m2: 3148
+      q1_eur_m2: 2950
+      q3_eur_m2: 3347
+      mediane_prix: 176175
+      mediane_surface: 59.0
+    '2025':
+      n: 96
+      mediane_eur_m2: 3081
+      q1_eur_m2: 2895
+      q3_eur_m2: 3336
+      mediane_prix: 175000
+      mediane_surface: 58.0
+  evolution_mediane:
+    1_an: -0.021
+    3_ans: -0.058
+    4_ans: -0.018
+  par_typologie_2024_2025:
+    T1:
+      n: 7
+      mediane_eur_m2: 3312
+      q1_eur_m2: 3105
+      q3_eur_m2: 3498
+      mediane_prix: 92050
+      mediane_surface: 29.0
+    T2:
+      n: 59
+      mediane_eur_m2: 3205
+      q1_eur_m2: 3040
+      q3_eur_m2: 3500
+      mediane_prix: 138000
+      mediane_surface: 43.0
+    T3:
+      n: 94
+      mediane_eur_m2: 3010
+      q1_eur_m2: 2836
+      q3_eur_m2: 3238
+      mediane_prix: 190000
+      mediane_surface: 62.0
+    T4+:
+      n: 8
+      mediane_eur_m2: 3207
+      q1_eur_m2: 2985
+      q3_eur_m2: 3477
+      mediane_prix: 291168
+      mediane_surface: 84.5
+  par_typologie_2021_2022:
+    T1:
+      n: 5
+      mediane_eur_m2: 3444
+      q1_eur_m2: 3391
+      q3_eur_m2: 3733
+      mediane_prix: 110700
+      mediane_surface: 30.0
+    T2:
+      n: 57
+      mediane_eur_m2: 3272
+      q1_eur_m2: 2932
+      q3_eur_m2: 3663
+      mediane_prix: 145000
+      mediane_surface: 43.0
+    T3:
+      n: 80
+      mediane_eur_m2: 3083
+      q1_eur_m2: 2877
+      q3_eur_m2: 3430
+      mediane_prix: 194810
+      mediane_surface: 63.0
+    T4+:
+      n: 18
+      mediane_eur_m2: 3457
+      q1_eur_m2: 2940
+      q3_eur_m2: 3815
+      mediane_prix: 265692
+      mediane_surface: 83.5
+insee:
+  source: INSEE, Dossier complet COM-34123 (https://www.insee.fr/fr/statistiques/2011101?geo=COM-34123)
+  date_consultation: '2026-12-01'
+  population:
+    '1968': 398.0
+    '1975': 2653.0
+    '1982': 3488.0
+    '1990': 4221.0
+    '1999': 5592.0
+    '2007': 6354.0
+    '2012': 7865.0
+    '2017': 11084.0
+    '2023': 14055.0
+  logements_vacants_pct:
+    '2012': 5.2
+    '2017': 6.8
+    '2023': 4.7
+  locataires_pct_rp: 46.5
+  anciennete_emmenagement_locataires_ans: 4.1
+  hlm_pct_rp: 11.2
+  rp_1_piece_pct: 5.3
+  rp_2_pieces_pct: 17.0
+  chomage_15_64_pct:
+    '2012': 11.1
+    '2017': 13.5
+    '2023': 13.4
+  etudiants_15_64_pct: 10.9
+  scolarises_18_24: 686.0
+  niveau_vie_median_eur: 25630.0
+  taux_pauvrete_pct: 18.0
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1)
+  date_consultation: '2026-12-01'
+  risques_commune:
+  - Inondation
+  - Par une crue torrentielle ou à montée rapide de cours d'eau
+  - Mouvement de terrain
+  - Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines,
+    hors mines)
+  - Eboulement ou chutes de pierres et de blocs
+  - Glissement de terrain
+  - Tassements différentiels
+  - Séisme
+  - Feu de forêt
+  - Radon
+  - Transport de marchandises dangereuses
+  sismicite: 2 - FAIBLE
+  radon_classe: '1'
+  pprn:
+  - id: 34DDTM20040018
+    nom: PPR_Multi_Mosson_Amont
+    type: PPRN-Multi
+    modification: 18/08/2025
+  - id: 34DDTM20060004
+    nom: PPRN-IF - Juvignac
+    type: PPRN-IF
+    modification: 18/12/2024
+  catnat:
+    total: 22
+    par_type:
+      Tempête: 1
+      Inondations et/ou Coulées de Boue: 11
+      Sécheresse: 10
+    derniers:
+    - 01/01/2021 Sécheresse
+    - 01/07/2023 Sécheresse
+    - 19/12/2025 Inondations et/ou Coulées de Boue
+    - 29/09/2026 Inondations et/ou Coulées de Boue
+loyers:
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 16
+      central: 18
+      haut: 20
+    T2:
+      bas: 13
+      central: 14.5
+      haut: 16
+    T3:
+      bas: 11.5
+      central: 12.5
+      haut: 14
+  methode: aucune donnée officielle par typologie téléchargeable (CSV carte des loyers
+    inaccessible depuis la session) ; fourchettes construites à partir des sources
+    secondaires listées en 1.2, avec un loyer au m² plus élevé pour les petites surfaces.
+    À remplacer par 3 comparables meublés récents par typologie.
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T2 commune (médiane DVF)
+  typo: T2
+  surface: 43.0
+  prix: 137815
+  vacance: 1
+- nom: T2 commune (1er quartile DVF)
+  typo: T2
+  surface: 43.0
+  prix: 130720
+- nom: T3 commune (médiane DVF)
+  typo: T3
+  surface: 62.0
+  prix: 186620
+  vacance: 1

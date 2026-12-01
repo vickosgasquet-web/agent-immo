@@ -104,6 +104,7 @@ Interpolation linéaire entre paliers. **Donnée inconnue = valeur prudente + ba
 pip install -e ".[dev]"
 python -m pytest -q
 python -m agent exemples      # docs/exemples-calculs.md
+python -m agent fiches-marche # régénère les fiches marché .md + synthese-zones.md depuis les .yaml
 python -m agent run           # (étapes 4-6, à venir)
 ```
 
@@ -112,7 +113,8 @@ python -m agent run           # (étapes 4-6, à venir)
 - Fiche par ville : `data/marches/<ville>.md` (lisible) + `.yaml` (chiffres pour les scripts).
 - Ventes DVF filtrées versionnées : `data/dvf/<code_insee>.csv` (`src/agent/marche/dvf.py`, `synthese.py`).
   Les CSV bruts sont en cache non versionné (`data/cache/`).
-- Rentabilité des biens types : `src/agent/marche/biens_types.py`.
+- Rentabilité des biens types : `src/agent/marche/biens_types.py`. Collecte INSEE/Géorisques : `collecte.py`.
+  Rendu des fiches : `rendu.py` (Béziers : fiche .md rédigée à la main).
 - Environnement cloud « agent-immo » : accès réseau limité aux sources publiques (data.gouv, DVF,
   INSEE, Géorisques…). `www.data.gouv.fr` et les sites privés (pap, orpi…) ne répondent pas depuis la
   session : passer par la recherche web et le signaler comme source secondaire.
@@ -121,7 +123,8 @@ python -m agent run           # (étapes 4-6, à venir)
 
 - [x] Étape 1 — arborescence, grille, hypothèses validées (2026-12-01)
 - [x] Étape 2 — calculs financiers + tests + exemples (`docs/exemples-calculs.md`)
-- [ ] Étape 3 — fiches marché : [x] Béziers (2026-12-01) · [ ] Lunel · [ ] Nîmes · [ ] Montpellier/Mauguio
+- [x] Étape 3 — fiches marché (2026-12-01) : Béziers, Lunel, Nîmes, Montpellier, Mauguio + métropole
+  (Castelnau-le-Lez, Lattes, Pérols, Saint-Jean-de-Védas, Juvignac, Le Crès) ; comparatif `data/marches/synthese-zones.md`
 - [ ] Étape 4 — récupération des annonces (mails Jinka, puis liste Jinka)
 - [ ] Étape 5 — lot de 10 annonces, calibrage de la grille
 - [ ] Étape 6 — tout le stock + dashboard

@@ -2,6 +2,7 @@
 
 Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
+  fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
   run        (étapes 4-6) récupération → marché → analyse → notation → dashboard → résumé
 """
 from __future__ import annotations
@@ -50,6 +51,18 @@ def main(argv: list[str]) -> int:
         chemin.parent.mkdir(exist_ok=True)
         chemin.write_text(exemples(), encoding="utf-8")
         print(f"Écrit : {chemin.relative_to(RACINE)}")
+        return 0
+    if cmd == "fiches-marche":
+        from agent.marche.rendu import fiche, synthese_zones
+        h = charger()
+        marches = []
+        for f in sorted((RACINE / "data" / "marches").glob("*.yaml")):
+            m = yaml.safe_load(f.read_text(encoding="utf-8"))
+            marches.append(m)
+            if "en_bref" in m:
+                f.with_suffix(".md").write_text(fiche(m, h), encoding="utf-8")
+        (RACINE / "data" / "marches" / "synthese-zones.md").write_text(synthese_zones(marches, h), encoding="utf-8")
+        print(f"{len(marches)} fiches traitées, synthese-zones.md écrit")
         return 0
     if cmd == "run":
         print("Pas encore disponible (étapes 4 à 6).")

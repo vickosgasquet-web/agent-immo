@@ -1,0 +1,403 @@
+ville: Lunel
+code_insee: '34145'
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+fichier: lunel
+role: rendement intermédiaire
+en_bref:
+- '**Prix** : médiane DVF **2 242 €/m² en 2025**, stable sur 1 an et **−3,9 % sur
+  3 ans** après un pic en 2022 (+13,1 % depuis 2021). Le marché est petit : 130 à
+  200 ventes d''appartements par an.'
+- '**Demande solide sur le papier** : seulement **5,6 % de logements vacants** (en
+  baisse), une population stable (26 623 habitants), entre Montpellier et Nîmes, avec
+  une gare TER.'
+- '**Mais** : seulement 43,9 % de locataires, chômage à 17,5 % et un centre classé
+  **QPV « Centre et Périphérie »** (6 530 habitants). C''est là que se fait l''essentiel
+  des ventes d''appartements.'
+- '**Loyers** : environ 13 à 14 €/m² hors charges pour un appartement (SeLoger, Manda),
+  soit **plus haut qu''à Béziers**, mais pour des prix d''achat 35 % plus élevés.'
+- '**Conclusion chiffrée** : au prix médian, cash-flow de **−186 à −434 €/mois**.
+  Il faudrait une décote de **43 à 54 %**. **L''autofinancement n''y est pas réaliste**,
+  sauf affaire exceptionnelle.'
+faits_prix_secondaires:
+- 'SeLoger (mai 2026) : article de marché « Immobilier à Lunel en 2026 » (lu via recherche
+  web).'
+- 'Efficity, PAP, RealAdvisor : pages prix Lunel (non lues directement).'
+faits_loyers:
+- 'SeLoger (mai 2026) : loyer moyen d''un appartement **14 €/m²** (via recherche web).'
+- 'Manda / Yanport (au 29/09/2026) : **13,23 €/m² hors charges**, la moitié des appartements
+  entre 12,30 et 14,23 €/m² ; +2,6 % sur 12 mois (via recherche web).'
+- 'Annonces Foncia : T2 de 48,5 m² à 780 € et T2 de 42,5 m² à 595 €, soit environ
+  14 à 16 €/m². location-etudiant.fr : studio 447 €, T2 604 € (non daté).'
+- 'Encadrement des loyers : **non concerné** (dispositif limité à Montpellier dans
+  la zone).'
+faits_dynamique:
+- Position entre Montpellier (environ 25 km) et Nîmes, avec une gare TER sur l'axe
+  Montpellier–Nîmes. *Pas de projet structurant sourcé à ce stade.*
+faits_fiscalite:
+- 'Taux de taxe foncière : **non trouvé** (aucune source fiable pour 2025).'
+- 'Droits de mutation de l''Hérault à 5 % depuis avril/mai 2025, jusqu''au 31/03/2028
+  (legifiscal, Banque des Territoires) : hypothèse de frais à 8 % confirmée.'
+qpv:
+- '**Centre et Périphérie** (6 530 habitants), ancien QPV au contour similaire ou
+  modifié. ⚠️ Il couvre une grande partie du centre, où se concentrent les ventes
+  d''appartements.'
+lecture:
+- 'Lunel cumule des **prix proches de Nîmes** et des **loyers à peine supérieurs à
+  ceux de Béziers** : le rendement brut plafonne entre 6 et 8 %.'
+- La faible vacance (5,6 %) est un vrai atout pour la sécurité locative, mais elle
+  ne compense pas l'écart de prix.
+- À réserver aux **biens très décotés** (succession, gros rafraîchissement, vente
+  qui traîne). Ce sera un filtre d'annonces, pas une zone cible.
+avocat:
+- 'L''échantillon DVF est réduit (moins de 20 T1 par an) : les médianes par typologie
+  sont fragiles.'
+- 'Le centre QPV concentre les petites surfaces : risque de revente lente.'
+- 'L''argile est en **exposition forte** au centre (Géorisques) : attention aux fissures
+  sur les rez-de-chaussée et les maisons de ville.'
+scores:
+- 'Demande ville : **4/6** (vacance 5,6 %, mais 44 % de locataires seulement).'
+- 'Dynamique : population **1/3** (+1,5 % en 6 ans) · prix **2/4** (+13 % sur 4 ans
+  mais −4 % sur 3 ans) · emploi/projets **1/3** → **4/10**.'
+lacunes:
+- Loyers meublés par typologie (comparables réels).
+- Taux de taxe foncière 2025.
+- Contours du QPV à l'adresse.
+- Projets urbains et employeurs.
+sources:
+- - DVF géolocalisées — data.gouv.fr
+  - https://files.data.gouv.fr/geo-dvf/latest/csv/
+- - INSEE — Dossier complet 34145
+  - https://www.insee.fr/fr/statistiques/2011101?geo=COM-34145
+- - INSEE Flash Occitanie — QPV 2024
+  - https://www.insee.fr/fr/statistiques/8302476
+- - API Géorisques
+  - https://georisques.gouv.fr/api/v1/gaspar/risques
+- - SeLoger — Immobilier à Lunel en 2026
+  - https://edito.seloger.com/actualites/france/prix-immobilier-lunel-vaut-marche-2026-article-22897.html
+- - Manda — estimation de loyer Lunel
+  - https://www.manda.fr/estimation-loyer/lunel-34400
+- - Foncia — annonce T2 Lunel
+  - https://fr.foncia.com/location/lunel-34400/appartement/331725566.htm
+- - legifiscal — hausse DMTO 2025
+  - https://www.legifiscal.fr/actualites-fiscales/4107-frais-notaire-hausse-05-point-votee-27-departements.html
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    34145
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    '2021':
+      n: 205
+      mediane_eur_m2: 1983
+      q1_eur_m2: 1636
+      q3_eur_m2: 2387
+      mediane_prix: 113900
+      mediane_surface: 62.0
+    '2022':
+      n: 185
+      mediane_eur_m2: 2333
+      q1_eur_m2: 1882
+      q3_eur_m2: 2667
+      mediane_prix: 135000
+      mediane_surface: 60.0
+    '2023':
+      n: 185
+      mediane_eur_m2: 2278
+      q1_eur_m2: 1865
+      q3_eur_m2: 2742
+      mediane_prix: 137000
+      mediane_surface: 60.0
+    '2024':
+      n: 131
+      mediane_eur_m2: 2242
+      q1_eur_m2: 1854
+      q3_eur_m2: 2654
+      mediane_prix: 125000
+      mediane_surface: 60.0
+    '2025':
+      n: 148
+      mediane_eur_m2: 2242
+      q1_eur_m2: 1857
+      q3_eur_m2: 2656
+      mediane_prix: 124500
+      mediane_surface: 61.0
+  evolution_mediane:
+    1_an: 0.0
+    3_ans: -0.039
+    4_ans: 0.131
+  par_typologie_2024_2025:
+    T1:
+      n: 18
+      mediane_eur_m2: 2407
+      q1_eur_m2: 1972
+      q3_eur_m2: 2575
+      mediane_prix: 76000
+      mediane_surface: 29.0
+    T2:
+      n: 94
+      mediane_eur_m2: 2416
+      q1_eur_m2: 2017
+      q3_eur_m2: 2801
+      mediane_prix: 99000
+      mediane_surface: 40.0
+    T3:
+      n: 95
+      mediane_eur_m2: 2321
+      q1_eur_m2: 2000
+      q3_eur_m2: 2668
+      mediane_prix: 149300
+      mediane_surface: 63.0
+    T4+:
+      n: 72
+      mediane_eur_m2: 1915
+      q1_eur_m2: 1559
+      q3_eur_m2: 2265
+      mediane_prix: 149250
+      mediane_surface: 75.5
+  par_typologie_2021_2022:
+    T1:
+      n: 29
+      mediane_eur_m2: 2194
+      q1_eur_m2: 1714
+      q3_eur_m2: 2409
+      mediane_prix: 67537
+      mediane_surface: 30.0
+    T2:
+      n: 127
+      mediane_eur_m2: 2333
+      q1_eur_m2: 1902
+      q3_eur_m2: 2704
+      mediane_prix: 95450
+      mediane_surface: 41.0
+    T3:
+      n: 139
+      mediane_eur_m2: 2328
+      q1_eur_m2: 1864
+      q3_eur_m2: 2558
+      mediane_prix: 148851
+      mediane_surface: 65.0
+    T4+:
+      n: 95
+      mediane_eur_m2: 1765
+      q1_eur_m2: 1504
+      q3_eur_m2: 2099
+      mediane_prix: 146000
+      mediane_surface: 80.0
+  par_distance_au_centre_2024_2025:
+    centre:
+    - 43.6756
+    - 4.1356
+    zones:
+      hypercentre (< 600 m):
+        tous:
+          n: 181
+          mediane_eur_m2: 2225
+          q1_eur_m2: 1852
+          q3_eur_m2: 2638
+          mediane_prix: 124000
+          mediane_surface: 57.0
+        T1:
+          n: 16
+          mediane_eur_m2: 2260
+          q1_eur_m2: 1944
+          q3_eur_m2: 2535
+          mediane_prix: 72500
+          mediane_surface: 31.0
+        T2:
+          n: 68
+          mediane_eur_m2: 2306
+          q1_eur_m2: 1831
+          q3_eur_m2: 2721
+          mediane_prix: 95000
+          mediane_surface: 41.0
+        T3:
+          n: 59
+          mediane_eur_m2: 2242
+          q1_eur_m2: 1963
+          q3_eur_m2: 2668
+          mediane_prix: 148000
+          mediane_surface: 64.0
+      péricentre (600 m – 1,5 km):
+        tous:
+          n: 94
+          mediane_eur_m2: 2292
+          q1_eur_m2: 1849
+          q3_eur_m2: 2655
+          mediane_prix: 126710
+          mediane_surface: 62.5
+        T1:
+          n: 2
+          mediane_eur_m2: 2885
+          q1_eur_m2: 2770
+          q3_eur_m2: 3000
+          mediane_prix: 79000
+          mediane_surface: 27.5
+        T2:
+          n: 25
+          mediane_eur_m2: 2679
+          q1_eur_m2: 2426
+          q3_eur_m2: 3088
+          mediane_prix: 105000
+          mediane_surface: 38.0
+        T3:
+          n: 34
+          mediane_eur_m2: 2333
+          q1_eur_m2: 2006
+          q3_eur_m2: 2504
+          mediane_prix: 149650
+          mediane_surface: 62.0
+      périphérie (> 1,5 km):
+        tous:
+          n: 4
+          mediane_eur_m2: 3030
+          q1_eur_m2: 2929
+          q3_eur_m2: 3457
+          mediane_prix: 183160
+          mediane_surface: 64.0
+        T1:
+          n: 0
+          mediane_eur_m2: null
+          q1_eur_m2: null
+          q3_eur_m2: null
+          mediane_prix: null
+          mediane_surface: null
+        T2:
+          n: 1
+          mediane_eur_m2: 3071
+          q1_eur_m2: 3071
+          q3_eur_m2: 3071
+          mediane_prix: 116700
+          mediane_surface: 38.0
+        T3:
+          n: 2
+          mediane_eur_m2: 2869
+          q1_eur_m2: 2810
+          q3_eur_m2: 2929
+          mediane_prix: 183160
+          mediane_surface: 64.0
+    centre_libelle: centre-ville (coordonnées approximatives)
+insee:
+  source: INSEE, Dossier complet COM-34145 (https://www.insee.fr/fr/statistiques/2011101?geo=COM-34145)
+  date_consultation: '2026-12-01'
+  population:
+    '1968': 10735.0
+    '1975': 13452.0
+    '1982': 15648.0
+    '1990': 18404.0
+    '1999': 22352.0
+    '2007': 24044.0
+    '2012': 25405.0
+    '2017': 26239.0
+    '2023': 26623.0
+  logements_vacants_pct:
+    '2012': 8.1
+    '2017': 6.5
+    '2023': 5.6
+  locataires_pct_rp: 43.9
+  anciennete_emmenagement_locataires_ans: 8.7
+  hlm_pct_rp: 14.1
+  rp_1_piece_pct: 3.3
+  rp_2_pieces_pct: 12.9
+  chomage_15_64_pct:
+    '2012': 20.2
+    '2017': 19.3
+    '2023': 17.5
+  etudiants_15_64_pct: 9.2
+  scolarises_18_24: 807.0
+  niveau_vie_median_eur: 21820.0
+  taux_pauvrete_pct: 26.5
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1)
+  date_consultation: '2026-12-01'
+  risques_commune:
+  - Inondation
+  - Par une crue torrentielle ou à montée rapide de cours d'eau
+  - Par remontées de nappes naturelles
+  - Mouvement de terrain
+  - Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines,
+    hors mines)
+  - Eboulement ou chutes de pierres et de blocs
+  - Glissement de terrain
+  - Tassements différentiels
+  - Séisme
+  - Feu de forêt
+  - Radon
+  - Transport de marchandises dangereuses
+  sismicite: 2 - FAIBLE
+  radon_classe: '1'
+  pprn:
+  - id: 34DDTM20170001
+    nom: PPRI_Lunel
+    type: PPRN-I
+    modification: 14/04/2025
+  catnat:
+    total: 19
+    par_type:
+      Inondations et/ou Coulées de Boue: 15
+      Tempête: 1
+      Sécheresse: 3
+    derniers:
+    - 01/04/2019 Sécheresse
+    - 14/09/2021 Inondations et/ou Coulées de Boue
+    - 01/07/2022 Sécheresse
+    - 29/09/2026 Inondations et/ou Coulées de Boue
+  argiles_au_centre: Exposition forte
+loyers:
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 14
+      central: 16
+      haut: 18
+    T2:
+      bas: 12.5
+      central: 14
+      haut: 15.5
+    T3:
+      bas: 11
+      central: 12.5
+      haut: 14
+  methode: aucune donnée officielle par typologie téléchargeable (CSV carte des loyers
+    inaccessible depuis la session) ; fourchettes construites à partir des sources
+    secondaires listées en 1.2, avec un loyer au m² plus élevé pour les petites surfaces.
+    À remplacer par 3 comparables meublés récents par typologie.
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T1 commune (médiane DVF)
+  typo: T1
+  surface: 29.0
+  prix: 69803
+  vacance: 1.5
+- nom: T2 commune (médiane DVF)
+  typo: T2
+  surface: 40.0
+  prix: 96640
+  vacance: 1
+- nom: T2 commune (1er quartile DVF)
+  typo: T2
+  surface: 40.0
+  prix: 80680
+- nom: T3 commune (médiane DVF)
+  typo: T3
+  surface: 63.0
+  prix: 146223
+  vacance: 1
+- nom: T1 hypercentre (médiane DVF)
+  typo: T1
+  surface: 31.0
+  prix: 70060
+  vacance: 1.5
+- nom: T2 hypercentre (médiane DVF)
+  typo: T2
+  surface: 41.0
+  prix: 94546
+  vacance: 1
+- nom: T3 hypercentre (médiane DVF)
+  typo: T3
+  surface: 64.0
+  prix: 143488
+  vacance: 1

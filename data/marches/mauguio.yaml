@@ -1,0 +1,384 @@
+ville: Mauguio
+code_insee: '34154'
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+fichier: mauguio
+role: patrimonial — littoral (Carnon)
+en_bref:
+- '**Deux marchés en un** : le **village de Mauguio** (médiane T2 d''environ 3 955
+  €/m²) et **Carnon-Plage** (studios et T2 de station, environ 4 700–4 900 €/m²),
+  qui représente l''essentiel des ventes d''appartements.'
+- '**Prix** : médiane DVF **4 586 €/m² en 2025** (−3,7 % sur 1 an, +8,9 % depuis 2021).
+  Ce sont **les prix les plus hauts de la zone d''étude**.'
+- '**Demande** : seulement 36 % de locataires, chômage à 11,7 % ; à Carnon, la location
+  à l''année est en concurrence avec le saisonnier.'
+- '**Risques** : PPRI de Mauguio, **chocs mécaniques des vagues** (2 arrêtés CatNat),
+  argiles en exposition forte au centre.'
+- '**Conclusion chiffrée** : cash-flow de **−401 à −1 091 €/mois**, décote nécessaire
+  de 61 à 70 %, plusieurs biens **hors budget**. **Aucun autofinancement possible.**'
+faits_prix_secondaires:
+- 'Orpi : loyer moyen 20 €/m² (16–27), +12,5 % en 2 ans ; SeLoger : 16 €/m² (via recherche
+  web).'
+faits_loyers:
+- 'SeLoger : loyer moyen d''un appartement **16 €/m²** ; Orpi : **20 €/m²** (16–27
+  €/m²), +12,5 % en 2 ans (via recherche web).'
+- 'Annonces PAP meublées : studio de 21 m² à Carnon à 530 €, T2 de 40 m² à 800 €,
+  T3 de 52 m² à 880 € (via recherche web).'
+- 'Encadrement : **non concerné**. Saisonnier possible, mais hors stratégie (et soumis
+  à la loi anti-Airbnb).'
+faits_dynamique:
+- Proximité de Montpellier et de l'aéroport Montpellier-Méditerranée ; littoral (Carnon).
+  *Projets non sourcés.*
+faits_fiscalite:
+- 'Taux de taxe foncière : non trouvé de façon fiable.'
+- 'Droits de mutation de l''Hérault à 5 % depuis avril/mai 2025, jusqu''au 31/03/2028
+  (legifiscal, Banque des Territoires) : hypothèse de frais à 8 % confirmée.'
+qpv:
+- Aucun QPV recensé sur la commune (INSEE, 2024).
+lecture:
+- Mauguio-Carnon est un marché **patrimonial et touristique**. Pour l'objectif « rentier
+  par autofinancement », il est **hors cible**.
+- À ne regarder que comme 2ᵉ bien patrimonial, en concurrence directe avec Montpellier
+  (qui offre plus de demande et de liquidité).
+avocat:
+- Le risque de **submersion marine** à Carnon est à vérifier à l'adresse (pénalité
+  −5).
+- La location à l'année en station = vacance hivernale et turnover.
+- 'Les médianes communales sont tirées par Carnon : ne pas les appliquer au village.'
+scores:
+- 'Demande ville : **3/6** (vacance 6 %, mais 36 % de locataires et un marché saisonnier).'
+- 'Dynamique : population **0/3** (−2,3 % en 6 ans) · prix **2/4** · emploi/projets
+  **2/3** → **4/10**.'
+lacunes:
+- Séparer Mauguio village et Carnon (DVF par secteur).
+- Zonage submersion / PPRI à l'adresse.
+- Comparables à l'année.
+- Taxe foncière.
+sources:
+- - DVF géolocalisées — data.gouv.fr
+  - https://files.data.gouv.fr/geo-dvf/latest/csv/
+- - INSEE — Dossier complet 34154
+  - https://www.insee.fr/fr/statistiques/2011101?geo=COM-34154
+- - INSEE Flash Occitanie — QPV 2024
+  - https://www.insee.fr/fr/statistiques/8302476
+- - API Géorisques
+  - https://georisques.gouv.fr/api/v1/gaspar/risques
+- - SeLoger — Immobilier à Mauguio
+  - https://edito.seloger.com/actualites/france/prix-immobilier-mauguio-34130-vaut-marche-2026-article-23322.html
+- - Orpi — prix immobilier Mauguio
+  - https://www.orpi.com/prix-immobilier/mauguio
+- - PAP — studio meublé Carnon
+  - https://www.pap.fr/annonces/appartement-mauguio-34-r448103287
+- - legifiscal — hausse DMTO 2025
+  - https://www.legifiscal.fr/actualites-fiscales/4107-frais-notaire-hausse-05-point-votee-27-departements.html
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    34154
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    '2021':
+      n: 292
+      mediane_eur_m2: 4211
+      q1_eur_m2: 3685
+      q3_eur_m2: 5000
+      mediane_prix: 154640
+      mediane_surface: 35.5
+    '2022':
+      n: 286
+      mediane_eur_m2: 4471
+      q1_eur_m2: 3881
+      q3_eur_m2: 5193
+      mediane_prix: 179750
+      mediane_surface: 39.0
+    '2023':
+      n: 222
+      mediane_eur_m2: 4715
+      q1_eur_m2: 4093
+      q3_eur_m2: 5604
+      mediane_prix: 171545
+      mediane_surface: 36.0
+    '2024':
+      n: 217
+      mediane_eur_m2: 4762
+      q1_eur_m2: 4079
+      q3_eur_m2: 5464
+      mediane_prix: 144020
+      mediane_surface: 31.0
+    '2025':
+      n: 236
+      mediane_eur_m2: 4586
+      q1_eur_m2: 3943
+      q3_eur_m2: 5239
+      mediane_prix: 163000
+      mediane_surface: 36.5
+  evolution_mediane:
+    1_an: -0.037
+    3_ans: 0.026
+    4_ans: 0.089
+  par_typologie_2024_2025:
+    T1:
+      n: 181
+      mediane_eur_m2: 4680
+      q1_eur_m2: 4091
+      q3_eur_m2: 5360
+      mediane_prix: 112000
+      mediane_surface: 23.0
+    T2:
+      n: 176
+      mediane_eur_m2: 4736
+      q1_eur_m2: 4111
+      q3_eur_m2: 5486
+      mediane_prix: 181720
+      mediane_surface: 40.0
+    T3:
+      n: 70
+      mediane_eur_m2: 4341
+      q1_eur_m2: 3695
+      q3_eur_m2: 5136
+      mediane_prix: 266201
+      mediane_surface: 62.0
+    T4+:
+      n: 26
+      mediane_eur_m2: 4515
+      q1_eur_m2: 3906
+      q3_eur_m2: 5032
+      mediane_prix: 357100
+      mediane_surface: 85.0
+  par_typologie_2021_2022:
+    T1:
+      n: 181
+      mediane_eur_m2: 4353
+      q1_eur_m2: 3881
+      q3_eur_m2: 5157
+      mediane_prix: 106000
+      mediane_surface: 24.0
+    T2:
+      n: 239
+      mediane_eur_m2: 4452
+      q1_eur_m2: 3931
+      q3_eur_m2: 5126
+      mediane_prix: 169300
+      mediane_surface: 38.0
+    T3:
+      n: 123
+      mediane_eur_m2: 4089
+      q1_eur_m2: 3422
+      q3_eur_m2: 4802
+      mediane_prix: 250000
+      mediane_surface: 63.0
+    T4+:
+      n: 35
+      mediane_eur_m2: 4517
+      q1_eur_m2: 3702
+      q3_eur_m2: 5505
+      mediane_prix: 390000
+      mediane_surface: 85.0
+  par_distance_au_centre_2024_2025:
+    centre:
+    - 43.6158
+    - 4.0083
+    zones:
+      hypercentre (< 600 m):
+        tous:
+          n: 57
+          mediane_eur_m2: 3713
+          q1_eur_m2: 3193
+          q3_eur_m2: 4618
+          mediane_prix: 205000
+          mediane_surface: 52.0
+        T1:
+          n: 6
+          mediane_eur_m2: 3749
+          q1_eur_m2: 3409
+          q3_eur_m2: 4054
+          mediane_prix: 120000
+          mediane_surface: 28.0
+        T2:
+          n: 23
+          mediane_eur_m2: 3955
+          q1_eur_m2: 3139
+          q3_eur_m2: 4698
+          mediane_prix: 168000
+          mediane_surface: 44.0
+        T3:
+          n: 23
+          mediane_eur_m2: 3667
+          q1_eur_m2: 3173
+          q3_eur_m2: 4348
+          mediane_prix: 239400
+          mediane_surface: 65.0
+      péricentre (600 m – 1,5 km):
+        tous:
+          n: 27
+          mediane_eur_m2: 4427
+          q1_eur_m2: 3868
+          q3_eur_m2: 4692
+          mediane_prix: 256000
+          mediane_surface: 62.0
+        T1:
+          n: 0
+          mediane_eur_m2: null
+          q1_eur_m2: null
+          q3_eur_m2: null
+          mediane_prix: null
+          mediane_surface: null
+        T2:
+          n: 9
+          mediane_eur_m2: 4460
+          q1_eur_m2: 4143
+          q3_eur_m2: 4714
+          mediane_prix: 197980
+          mediane_surface: 45.0
+        T3:
+          n: 9
+          mediane_eur_m2: 4325
+          q1_eur_m2: 3916
+          q3_eur_m2: 4461
+          mediane_prix: 261000
+          mediane_surface: 63.0
+      périphérie (> 1,5 km):
+        tous:
+          n: 364
+          mediane_eur_m2: 4800
+          q1_eur_m2: 4181
+          q3_eur_m2: 5515
+          mediane_prix: 139566
+          mediane_surface: 29.0
+        T1:
+          n: 173
+          mediane_eur_m2: 4728
+          q1_eur_m2: 4154
+          q3_eur_m2: 5360
+          mediane_prix: 112000
+          mediane_surface: 23.0
+        T2:
+          n: 142
+          mediane_eur_m2: 4895
+          q1_eur_m2: 4230
+          q3_eur_m2: 5783
+          mediane_prix: 182220
+          mediane_surface: 38.0
+        T3:
+          n: 38
+          mediane_eur_m2: 4931
+          q1_eur_m2: 3983
+          q3_eur_m2: 5757
+          mediane_prix: 280500
+          mediane_surface: 60.0
+    centre_libelle: centre-ville (coordonnées approximatives)
+insee:
+  source: INSEE, Dossier complet COM-34154 (https://www.insee.fr/fr/statistiques/2011101?geo=COM-34154)
+  date_consultation: '2026-12-01'
+  population:
+    '1968': 4258.0
+    '1975': 5595.0
+    '1982': 9791.0
+    '1990': 11487.0
+    '1999': 14847.0
+    '2007': 15567.0
+    '2012': 16786.0
+    '2017': 16919.0
+    '2023': 16522.0
+  logements_vacants_pct:
+    '2012': 2.8
+    '2017': 4.5
+    '2023': 6.0
+  locataires_pct_rp: 36.0
+  anciennete_emmenagement_locataires_ans: 6.9
+  hlm_pct_rp: 6.5
+  rp_1_piece_pct: 7.2
+  rp_2_pieces_pct: 17.7
+  chomage_15_64_pct:
+    '2012': 12.6
+    '2017': 13.3
+    '2023': 11.7
+  etudiants_15_64_pct: 10.1
+  scolarises_18_24: 564.0
+  niveau_vie_median_eur: 27800.0
+  taux_pauvrete_pct: 12.0
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1)
+  date_consultation: '2026-12-01'
+  risques_commune:
+  - Inondation
+  - Par une crue torrentielle ou à montée rapide de cours d'eau
+  - Par remontées de nappes naturelles
+  - Mouvement de terrain
+  - Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines,
+    hors mines)
+  - Tassements différentiels
+  - Radon
+  - Transport de marchandises dangereuses
+  sismicite: 1 - TRES FAIBLE
+  radon_classe: '1'
+  pprn:
+  - id: 34DDTM20180001
+    nom: PPRI_Mauguio
+    type: PPRN-I
+    modification: 02/04/2025
+  catnat:
+    total: 18
+    par_type:
+      Inondations et/ou Coulées de Boue: 15
+      Tempête: 1
+      Chocs Mécaniques liés à l'action des Vagues: 2
+    derniers:
+    - 23/08/2015 Inondations et/ou Coulées de Boue
+    - 03/09/2021 Inondations et/ou Coulées de Boue
+    - 14/11/2022 Inondations et/ou Coulées de Boue
+    - 19/12/2025 Inondations et/ou Coulées de Boue
+  argiles_au_centre: Exposition forte
+loyers:
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 18
+      central: 20
+      haut: 23
+    T2:
+      bas: 15
+      central: 16.5
+      haut: 18
+    T3:
+      bas: 13
+      central: 14
+      haut: 15.5
+  methode: aucune donnée officielle par typologie téléchargeable (CSV carte des loyers
+    inaccessible depuis la session) ; fourchettes construites à partir des sources
+    secondaires listées en 1.2, avec un loyer au m² plus élevé pour les petites surfaces.
+    À remplacer par 3 comparables meublés récents par typologie.
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T1 commune (médiane DVF)
+  typo: T1
+  surface: 23.0
+  prix: 107640
+  vacance: 1.5
+- nom: T2 commune (médiane DVF)
+  typo: T2
+  surface: 40.0
+  prix: 189440
+  vacance: 1
+- nom: T2 commune (1er quartile DVF)
+  typo: T2
+  surface: 40.0
+  prix: 164440
+- nom: T3 commune (médiane DVF)
+  typo: T3
+  surface: 62.0
+  prix: 269142
+  vacance: 1
+- nom: T2 hypercentre (médiane DVF)
+  typo: T2
+  surface: 44.0
+  prix: 174020
+  vacance: 1
+- nom: T3 hypercentre (médiane DVF)
+  typo: T3
+  surface: 65.0
+  prix: 238355
+  vacance: 1

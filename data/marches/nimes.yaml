@@ -1,0 +1,417 @@
+ville: Nîmes
+code_insee: '30189'
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+fichier: nimes
+role: rendement intermédiaire
+en_bref:
+- '**Prix** : médiane DVF **2 176 €/m² en 2025** (+6,9 % sur 1 an, +9,8 % depuis 2021),
+  avec un creux en 2024. C''est un grand marché : 1 500 à 2 000 ventes d''appartements
+  par an.'
+- '**Particularité** : la **périphérie est la moins chère** (1 717 €/m², premier quartile
+  à 1 013 €), mais elle comprend les grands ensembles en QPV (Pissevin-Valdegour,
+  Chemin-Bas d''Avignon…).'
+- '**Demande** : 57,9 % de locataires, environ 10 300 scolarisés de 18 à 24 ans, mais
+  une **vacance en hausse** (7,5 % en 2017, puis **11,1 % en 2023**), un chômage de
+  18 % et un taux de pauvreté de 32 %.'
+- '**Loyers** : environ 12,6 €/m² pour un appartement (déc. 2025, suivis mensuels)
+  ; studios meublés à 430–540 € charges comprises.'
+- '**Conclusion chiffrée** : au prix médian, cash-flow de **−155 à −516 €/mois**.
+  Même dans le quart le moins cher, il faudrait −40 % sur un T2. **L''autofinancement
+  n''est envisageable que sur de petites surfaces fortement décotées.**'
+faits_prix_secondaires:
+- 'MoneyVox (suivis mensuels 2025), Meilleurtaux (mars 2026) : « prix en hausse, loyers
+  stables » (via recherche web).'
+faits_loyers:
+- 'Suivis de marché MoneyVox : loyers des appartements **12,60 €/m²** en décembre
+  2025 (via recherche web).'
+- 'Habity : 14,6 €/m²/mois pour un appartement d''après la carte des loyers, sans
+  précision sur les charges (via recherche web, à vérifier).'
+- 'Logement étudiant : studio meublé en résidence récente **430–540 € charges comprises**
+  (2026), parc privé dès 405 € ; T2 en moyenne 630 €, T2 meublés de 35–37 m² à 570–615
+  € (residenceetudiante.fr, location-etudiant.fr).'
+- 'Encadrement des loyers : **non concerné**.'
+faits_dynamique:
+- 'Université de Nîmes et campus (Vauban, Hoche, Carmes) : effectif non sourcé à ce
+  stade.'
+- 'INSEE : 13,6 % d''étudiants parmi les 15–64 ans, 10 268 scolarisés de 18 à 24 ans
+  (RP 2023).'
+faits_fiscalite:
+- 'Taux global de taxe foncière bâti **64,54 % en 2025**, dont 53,20 % pour la commune
+  (Habity, d''après REI 2025, via recherche web). **Parmi les plus élevés de France**
+  : la taxe foncière par défaut (1,5 mois de loyer) risque d''être sous-estimée.'
+- 'Droits de mutation du Gard : hausse à 5 % **non confirmée** (une seule source)
+  ; on garde 8 % de frais par prudence.'
+qpv:
+- '**Pissevin - Valdegour** (16 500 habitants)'
+- '**Chemin-Bas d''Avignon - Clos d''Orville** (7 254)'
+- '**Gambetta-Richelieu** (6 434) ⚠️ quartier proche du centre'
+- Mas de Mingue (2 853) · Némausus-Jonquilles - Haute Magaille - Oliviers (2 803)
+  · Route de Beaucaire (1 173)
+lecture:
+- Nîmes est un **grand marché liquide** (revente plus facile qu'à Lunel) avec un vrai
+  public étudiant, mais ses **prix au m² sont 30 % au-dessus de Béziers** pour des
+  loyers comparables.
+- 'Les seules pistes : **studios / T1** (meilleur loyer au m²) et **T2 sous 1 100
+  €/m²**, en évitant les QPV. Sa **taxe foncière très élevée** pèse sur chaque bien.'
+- La hausse de la vacance (+3,6 points en 6 ans) est un **signal d'alerte** sur la
+  demande.
+avocat:
+- 'La taxe foncière à 64,5 % peut coûter 2 à 3 mois de loyer : les biens types sont
+  peut-être **trop optimistes**.'
+- Les biens les moins chers de périphérie sont souvent en QPV ou en copropriété dégradée.
+- 'Le loyer d''un studio dépend du calendrier universitaire : 1,5 mois de vacance
+  est un minimum.'
+scores:
+- 'Demande ville : **4/6** (58 % de locataires, étudiants, mais vacance de 11,1 %
+  en hausse).'
+- 'Dynamique : population **1/3** (+0,8 % en 6 ans) · prix **2/4** (+10 % sur 4 ans,
+  irrégulier) · emploi/projets **1/3** (chômage 18 %) → **4/10**.'
+lacunes:
+- Loyers meublés par typologie (comparables réels).
+- Taux de taxe foncière officiel (REI) et effet réel par bien.
+- Hausse des droits de mutation du Gard.
+- Effectifs de l'université, projets, employeurs.
+- Contours des QPV à l'adresse.
+sources:
+- - DVF géolocalisées — data.gouv.fr
+  - https://files.data.gouv.fr/geo-dvf/latest/csv/
+- - INSEE — Dossier complet 30189
+  - https://www.insee.fr/fr/statistiques/2011101?geo=COM-30189
+- - INSEE Flash Occitanie — QPV 2024
+  - https://www.insee.fr/fr/statistiques/8302476
+- - API Géorisques
+  - https://georisques.gouv.fr/api/v1/gaspar/risques
+- - MoneyVox — Nîmes décembre 2025
+  - https://www.moneyvox.fr/immobilier/actualites/106615/immobilier-a-nimes-ce-quil-faut-savoir-sur-les-prix-a-achat-et-a-la-location-en-decembre
+- - Meilleurtaux — Nîmes mars 2026
+  - https://www.meilleurtaux.com/credit-immobilier/actualites/2026-mars/immobilier-a-nimes-prix-en-hausse-loyers-stables.html
+- - residenceetudiante.fr — Nîmes
+  - https://www.residenceetudiante.fr/residence-etudiante-nimes.html
+- - location-etudiant.fr — T2 Nîmes
+  - https://www.location-etudiant.fr/logement-etudiant/Nimes-30189-T2-2.html
+- - Habity — finances locales Nîmes
+  - https://habity.fr/ville/nimes-30/finance
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    30189
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    '2021':
+      n: 1938
+      mediane_eur_m2: 1981
+      q1_eur_m2: 1466
+      q3_eur_m2: 2513
+      mediane_prix: 102350
+      mediane_surface: 59.0
+    '2022':
+      n: 2005
+      mediane_eur_m2: 2108
+      q1_eur_m2: 1592
+      q3_eur_m2: 2619
+      mediane_prix: 109277
+      mediane_surface: 58.0
+    '2023':
+      n: 1709
+      mediane_eur_m2: 2194
+      q1_eur_m2: 1578
+      q3_eur_m2: 2742
+      mediane_prix: 107000
+      mediane_surface: 57.0
+    '2024':
+      n: 1467
+      mediane_eur_m2: 2035
+      q1_eur_m2: 1459
+      q3_eur_m2: 2600
+      mediane_prix: 98000
+      mediane_surface: 58.0
+    '2025':
+      n: 1666
+      mediane_eur_m2: 2176
+      q1_eur_m2: 1576
+      q3_eur_m2: 2702
+      mediane_prix: 106200
+      mediane_surface: 57.5
+  evolution_mediane:
+    1_an: 0.069
+    3_ans: 0.032
+    4_ans: 0.098
+  par_typologie_2024_2025:
+    T1:
+      n: 569
+      mediane_eur_m2: 2407
+      q1_eur_m2: 1923
+      q3_eur_m2: 2826
+      mediane_prix: 57000
+      mediane_surface: 24.0
+    T2:
+      n: 860
+      mediane_eur_m2: 2296
+      q1_eur_m2: 1760
+      q3_eur_m2: 2816
+      mediane_prix: 99000
+      mediane_surface: 44.0
+    T3:
+      n: 904
+      mediane_eur_m2: 2018
+      q1_eur_m2: 1478
+      q3_eur_m2: 2556
+      mediane_prix: 128935
+      mediane_surface: 65.0
+    T4+:
+      n: 800
+      mediane_eur_m2: 1665
+      q1_eur_m2: 1037
+      q3_eur_m2: 2298
+      mediane_prix: 132150
+      mediane_surface: 81.0
+  par_typologie_2021_2022:
+    T1:
+      n: 634
+      mediane_eur_m2: 2222
+      q1_eur_m2: 1791
+      q3_eur_m2: 2756
+      mediane_prix: 55000
+      mediane_surface: 24.0
+    T2:
+      n: 1116
+      mediane_eur_m2: 2217
+      q1_eur_m2: 1825
+      q3_eur_m2: 2657
+      mediane_prix: 97000
+      mediane_surface: 44.0
+    T3:
+      n: 1162
+      mediane_eur_m2: 2040
+      q1_eur_m2: 1556
+      q3_eur_m2: 2583
+      mediane_prix: 131825
+      mediane_surface: 65.0
+    T4+:
+      n: 1031
+      mediane_eur_m2: 1666
+      q1_eur_m2: 1082
+      q3_eur_m2: 2185
+      mediane_prix: 130000
+      mediane_surface: 80.0
+  par_distance_au_centre_2024_2025:
+    centre:
+    - 43.8384
+    - 4.3561
+    zones:
+      hypercentre (< 600 m):
+        tous:
+          n: 576
+          mediane_eur_m2: 2382
+          q1_eur_m2: 1838
+          q3_eur_m2: 2872
+          mediane_prix: 104900
+          mediane_surface: 48.0
+        T1:
+          n: 150
+          mediane_eur_m2: 2572
+          q1_eur_m2: 2140
+          q3_eur_m2: 3059
+          mediane_prix: 65255
+          mediane_surface: 27.0
+        T2:
+          n: 204
+          mediane_eur_m2: 2268
+          q1_eur_m2: 1759
+          q3_eur_m2: 2819
+          mediane_prix: 100000
+          mediane_surface: 44.0
+        T3:
+          n: 140
+          mediane_eur_m2: 2262
+          q1_eur_m2: 1726
+          q3_eur_m2: 2797
+          mediane_prix: 142170
+          mediane_surface: 68.0
+      péricentre (600 m – 1,5 km):
+        tous:
+          n: 1360
+          mediane_eur_m2: 2206
+          q1_eur_m2: 1748
+          q3_eur_m2: 2705
+          mediane_prix: 113100
+          mediane_surface: 57.0
+        T1:
+          n: 251
+          mediane_eur_m2: 2407
+          q1_eur_m2: 2024
+          q3_eur_m2: 2874
+          mediane_prix: 57475
+          mediane_surface: 24.0
+        T2:
+          n: 383
+          mediane_eur_m2: 2262
+          q1_eur_m2: 1836
+          q3_eur_m2: 2805
+          mediane_prix: 95000
+          mediane_surface: 43.0
+        T3:
+          n: 411
+          mediane_eur_m2: 2086
+          q1_eur_m2: 1708
+          q3_eur_m2: 2605
+          mediane_prix: 135000
+          mediane_surface: 65.0
+      périphérie (> 1,5 km):
+        tous:
+          n: 1195
+          mediane_eur_m2: 1717
+          q1_eur_m2: 1013
+          q3_eur_m2: 2460
+          mediane_prix: 88560
+          mediane_surface: 64.0
+        T1:
+          n: 168
+          mediane_eur_m2: 2210
+          q1_eur_m2: 1500
+          q3_eur_m2: 2595
+          mediane_prix: 49000
+          mediane_surface: 23.0
+        T2:
+          n: 271
+          mediane_eur_m2: 2391
+          q1_eur_m2: 1725
+          q3_eur_m2: 2825
+          mediane_prix: 102000
+          mediane_surface: 45.0
+        T3:
+          n: 353
+          mediane_eur_m2: 1734
+          q1_eur_m2: 985
+          q3_eur_m2: 2431
+          mediane_prix: 110000
+          mediane_surface: 65.0
+    centre_libelle: centre-ville (coordonnées approximatives)
+insee:
+  source: INSEE, Dossier complet COM-30189 (https://www.insee.fr/fr/statistiques/2011101?geo=COM-30189)
+  date_consultation: '2026-12-01'
+  population:
+    '1968': 123292.0
+    '1975': 127933.0
+    '1982': 124220.0
+    '1990': 128471.0
+    '1999': 133424.0
+    '2007': 143468.0
+    '2012': 146709.0
+    '2017': 150610.0
+    '2023': 151839.0
+  logements_vacants_pct:
+    '2012': 9.6
+    '2017': 7.5
+    '2023': 11.1
+  locataires_pct_rp: 57.9
+  anciennete_emmenagement_locataires_ans: 7.9
+  hlm_pct_rp: 17.3
+  rp_1_piece_pct: 8.8
+  rp_2_pieces_pct: 19.8
+  chomage_15_64_pct:
+    '2012': 21.9
+    '2017': 21.8
+    '2023': 18.0
+  etudiants_15_64_pct: 13.6
+  scolarises_18_24: 10268.0
+  niveau_vie_median_eur: 20830.0
+  taux_pauvrete_pct: 32.4
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1)
+  date_consultation: '2026-12-01'
+  risques_commune:
+  - Mouvement de terrain
+  - Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines,
+    hors mines)
+  - Eboulement ou chutes de pierres et de blocs
+  - Glissement de terrain
+  - Tassements différentiels
+  - Séisme
+  - Feu de forêt
+  - Radon
+  - Transport de marchandises dangereuses
+  - Affaissement minier
+  - Effondrements localisés
+  - Glissements ou mouvements de pente
+  - Emissions en surface de gaz de mine
+  sismicite: 2 - FAIBLE
+  radon_classe: '1'
+  pprn:
+  - id: 30DDTM20130033
+    nom: PPRN-I - Nîmes
+    type: PPRN-I
+    modification: 19/11/2026
+  catnat:
+    total: 32
+    par_type:
+      Tempête: 1
+      Inondations et/ou Coulées de Boue: 22
+      Mouvement de Terrain: 1
+      Glissement de Terrain: 1
+      Sécheresse: 7
+    derniers:
+    - 07/09/2022 Inondations et/ou Coulées de Boue
+    - 01/04/2023 Sécheresse
+    - 10/03/2024 Inondations et/ou Coulées de Boue
+    - 19/10/2026 Inondations et/ou Coulées de Boue
+  argiles_au_centre: Exposition moyenne
+loyers:
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 15
+      central: 18
+      haut: 21
+    T2:
+      bas: 11.5
+      central: 13
+      haut: 14.5
+    T3:
+      bas: 9.5
+      central: 11
+      haut: 12.5
+  methode: aucune donnée officielle par typologie téléchargeable (CSV carte des loyers
+    inaccessible depuis la session) ; fourchettes construites à partir des sources
+    secondaires listées en 1.2, avec un loyer au m² plus élevé pour les petites surfaces.
+    À remplacer par 3 comparables meublés récents par typologie.
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T1 commune (médiane DVF)
+  typo: T1
+  surface: 24.0
+  prix: 57768
+  vacance: 1.5
+- nom: T2 commune (médiane DVF)
+  typo: T2
+  surface: 44.0
+  prix: 101024
+  vacance: 1
+- nom: T2 commune (1er quartile DVF)
+  typo: T2
+  surface: 44.0
+  prix: 77440
+- nom: T3 commune (médiane DVF)
+  typo: T3
+  surface: 65.0
+  prix: 131170
+  vacance: 1
+- nom: T1 hypercentre (médiane DVF)
+  typo: T1
+  surface: 27.0
+  prix: 69444
+  vacance: 1.5
+- nom: T2 hypercentre (médiane DVF)
+  typo: T2
+  surface: 44.0
+  prix: 99792
+  vacance: 1
+- nom: T3 hypercentre (médiane DVF)
+  typo: T3
+  surface: 68.0
+  prix: 153816
+  vacance: 1

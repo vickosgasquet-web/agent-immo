@@ -1,0 +1,258 @@
+ville: Castelnau-le-Lez
+code_insee: '34057'
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+fichier: castelnau-le-lez
+role: métropole de Montpellier — patrimonial
+en_bref:
+- Commune de la **métropole de Montpellier**, hors encadrement des loyers (dispositif
+  limité à Montpellier).
+- 'Voir la synthèse comparative `data/marches/synthese-zones.md` : **aucun autofinancement
+  possible** au prix du marché (décote nécessaire > 59 %).'
+faits_prix_secondaires: []
+faits_loyers:
+- 'Pas de source spécifique : hypothèses dérivées de Montpellier (légèrement inférieures).'
+- 'Encadrement : **non concerné**.'
+faits_dynamique: []
+faits_fiscalite:
+- Taux communal de taxe foncière bâti voté à **51,95 % en 2025** (54,11 % en 2024),
+  d'après la délibération municipale (via recherche web).
+- 'Droits de mutation de l''Hérault à 5 % depuis avril/mai 2025, jusqu''au 31/03/2028
+  (legifiscal, Banque des Territoires) : hypothèse de frais à 8 % confirmée.'
+qpv:
+- Aucun QPV recensé sur la commune (INSEE, 2024).
+lecture:
+- 'Prix de 3 000 à 4 800 €/m² pour des loyers proches de Montpellier hors centre :
+  rendement brut de 3,3 à 5,5 %. **Hors cible pour l''autofinancement.**'
+avocat:
+- 'Les loyers sont des hypothèses dérivées : confiance très faible.'
+scores:
+- 'Demande ville et dynamique : à calculer si une annonce exceptionnelle s''y présente.'
+lacunes:
+- Loyers réels.
+- Taxe foncière.
+sources:
+- - DVF géolocalisées — data.gouv.fr
+  - https://files.data.gouv.fr/geo-dvf/latest/csv/
+- - INSEE — Dossier complet 34057
+  - https://www.insee.fr/fr/statistiques/2011101?geo=COM-34057
+- - API Géorisques
+  - https://georisques.gouv.fr/api/v1/gaspar/risques
+- - legifiscal — hausse DMTO 2025
+  - https://www.legifiscal.fr/actualites-fiscales/4107-frais-notaire-hausse-05-point-votee-27-departements.html
+- - Castelnau-le-Lez — vote des taux
+  - https://castelnau-le-lez.fr/app/uploads/2024/12/04-Vote-des-taux-tampon.pdf
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    34057
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    '2021':
+      n: 288
+      mediane_eur_m2: 3579
+      q1_eur_m2: 2944
+      q3_eur_m2: 4152
+      mediane_prix: 176000
+      mediane_surface: 57.0
+    '2022':
+      n: 333
+      mediane_eur_m2: 3821
+      q1_eur_m2: 3304
+      q3_eur_m2: 4317
+      mediane_prix: 179970
+      mediane_surface: 49.0
+    '2023':
+      n: 302
+      mediane_eur_m2: 3864
+      q1_eur_m2: 3335
+      q3_eur_m2: 4415
+      mediane_prix: 180000
+      mediane_surface: 49.0
+    '2024':
+      n: 221
+      mediane_eur_m2: 3789
+      q1_eur_m2: 3333
+      q3_eur_m2: 4309
+      mediane_prix: 172839
+      mediane_surface: 45.0
+    '2025':
+      n: 289
+      mediane_eur_m2: 3855
+      q1_eur_m2: 3361
+      q3_eur_m2: 4342
+      mediane_prix: 184200
+      mediane_surface: 54.0
+  evolution_mediane:
+    1_an: 0.017
+    3_ans: 0.009
+    4_ans: 0.077
+  par_typologie_2024_2025:
+    T1:
+      n: 89
+      mediane_eur_m2: 4140
+      q1_eur_m2: 3571
+      q3_eur_m2: 4650
+      mediane_prix: 103690
+      mediane_surface: 26.0
+    T2:
+      n: 188
+      mediane_eur_m2: 3946
+      q1_eur_m2: 3600
+      q3_eur_m2: 4289
+      mediane_prix: 163550
+      mediane_surface: 42.0
+    T3:
+      n: 150
+      mediane_eur_m2: 3794
+      q1_eur_m2: 3265
+      q3_eur_m2: 4331
+      mediane_prix: 235000
+      mediane_surface: 62.0
+    T4+:
+      n: 83
+      mediane_eur_m2: 3044
+      q1_eur_m2: 2737
+      q3_eur_m2: 3748
+      mediane_prix: 247730
+      mediane_surface: 80.0
+  par_typologie_2021_2022:
+    T1:
+      n: 98
+      mediane_eur_m2: 4036
+      q1_eur_m2: 3614
+      q3_eur_m2: 4412
+      mediane_prix: 100000
+      mediane_surface: 26.0
+    T2:
+      n: 208
+      mediane_eur_m2: 3856
+      q1_eur_m2: 3497
+      q3_eur_m2: 4199
+      mediane_prix: 163138
+      mediane_surface: 42.0
+    T3:
+      n: 191
+      mediane_eur_m2: 3629
+      q1_eur_m2: 3053
+      q3_eur_m2: 4199
+      mediane_prix: 225000
+      mediane_surface: 62.0
+    T4+:
+      n: 124
+      mediane_eur_m2: 2934
+      q1_eur_m2: 2557
+      q3_eur_m2: 3640
+      mediane_prix: 226813
+      mediane_surface: 80.0
+insee:
+  source: INSEE, Dossier complet COM-34057 (https://www.insee.fr/fr/statistiques/2011101?geo=COM-34057)
+  date_consultation: '2026-12-01'
+  population:
+    '1968': 8169.0
+    '1975': 9339.0
+    '1982': 9884.0
+    '1990': 11043.0
+    '1999': 14214.0
+    '2007': 15201.0
+    '2012': 16664.0
+    '2017': 20480.0
+    '2023': 26058.0
+  logements_vacants_pct:
+    '2012': 5.8
+    '2017': 7.0
+    '2023': 5.1
+  locataires_pct_rp: 51.7
+  anciennete_emmenagement_locataires_ans: 4.2
+  hlm_pct_rp: 10.9
+  rp_1_piece_pct: 10.5
+  rp_2_pieces_pct: 24.5
+  chomage_15_64_pct:
+    '2012': 13.0
+    '2017': 12.7
+    '2023': 10.4
+  etudiants_15_64_pct: 10.8
+  scolarises_18_24: 1682.0
+  niveau_vie_median_eur: 28200.0
+  taux_pauvrete_pct: 14.7
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1)
+  date_consultation: '2026-12-01'
+  risques_commune:
+  - Inondation
+  - Par une crue torrentielle ou à montée rapide de cours d'eau
+  - Mouvement de terrain
+  - Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines,
+    hors mines)
+  - Eboulement ou chutes de pierres et de blocs
+  - Glissement de terrain
+  - Tassements différentiels
+  - Séisme
+  - Feu de forêt
+  - Radon
+  - Transport de marchandises dangereuses
+  sismicite: 2 - FAIBLE
+  radon_classe: '2'
+  pprn:
+  - id: 34DDTM19880002
+    nom: PPRI_Lez_BasseVallee
+    type: PPRN-I
+    modification: 22/01/2025
+  - id: 34DDTM20160004
+    nom: Castelnau-le-Lez
+    type: PPRN-I
+    modification: 23/10/2025
+  catnat:
+    total: 21
+    par_type:
+      Tempête: 1
+      Inondations et/ou Coulées de Boue: 15
+      Sécheresse: 5
+    derniers:
+    - 06/09/2022 Inondations et/ou Coulées de Boue
+    - 01/10/2023 Sécheresse
+    - 19/12/2025 Inondations et/ou Coulées de Boue
+    - 29/09/2026 Inondations et/ou Coulées de Boue
+loyers:
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 18
+      central: 20
+      haut: 22
+    T2:
+      bas: 14
+      central: 15
+      haut: 16.5
+    T3:
+      bas: 12
+      central: 13.5
+      haut: 15
+  methode: aucune donnée officielle par typologie téléchargeable (CSV carte des loyers
+    inaccessible depuis la session) ; fourchettes construites à partir des sources
+    secondaires listées en 1.2, avec un loyer au m² plus élevé pour les petites surfaces.
+    À remplacer par 3 comparables meublés récents par typologie.
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T1 commune (médiane DVF)
+  typo: T1
+  surface: 26.0
+  prix: 107640
+  vacance: 1.5
+- nom: T2 commune (médiane DVF)
+  typo: T2
+  surface: 42.0
+  prix: 165732
+  vacance: 1
+- nom: T2 commune (1er quartile DVF)
+  typo: T2
+  surface: 42.0
+  prix: 151200
+- nom: T3 commune (médiane DVF)
+  typo: T3
+  surface: 62.0
+  prix: 235228
+  vacance: 1

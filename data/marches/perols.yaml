@@ -1,0 +1,243 @@
+ville: Pérols
+code_insee: '34198'
+date_fiche: '2026-12-01'
+a_rafraichir_apres: '2027-03-01'
+fichier: perols
+role: métropole de Montpellier — patrimonial
+en_bref:
+- Commune de la **métropole de Montpellier**, hors encadrement des loyers (dispositif
+  limité à Montpellier).
+- 'Voir la synthèse comparative `data/marches/synthese-zones.md` : **aucun autofinancement
+  possible** au prix du marché (décote nécessaire > 59 %).'
+faits_prix_secondaires: []
+faits_loyers:
+- 'Pas de source spécifique : hypothèses dérivées de Montpellier (légèrement inférieures).'
+- 'Encadrement : **non concerné**.'
+faits_dynamique: []
+faits_fiscalite:
+- 'Taux de taxe foncière : non recherché à ce stade.'
+- 'Droits de mutation de l''Hérault à 5 % depuis avril/mai 2025, jusqu''au 31/03/2028
+  (legifiscal, Banque des Territoires) : hypothèse de frais à 8 % confirmée.'
+qpv:
+- Aucun QPV recensé sur la commune (INSEE, 2024).
+lecture:
+- 'Prix de 3 000 à 4 800 €/m² pour des loyers proches de Montpellier hors centre :
+  rendement brut de 3,3 à 5,5 %. **Hors cible pour l''autofinancement.**'
+avocat:
+- 'Les loyers sont des hypothèses dérivées : confiance très faible.'
+scores:
+- 'Demande ville et dynamique : à calculer si une annonce exceptionnelle s''y présente.'
+lacunes:
+- Loyers réels.
+- Taxe foncière.
+sources:
+- - DVF géolocalisées — data.gouv.fr
+  - https://files.data.gouv.fr/geo-dvf/latest/csv/
+- - INSEE — Dossier complet 34198
+  - https://www.insee.fr/fr/statistiques/2011101?geo=COM-34198
+- - API Géorisques
+  - https://georisques.gouv.fr/api/v1/gaspar/risques
+- - legifiscal — hausse DMTO 2025
+  - https://www.legifiscal.fr/actualites-fiscales/4107-frais-notaire-hausse-05-point-votee-27-departements.html
+dvf:
+  source: DVF géolocalisées (Etalab/DGFiP), files.data.gouv.fr/geo-dvf/latest, commune
+    34198
+  genere_le: '2026-12-01'
+  filtre: ventes d'un seul appartement ancien (hors VEFA), 9–200 m², 300–10 000 €/m²,
+    dépendances tolérées
+  periode: 2021–2025
+  par_annee:
+    '2021':
+      n: 30
+      mediane_eur_m2: 4128
+      q1_eur_m2: 3425
+      q3_eur_m2: 4725
+      mediane_prix: 227500
+      mediane_surface: 51.0
+    '2022':
+      n: 32
+      mediane_eur_m2: 4413
+      q1_eur_m2: 3671
+      q3_eur_m2: 4888
+      mediane_prix: 217400
+      mediane_surface: 51.0
+    '2023':
+      n: 26
+      mediane_eur_m2: 4778
+      q1_eur_m2: 4284
+      q3_eur_m2: 5120
+      mediane_prix: 252625
+      mediane_surface: 53.0
+    '2024':
+      n: 24
+      mediane_eur_m2: 4382
+      q1_eur_m2: 4000
+      q3_eur_m2: 5245
+      mediane_prix: 223775
+      mediane_surface: 60.0
+    '2025':
+      n: 30
+      mediane_eur_m2: 4255
+      q1_eur_m2: 3298
+      q3_eur_m2: 4838
+      mediane_prix: 228000
+      mediane_surface: 54.5
+  evolution_mediane:
+    1_an: -0.029
+    3_ans: -0.036
+    4_ans: 0.031
+  par_typologie_2024_2025:
+    T1:
+      n: 4
+      mediane_eur_m2: 4700
+      q1_eur_m2: 3568
+      q3_eur_m2: 5708
+      mediane_prix: 113450
+      mediane_surface: 21.0
+    T2:
+      n: 21
+      mediane_eur_m2: 4420
+      q1_eur_m2: 3744
+      q3_eur_m2: 5181
+      mediane_prix: 190000
+      mediane_surface: 43.0
+    T3:
+      n: 26
+      mediane_eur_m2: 4212
+      q1_eur_m2: 3516
+      q3_eur_m2: 4838
+      mediane_prix: 297500
+      mediane_surface: 65.5
+    T4+:
+      n: 3
+      mediane_eur_m2: 4127
+      q1_eur_m2: 3936
+      q3_eur_m2: 4130
+      mediane_prix: 317770
+      mediane_surface: 77.0
+  par_typologie_2021_2022:
+    T1:
+      n: 7
+      mediane_eur_m2: 2923
+      q1_eur_m2: 2714
+      q3_eur_m2: 3257
+      mediane_prix: 76000
+      mediane_surface: 26.0
+    T2:
+      n: 26
+      mediane_eur_m2: 4633
+      q1_eur_m2: 3966
+      q3_eur_m2: 4998
+      mediane_prix: 186750
+      mediane_surface: 43.0
+    T3:
+      n: 23
+      mediane_eur_m2: 4369
+      q1_eur_m2: 3732
+      q3_eur_m2: 4583
+      mediane_prix: 286500
+      mediane_surface: 67.0
+    T4+:
+      n: 6
+      mediane_eur_m2: 4198
+      q1_eur_m2: 3820
+      q3_eur_m2: 4534
+      mediane_prix: 375000
+      mediane_surface: 83.5
+insee:
+  source: INSEE, Dossier complet COM-34198 (https://www.insee.fr/fr/statistiques/2011101?geo=COM-34198)
+  date_consultation: '2026-12-01'
+  population:
+    '1968': 2203.0
+    '1975': 3440.0
+    '1982': 4422.0
+    '1990': 6595.0
+    '1999': 7731.0
+    '2007': 8515.0
+    '2012': 8788.0
+    '2017': 8985.0
+    '2023': 9615.0
+  logements_vacants_pct:
+    '2012': 5.4
+    '2017': 5.8
+    '2023': 5.8
+  locataires_pct_rp: 32.9
+  anciennete_emmenagement_locataires_ans: 6.0
+  hlm_pct_rp: 3.5
+  rp_1_piece_pct: 8.0
+  rp_2_pieces_pct: 11.5
+  chomage_15_64_pct:
+    '2012': 13.6
+    '2017': 12.6
+    '2023': 10.8
+  etudiants_15_64_pct: 10.1
+  scolarises_18_24: 457.0
+  niveau_vie_median_eur: 30080.0
+  taux_pauvrete_pct: 10.0
+risques:
+  source: API Géorisques (georisques.gouv.fr/api/v1)
+  date_consultation: '2026-12-01'
+  risques_commune:
+  - Inondation
+  - Par une crue torrentielle ou à montée rapide de cours d'eau
+  - Par remontées de nappes naturelles
+  - Mouvement de terrain
+  - Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines,
+    hors mines)
+  - Tassements différentiels
+  - Radon
+  - Transport de marchandises dangereuses
+  sismicite: 1 - TRES FAIBLE
+  radon_classe: '1'
+  pprn:
+  - id: 34DDTM20160002
+    nom: PPRI_Pérols
+    type: PPRN-I
+    modification: 14/04/2025
+  catnat:
+    total: 11
+    par_type:
+      Inondations et/ou Coulées de Boue: 9
+      Tempête: 1
+      Chocs Mécaniques liés à l'action des Vagues: 1
+    derniers:
+    - 29/09/2014 Inondations et/ou Coulées de Boue
+    - 23/08/2015 Inondations et/ou Coulées de Boue
+    - 19/12/2025 Inondations et/ou Coulées de Boue
+    - 29/09/2026 Inondations et/ou Coulées de Boue
+loyers:
+  hypothese_meuble_hc_eur_m2:
+    T1:
+      bas: 18
+      central: 20
+      haut: 22
+    T2:
+      bas: 14
+      central: 15
+      haut: 16.5
+    T3:
+      bas: 12
+      central: 13.5
+      haut: 15
+  methode: aucune donnée officielle par typologie téléchargeable (CSV carte des loyers
+    inaccessible depuis la session) ; fourchettes construites à partir des sources
+    secondaires listées en 1.2, avec un loyer au m² plus élevé pour les petites surfaces.
+    À remplacer par 3 comparables meublés récents par typologie.
+charges_par_defaut:
+  copro_eur_m2_an: 30
+  taxe_fonciere_mois_loyer: 1.5
+biens_types:
+- nom: T2 commune (médiane DVF)
+  typo: T2
+  surface: 43.0
+  prix: 190060
+  vacance: 1
+- nom: T2 commune (1er quartile DVF)
+  typo: T2
+  surface: 43.0
+  prix: 160992
+- nom: T3 commune (médiane DVF)
+  typo: T3
+  surface: 65.5
+  prix: 275886
+  vacance: 1
