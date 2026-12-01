@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 9f66ed97-d07a-4b54-b5f6-bd39eb11252f).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: marsillargues-20261201-002
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t1-marsillargues-34590-96dd4723-250d-4344-a3e8-1b177c9f0dd4/
+  site: orpi.com
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/9f66ed97-d07a-4b54-b5f6-bd39eb11252f
+faits:
+  titre: T2 en duplex sans travaux avec cave
+  ville: Marsillargues
+  code_insee: '34151'
+  quartier: null
+  adresse_approx: null
+  lat: 43.6642
+  lon: 4.18193
+  prix: 119900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 41
+  pieces: 2
+  etage: 2
+  ascenseur: false
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 852
+  taxe_fonciere: null
+  nb_lots: null
+  etat: sans travaux
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-14'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2e étage sans ascenseur d'un immeuble de caractère ; charges 852 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

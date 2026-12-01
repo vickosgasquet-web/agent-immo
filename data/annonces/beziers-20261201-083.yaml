@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 220f4a4f-efd2-4aaa-95f5-97c15eef08a7).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-083
+source:
+  url: https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP923126
+  site: Citya
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/220f4a4f-efd2-4aaa-95f5-97c15eef08a7
+faits:
+  titre: Appartement vendu loué – locataire depuis 2006
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Nord
+  adresse_approx: null
+  lat: 43.3581
+  lon: 3.22138
+  prix: 88000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 49
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1150
+  taxe_fonciere: 1030
+  nb_lots: 55
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-15'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: locataire en place depuis le 10/11/2006, à jour de ses paiements (loyer non indiqué)
+  description: Taxe foncière 1 030 € ; charges 1 150 €/an ; copropriété de 55 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Bien loué mais loyer non indiqué : demander le bail.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

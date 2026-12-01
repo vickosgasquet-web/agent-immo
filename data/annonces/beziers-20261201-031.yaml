@@ -1,0 +1,62 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 886f63d6-11da-4625-9a5f-6b719ad77f12).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-031
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2078320
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/886f63d6-11da-4625-9a5f-6b719ad77f12
+faits:
+  titre: T3 59 m² sous bail commercial (résidence de tourisme)
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.3448
+  lon: 3.22229
+  prix: 95000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 59
+  pieces: 3
+  etage: 2
+  ascenseur: true
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 212
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: true
+  date_publication: '2026-11-20'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: bail commercial en cours, loyer minimum 6 208,53 € TTC/an + loyers complémentaires selon l'exploitation
+  description: 2e étage, 2 parkings ; charges de copropriété prises en charge par l'exploitant (hors taxe foncière)
+    ; copropriété de 212 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Résidence de tourisme sous bail commercial : rendement fixé par l''exploitant, revente difficile ; l''analyse
+    au loyer de marché n''est pas pertinente.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 7ae023b3-9509-4065-91fa-e60d3239d4c7).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-014
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111507191.html
+  site: lefigaro.fr
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/7ae023b3-9509-4065-91fa-e60d3239d4c7
+faits:
+  titre: T2 46 m² avec terrasse et parking – Bonaval
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Nord (Bonaval)
+  adresse_approx: null
+  lat: 43.3636
+  lon: 3.20912
+  prix: 109000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 46
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 480
+  taxe_fonciere: null
+  nb_lots: 144
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: true
+  date_publication: '2026-12-01'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Copropriété de 144 lots ; charges courantes 480 €/an (lefigaro.fr).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

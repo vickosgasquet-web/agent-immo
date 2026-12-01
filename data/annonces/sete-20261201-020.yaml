@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 824ecead-349b-4e99-9d07-ffa5d1be3994).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-020
+source:
+  url: https://www.citya.com/annonces/vente/appartement/sete-34200/TAPP239-967294
+  site: Citya
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/824ecead-349b-4e99-9d07-ffa5d1be3994
+faits:
+  titre: F2 meublé au dernier étage – entre Mont Saint-Clair et port
+  ville: Sète
+  code_insee: '34301'
+  quartier: Centre ville (Mont Saint-Clair / port)
+  adresse_approx: null
+  lat: 43.4085
+  lon: 3.6917
+  prix: 100000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 444
+  taxe_fonciere: 473
+  nb_lots: 41
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-16'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Immeuble ancien ; taxe foncière 473 € ; charges 444 €/an ; copropriété de 41 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

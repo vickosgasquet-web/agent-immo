@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 4bde8b65-7f05-4130-844b-174122b2e741).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-080
+source:
+  url: https://www.laforet.com/agence-immobiliere/beziers/acheter/beziers/maison-4-pieces-53002609
+  site: laforet.com
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/4bde8b65-7f05-4130-844b-174122b2e741
+faits:
+  titre: Maison de ville 76 m² – centre-ville
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3419
+  lon: 3.21215
+  prix: 95000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 76
+  pieces: 4
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-29'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Beau potentiel d'aménagement ; surface 85 m² selon Jinka, 76 m² dans le texte ; texte d'origine non
+    relu.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

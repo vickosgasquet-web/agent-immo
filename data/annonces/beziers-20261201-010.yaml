@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 48e17584-2018-45ba-8f91-4c2f1c7bc7b4).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-010
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2164515
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/48e17584-2018-45ba-8f91-4c2f1c7bc7b4
+faits:
+  titre: Appartement de caractère 101,65 m², 3 chambres, balcon filant
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.3472
+  lon: 3.22854
+  prix: 128000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 101
+  pieces: 4
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 360
+  taxe_fonciere: null
+  nb_lots: 10
+  etat: électricité entièrement rénovée en 2026
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-24'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2e et dernier étage d'un petit immeuble ; copropriété de 10 lots ; charges 360 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

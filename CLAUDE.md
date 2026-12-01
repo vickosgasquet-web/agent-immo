@@ -132,6 +132,9 @@ python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/
     navigateur de l'utilisateur (Claude in Chrome), annonces d'origine ouvertes quand une URL publique existe
     (iad, Superimmo, Maisons & Appartements, best-home, Bien Urbain, Homki, DDM, Gens de Confiance) ;
     évaluations (quartier, typologie, emplacement, pénalités) non encore renseignées → valeurs prudentes
+  - 2026-12-01 : 119 annonces de l'alerte Jinka « Alerte appart » (Béziers 88, Sète 21, Lunel 3, autres 7)
+    importées de la même façon ; 26 annonces (Sète, Marsillargues, Entre-Vignes, Saint-Aunès, La Grande-Motte)
+    non analysées faute de fiche marché (`SansFicheMarche`, signalé dans le résumé) → fiches à créer
 - [ ] Étape 5 — lot de 10 annonces, calibrage de la grille
 - [ ] Étape 6 — tout le stock + dashboard
 - [ ] Étape 7 — automatisation

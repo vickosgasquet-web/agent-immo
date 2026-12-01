@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 0839fbbd-e181-43d8-9616-d6688ce0c798).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-023
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2140267
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/0839fbbd-e181-43d8-9616-d6688ce0c798
+faits:
+  titre: Maison de ville rénovée 70 m², T4
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3478
+  lon: 3.21447
+  prix: 89000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 70
+  pieces: 4
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: électrique individuel
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: rénovée en 2024
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Maison mitoyenne en R+2 ; centre de Béziers.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

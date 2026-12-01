@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 872c414a-cbf8-4da5-b957-c2bb1c9ac6ac).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-060
+source:
+  url: https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP966720
+  site: Citya
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/872c414a-cbf8-4da5-b957-c2bb1c9ac6ac
+faits:
+  titre: T2 au 2e et dernier étage avec balcon
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Nord
+  adresse_approx: null
+  lat: 43.3588
+  lon: 3.22251
+  prix: 94000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 49
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1054
+  taxe_fonciere: 1042
+  nb_lots: 48
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon, terrasse
+  parking: true
+  date_publication: '2026-11-16'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Taxe foncière 1 042 € ; quote-part de charges 1 053,56 €/an ; copropriété de 48 lots ; « pas sous
+    compromis » (citya.com).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

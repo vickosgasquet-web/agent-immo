@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka e3491297-4f21-415d-9ae7-ee0bb7ff8de2).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-062
+source:
+  url: https://www.century21-comminges-beziers-34500.com/trouver_logement/detail/16955053660/
+  site: Century 21
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/e3491297-4f21-415d-9ae7-ee0bb7ff8de2
+faits:
+  titre: T3 70 m² avec véranda – quartier Injalbert
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Boulevard de Genève (Injalbert)
+  adresse_approx: null
+  lat: 43.3375
+  lon: 3.23436
+  prix: 109000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 70
+  pieces: 3
+  etage: 0
+  ascenseur: false
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 730
+  taxe_fonciere: 1389
+  nb_lots: 242
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: true
+  date_publication: '2026-11-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Rez-de-chaussée ; taxe foncière 1 389 € ; charges 730 €/an ; copropriété de 242 lots, pas de procédure.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,58 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka db793123-0045-45ce-b6f5-b5e42ed34da3).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-007
+source:
+  url: https://www.jinka.fr/ad/db793123-0045-45ce-b6f5-b5e42ed34da3
+  site: jinka (flux de l'agence Expertimo, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: T2 35,66 m² (2012) avec balcon et vue étang
+  ville: Sète
+  code_insee: '34301'
+  quartier: Centre ville
+  adresse_approx: null
+  lat: 43.4101
+  lon: 3.6935
+  prix: 114900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 36
+  pieces: 2
+  etage: 4
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 948
+  nb_lots: 138
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon, terrasse
+  parking: true
+  date_publication: '2026-11-28'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 4e et avant-dernier étage avec ascenseur ; taxe foncière 79 €/mois ; copropriété de 138 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 41aaa5e8-1c3c-40d0-833b-f625187d9903).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-045
+source:
+  url: https://www.superimmo.com/annonces/achat-maison-33m-beziers-34500-x12l8is
+  site: Superimmo (Safti)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/41aaa5e8-1c3c-40d0-833b-f625187d9903
+faits:
+  titre: Maison duplex 33 m² plein sud – Les Berges du Canal
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Résidence Les Berges du Canal
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 107000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33
+  pieces: 2
+  etage: 0
+  ascenseur: false
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1160
+  taxe_fonciere: null
+  nb_lots: 610
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: jardin
+  parking: true
+  date_publication: '2026-11-30'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Copropriété de 610 lots ; charges courantes 1 160 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka e87f5309-1e78-40ff-82e2-aaa9125c1264).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: lunel-20261201-003
+source:
+  url: https://www.orpi.com/annonce-vente-maison-t3-lunel-34400-0ba11154-f1a1-45b4-9698-0b267823a7a3/
+  site: orpi.com
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/e87f5309-1e78-40ff-82e2-aaa9125c1264
+faits:
+  titre: Maison de ville T3 R+1 – près des Halles
+  ville: Lunel
+  code_insee: '34145'
+  quartier: Centre-ville (Halles)
+  adresse_approx: null
+  lat: 43.6747
+  lon: 4.13918
+  prix: 59900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 37
+  pieces: 3
+  etage: 0
+  ascenseur: false
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 0
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: quelques travaux
+  exposition: null
+  exterieur: jardin
+  parking: null
+  date_publication: '2026-11-14'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: louée environ 410 €/mois
+  description: 'Monopropriété : aucune charge de copropriété.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

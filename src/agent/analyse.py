@@ -17,6 +17,10 @@ from agent.calculs.stress import executer_stress
 from agent.config import RACINE, Hypotheses
 from agent.marche import dvf
 
+class SansFicheMarche(ValueError):
+    """Commune sans fiche marché et sans loyer d'hypothèse dans l'annonce : analyse impossible sans inventer."""
+
+
 CLES_ESSENTIELLES = {"charges_copro_annuelles": "charges de copropriété", "dpe": "DPE",
                      "taxe_fonciere": "taxe foncière"}
 TRAVAUX_DEFAUT = {"bas": 0, "probable": 3000, "haut": 8000, "confiance": "faible",
@@ -65,7 +69,7 @@ def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
         l = {k: round(g[k] * f["surface"]) for k in ("bas", "central", "haut")}
         l["source"] = f"hypothèse fiche marché {marche['ville']} ({t}, €/m² × surface), confiance faible"
     else:
-        raise ValueError("Ni loyer d'hypothèse dans l'annonce ni fiche marché pour la commune.")
+        raise SansFicheMarche(f"Pas de fiche marché pour {f['ville']} ({f['code_insee']}) ni de loyer d'hypothèse.")
     l["retenu"] = l["bas"] + (l["central"] - l["bas"]) * 0.5
     plafond = hyp.get("loyer_reference_majore_mensuel")
     if plafond is not None and l["retenu"] > plafond:

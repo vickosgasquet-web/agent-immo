@@ -1,0 +1,61 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 425fe3c6-e514-4352-a3cd-57b2cc0dc0cb).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: entre-vignes-20261201-001
+source:
+  url: https://www.superimmo.com/annonces/achat-maison-35m-entre-vignes-34400-x12aju5
+  site: Superimmo
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/425fe3c6-e514-4352-a3cd-57b2cc0dc0cb
+faits:
+  titre: Maison 35 m² en résidence avec piscine – Entre-Vignes (Saint-Christol)
+  ville: Entre-Vignes
+  code_insee: '34246'
+  quartier: Saint-Christol
+  adresse_approx: null
+  lat: 43.7295
+  lon: 4.07816
+  prix: 71500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 312
+  nb_lots: 2
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: jardin
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Sous mandat de gestion (loyer annuel assuré, résiliable) ; taxe foncière environ 312 € ; charges
+    incluant eau, électricité, jardinier, piscine.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Bien sous mandat de gestion en résidence : vérifier le contrat.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

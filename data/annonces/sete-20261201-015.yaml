@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka cb5462db-cd87-4798-8051-c52a8b20efb1).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-015
+source:
+  url: https://www.lifehome.fr/vente/appartement-t2-2-pieces-sete-34200,VA3511
+  site: lifehome
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/cb5462db-cd87-4798-8051-c52a8b20efb1
+faits:
+  titre: T2 rénové avec balcon et ascenseur – Sète centre
+  ville: Sète
+  code_insee: '34301'
+  quartier: L'Île sud
+  adresse_approx: null
+  lat: 43.4031
+  lon: 3.6984
+  prix: 117000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 32
+  pieces: 2
+  etage: 1
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 660
+  taxe_fonciere: 967
+  nb_lots: 49
+  etat: rénové (salle d'eau neuve)
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-25'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 1er étage ; 18 lots d'habitation (49 lots au total) ; charges 660 €/an ; taxe foncière 967 €.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

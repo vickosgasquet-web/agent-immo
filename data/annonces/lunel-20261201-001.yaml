@@ -1,0 +1,58 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 4a7468c1-ba29-4f39-8ef5-0833b9d47329).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: lunel-20261201-001
+source:
+  url: https://www.jinka.fr/ad/4a7468c1-ba29-4f39-8ef5-0833b9d47329
+  site: jinka (flux de l'agence Comptoir Immobilier de France, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: 2 pièces 41 m² rénové en 2025, vendu loué meublé
+  ville: Lunel
+  code_insee: '34145'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 125000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 41
+  pieces: 2
+  etage: null
+  ascenseur: false
+  dpe: D
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 20
+  etat: entièrement rénové en 2025 (plomberie, électricité, isolation, sols, salle d'eau)
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-27'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: meublé, 730 € CC/mois, bail en cours jusqu'au 27/06/2027
+  description: Copropriété calme de 20 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 7b9e0027-5fb1-4ead-8c9e-16a39ad08b4e).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-067
+source:
+  url: https://www.century21-comminges-beziers.com/trouver_logement/detail/16199194152/
+  site: Century 21
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/7b9e0027-5fb1-4ead-8c9e-16a39ad08b4e
+faits:
+  titre: Appartement spacieux 80 m² au cœur de Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3463
+  lon: 3.2189
+  prix: 117000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 80
+  pieces: 3
+  etage: 4
+  ascenseur: false
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1900
+  taxe_fonciere: 1662
+  nb_lots: 50
+  etat: null
+  travaux_mentionnes: quelques travaux de rafraîchissement
+  exposition: null
+  exterieur: balcon, terrasse
+  parking: null
+  date_publication: '2026-11-10'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 4e étage ; taxe foncière 1 662 € ; charges 1 900 €/an ; copropriété de 50 lots, pas de procédure.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

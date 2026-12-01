@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 0b9ec4e8-aeda-4f35-b8e9-ed26c8383960).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-076
+source:
+  url: https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP964763
+  site: Citya
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/0b9ec4e8-aeda-4f35-b8e9-ed26c8383960
+faits:
+  titre: T2 vendu loué – résidence récente
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Boulevard de Genève
+  adresse_approx: null
+  lat: 43.3375
+  lon: 3.22673
+  prix: 100000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: A
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1124
+  taxe_fonciere: 1040
+  nb_lots: 59
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué 488 € + 62 € de charges
+  description: 2e étage ; taxe foncière 1 040 € ; charges 1 123,86 €/an ; copropriété de 59 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

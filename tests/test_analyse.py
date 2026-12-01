@@ -60,3 +60,10 @@ def test_historique_baisse_et_doublon():
     assert e["statut"] == historique.BAISSE and e["urls"] == ["u1", "u2"]
     e2 = historique.enregistrer(h, "b", dict(f, surface=45.6), "u3", jour="2026-12-08")
     assert e2["doublons_possibles"] == ["a"]
+
+
+def test_commune_sans_fiche_marche_ecartee_sans_inventer():
+    import pytest
+    from agent.analyse import SansFicheMarche
+    with pytest.raises(SansFicheMarche):
+        analyser_annonce(annonce(ville="Sète", code_insee="34301"), H)

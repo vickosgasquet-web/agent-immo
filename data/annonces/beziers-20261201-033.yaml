@@ -1,0 +1,58 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 621d80f9-a005-4a56-9276-71926ae4f956).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-033
+source:
+  url: https://www.jinka.fr/ad/621d80f9-a005-4a56-9276-71926ae4f956
+  site: jinka (flux de l'agence Agence.immo, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: Appartement 58 m² vendu loué – 2 min de la place de la Mairie
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique (place de la Mairie)
+  adresse_approx: null
+  lat: 43.34
+  lon: 3.21259
+  prix: 62000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 58
+  pieces: 3
+  etage: 2
+  ascenseur: false
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 1300
+  taxe_fonciere: null
+  nb_lots: 13
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 500 € HC + 100 € de charges
+  description: 2e étage ; copropriété de 13 lots ; charges 1 300 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

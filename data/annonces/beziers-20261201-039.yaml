@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 2dabd6ea-f9c7-4377-a133-faa43bd0a8e7).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-039
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-40m-beziers-34500-x11o799
+  site: Superimmo
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/2dabd6ea-f9c7-4377-a133-faa43bd0a8e7
+faits:
+  titre: T2 40 m² (2017) avec terrasse de 20 m², loué
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Nord
+  adresse_approx: null
+  lat: 43.351
+  lon: 3.21555
+  prix: 124000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40
+  pieces: 2
+  etage: 2
+  ascenseur: false
+  dpe: A
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: true
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué 590 €/mois dont 60 € de charges, bail de 3 ans signé en septembre 2025
+  description: 2e et dernier étage ; « charges de copropriété faibles » ; DPE A.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

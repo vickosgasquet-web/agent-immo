@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka e9fba322-413a-4c38-96b1-bf4b36b6c82a).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-035
+source:
+  url: https://www.superimmo.com/annonces/achat-maison-31m-beziers-34500-x101d9o
+  site: Propriétés Privées (via Superimmo)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/e9fba322-413a-4c38-96b1-bf4b36b6c82a
+faits:
+  titre: Maison T3 en résidence Les Berges du Canal
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Sud-ouest (résidence Les Berges du Canal)
+  adresse_approx: null
+  lat: 43.3272
+  lon: 3.17597
+  prix: 119000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 31
+  pieces: 3
+  etage: 0
+  ascenseur: false
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 900
+  taxe_fonciere: null
+  nb_lots: 320
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse, jardin
+  parking: true
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Copropriété de 320 lots ; charges annuelles 900 €.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

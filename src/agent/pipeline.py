@@ -7,7 +7,7 @@ from pathlib import Path
 import yaml
 
 from agent import historique
-from agent.analyse import analyser_annonce, charger_annonce
+from agent.analyse import SansFicheMarche, analyser_annonce, charger_annonce
 from agent.config import RACINE, charger
 from agent.fiche_bien import fiche
 
@@ -18,12 +18,16 @@ def passage(racine: Path = RACINE) -> str:
     apport, reserve = profil["apport"]["total"], profil["apport"]["reserve_securite"]
     hist_path = racine / "data" / "annonces.json"
     hist = historique.charger(hist_path)
-    resultats = []
+    resultats, ecartees = [], []
     for f in sorted((racine / "data" / "annonces").glob("*.yaml")):
         if f.stem == "MODELE":
             continue
         a = charger_annonce(f)
-        r = analyser_annonce(a, h, racine)
+        try:
+            r = analyser_annonce(a, h, racine)
+        except SansFicheMarche:
+            ecartees.append((a["id"], a["faits"]["ville"]))
+            continue
         (racine / "fiches").mkdir(exist_ok=True)
         (racine / "fiches" / f"{a['id']}.md").write_text(fiche(r, h, apport, reserve), encoding="utf-8")
         n, m = r["note"], r["analyse"].meilleur
@@ -34,12 +38,16 @@ def passage(racine: Path = RACINE) -> str:
             "infos_manquantes": n.infos_manquantes, "drapeaux_rouges": n.drapeaux_rouges})
         resultats.append((r, e))
     historique.sauver(hist, hist_path)
-    return resume(resultats)
+    return resume(resultats, ecartees)
 
 
-def resume(resultats: list) -> str:
+def resume(resultats: list, ecartees: list | None = None) -> str:
+    ecartees = ecartees or []
+    villes = sorted({v for _, v in ecartees})
+    note_ecartees = (f"{len(ecartees)} annonces non analysées faute de fiche marché ({', '.join(villes)}) : "
+                     "créer la fiche de la commune ou renseigner hypotheses.loyer.") if ecartees else ""
     if not resultats:
-        return "Aucune annonce à analyser (data/annonces/ ne contient que le modèle)."
+        return note_ecartees or "Aucune annonce à analyser (data/annonces/ ne contient que le modèle)."
     nouv = [r for r, e in resultats if e["statut"] == historique.NOUVELLE]
     baisses = [r for r, e in resultats if e["statut"] == historique.BAISSE]
     top = sorted((r for r, _ in resultats if r["note"].classement != "Poubelle"), key=lambda r: -r["note"].total)[:3]
@@ -52,6 +60,8 @@ def resume(resultats: list) -> str:
         f = r["annonce"]["faits"]
         L.append(f"- {r['id']} — {f['ville']}, {f['surface']} m², {f['prix']:,} € — {r['note'].total:.0f}/100, "
                  f"CF {r['analyse'].meilleur.cf_apres_impot_mensuel:.0f} €/mois — {r['note'].classement}".replace(",", " "))
+    if note_ecartees:
+        L.append(note_ecartees)
     for r in baisses:
         L.append(f"- Baisse de prix : {r['id']} ({r['annonce']['faits']['prix']:,} €)".replace(",", " "))
     return "\n".join(L)

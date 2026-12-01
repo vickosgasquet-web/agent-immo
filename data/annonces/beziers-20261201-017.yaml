@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 25f3d081-08db-4e05-a790-4fdc0cc33fad).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-017
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2072975
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/25f3d081-08db-4e05-a790-4fdc0cc33fad
+faits:
+  titre: F2 55 m² – jardin des bassins, Carré d'Hort
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne (Jardin des bassins)
+  adresse_approx: null
+  lat: 43.3516
+  lon: 3.22916
+  prix: 92000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 55
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 832
+  taxe_fonciere: null
+  nb_lots: 137
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon, terrasse
+  parking: null
+  date_publication: '2026-11-24'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 3e étage d'une résidence de 4 niveaux ; copropriété de 137 lots ; charges 832 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

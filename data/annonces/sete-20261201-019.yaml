@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 08a26846-aed4-41d8-b371-a277ae9fe57f).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-019
+source:
+  url: https://www.guy-hoquet.com/achat-vente/appartement-2-pieces-sete-34200-1916592
+  site: guy-hoquet.com
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/08a26846-aed4-41d8-b371-a277ae9fe57f
+faits:
+  titre: Appartement 33,75 m² entre gare et Halles
+  ville: Sète
+  code_insee: '34301'
+  quartier: L'Île sud (entre gare et Halles)
+  adresse_approx: null
+  lat: 43.4057
+  lon: 3.6994
+  prix: 124000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 900
+  taxe_fonciere: null
+  nb_lots: 7
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-01'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 3e étage d'un immeuble de 4 étages ; copropriété de 7 lots ; charges 900 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka d1fe9677-1759-4e40-860e-d5fa63625884).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-016
+source:
+  url: https://www.lamy-immobilier.fr/acheter/acheter-un-bien/annonces-de-biens-a-vendre/occitanie/herault-34/sete-34200/appartement-sete-34200-gb00238707
+  site: Lamy Immobilier
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/d1fe9677-1759-4e40-860e-d5fa63625884
+faits:
+  titre: Appartement traversant dans une maison de ville
+  ville: Sète
+  code_insee: '34301'
+  quartier: Centre ville
+  adresse_approx: null
+  lat: 43.4049
+  lon: 3.6915
+  prix: 92000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 32
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-29'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 1er étage ; charges non indiquées.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

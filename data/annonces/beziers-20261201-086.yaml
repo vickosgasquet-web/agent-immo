@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka c37c08c5-ae75-4e55-9740-81ec23af199e).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: beziers-20261201-086
+source:
+  url: https://www.agencedusoleil.com/annonce-immobiliere/vente/appartement/ref-38-11651-AGENCEDUSOLEIL/
+  site: Agence du Soleil
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/c37c08c5-ae75-4e55-9740-81ec23af199e
+faits:
+  titre: T3 74 m² avec vue dégagée – La Renardière / Font Neuve
+  ville: Béziers
+  code_insee: '34032'
+  quartier: La Renardière / Font Neuve
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 99500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 74
+  pieces: 3
+  etage: 2
+  ascenseur: false
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 990
+  taxe_fonciere: 1366
+  nb_lots: 140
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon, terrasse
+  parking: true
+  date_publication: '2026-11-20'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2e étage sans ascenseur, résidence sécurisée ; taxe foncière 1 366 € ; charges 990 €/an ; copropriété
+    de 140 lots, aucune procédure.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

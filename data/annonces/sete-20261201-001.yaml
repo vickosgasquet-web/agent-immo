@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka dd456a63-181e-484c-ae57-e69108414391).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-001
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1295930203A1KIVHAP000
+  site: paruvendu.fr
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/dd456a63-181e-484c-ae57-e69108414391
+faits:
+  titre: T1 bis traversant 30 m² – quartier Haut
+  ville: Sète
+  code_insee: '34301'
+  quartier: Quartier Haut
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 103000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 1
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 846
+  taxe_fonciere: null
+  nb_lots: 6
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-01'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 1er étage d'un immeuble de 6 copropriétaires ; charges 845 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

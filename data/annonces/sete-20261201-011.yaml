@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka f662e71f-c7cd-434d-952b-b320f0f351d9).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: sete-20261201-011
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-62m-sete-34200-x12k56r
+  site: Capifrance (via Superimmo)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/f662e71f-c7cd-434d-952b-b320f0f351d9
+faits:
+  titre: T3 traversant 61,14 m² avec balcon – Château Vert
+  ville: Sète
+  code_insee: '34301'
+  quartier: Château-Vert
+  adresse_approx: null
+  lat: 43.407
+  lon: 3.68244
+  prix: 124500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 62
+  pieces: 3
+  etage: 1
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: collectif gaz (compris dans les charges)
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: un rafraîchissement
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-29'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 1er étage avec ascenseur ; cellier ; montant des charges non indiqué.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

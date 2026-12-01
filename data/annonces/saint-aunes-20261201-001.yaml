@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 46603876-8b52-4670-96ff-ad32cb60691e).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: saint-aunes-20261201-001
+source:
+  url: https://www.fnaim.fr/annonce-immobiliere/53165741/17-acheter-appartement-st-aunes-34130.htm
+  site: fnaim.fr
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/46603876-8b52-4670-96ff-ad32cb60691e
+faits:
+  titre: Maison de ville T2 avec mezzanine – centre de Saint-Aunès
+  ville: Saint-Aunès
+  code_insee: '34240'
+  quartier: Centre
+  adresse_approx: null
+  lat: 43.6361
+  lon: 3.96496
+  prix: 110000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-14'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: louée 560 €/mois HC
+  description: 35 m² utiles.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []
