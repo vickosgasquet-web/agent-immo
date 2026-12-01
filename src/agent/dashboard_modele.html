@@ -1,0 +1,190 @@
+<title>Annonces immo triées</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : tableau de tri d'investisseur, dense et lisible
+   IDEA la vitrine d'agence passée au crible : chaque annonce face à son prix d'autofinancement
+   PICTURE bande « remise nécessaire » : un point par annonce, zone à négocier en vermillon
+   COLOUR blanc, encre noire, vermillon #ff4a1c pour ce qui mérite l'attention ; nuit #120d0b
+   TYPE Sofia Sans Condensed 800 (titres, chiffres) + Instrument Sans (texte)
+   LAYOUT titre + chiffres clés, bande graphique pleine largeur, barre de filtres collante, liste en cartes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#6b6460,#a79d97);--line:light-dark(#e6e1de,#33291f);--soft:light-dark(#f6f3f1,#1d1611);--acc:light-dark(#e63e12,#ff6a40);--accbg:light-dark(#fff0eb,#2c1810);--ok:light-dark(#0a7f4f,#3ecf8e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:800 clamp(32px,5vw,52px)/1.05 "Sofia Sans Condensed",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
+.kpi{border-top:2px solid var(--ink);padding-top:8px}
+.kpi b{display:block;font:800 clamp(28px,4vw,40px)/1 "Sofia Sans Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.kpi.acc{border-color:var(--acc)}.kpi.acc b{color:var(--acc)}
+.kpi span{font-size:14px;color:var(--mute)}
+.figbox{margin-top:22px}
+.figbox h2{font:700 20px/1.2 "Sofia Sans Condensed",sans-serif;margin:0 0 4px}
+.figbox p{margin:0 0 8px;color:var(--mute);font-size:14px}
+.fig{position:relative;height:220px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Instrument Sans",sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.dot{cursor:pointer}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-block:1px solid var(--line);padding-block:10px}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:600 14px "Instrument Sans",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select,input{font:16px "Instrument Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:40px}
+input{flex:1 1 12em}
+section h3{font:800 26px/1.1 "Sofia Sans Condensed",sans-serif;margin:26px 0 4px;display:flex;gap:10px;align-items:baseline}
+section h3 small{font:400 15px "Instrument Sans",sans-serif;color:var(--mute)}
+.why{color:var(--mute);font-size:14px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.card.hot{border-color:var(--acc);background:var(--accbg)}
+.card .where{font-size:13px;color:var(--mute)}
+.card .what{font:800 22px/1.1 "Sofia Sans Condensed",sans-serif}
+.nums{display:grid;grid-template-columns:repeat(4,auto);gap:4px 14px;font-size:13px;color:var(--mute)}
+.nums b{display:block;font:700 18px/1.1 "Sofia Sans Condensed",sans-serif;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.nums b.neg{color:var(--ink)}.nums b.pos{color:var(--ok)}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.bdg{font-size:12px;font-weight:600;border-radius:4px;padding:2px 7px;background:var(--soft);color:var(--ink)}
+.bdg.o{background:var(--acc);color:#fff}.bdg.r{border:1px solid var(--acc);background:transparent;color:var(--acc)}
+.raison{font-size:14px;margin:0}
+.links{display:flex;gap:16px;margin-top:auto;font-weight:600;font-size:15px}
+.links a{color:var(--acc);text-decoration:none}
+.links a:hover{text-decoration:underline}
+.links .na{color:var(--mute);font-weight:400}
+.more{margin-top:12px}
+.empty{color:var(--mute);font-size:15px;padding:12px 0}
+.flash{outline:3px solid var(--acc);outline-offset:2px}
+foot,.foot{display:block;color:var(--mute);font-size:13px}
+@media(max-width:600px){.nums{grid-template-columns:repeat(2,auto)}.fig{height:200px}}
+@media(prefers-reduced-motion:no-preference){.card{transition:outline-offset .2s}}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1 id="titre">Annonces triées</h1>
+  <p class="sub" id="soustitre"></p>
+  <div class="kpis" id="kpis"></div>
+  <div class="figbox">
+    <h2>Remise nécessaire pour que le bien s'autofinance</h2>
+    <p>Un point par annonce analysée : écart entre le prix affiché et le prix maximal qui donne un cash-flow ≥ 0. Touchez un point pour voir l'annonce.</p>
+    <div class="fig" id="fig"></div>
+  </div>
+</div></header>
+
+<div class="bar band"><div class="wrap filters">
+  <button class="chip" data-vue="interet" aria-pressed="true">À regarder</button>
+  <button class="chip" data-vue="opp" aria-pressed="false">Opportunités</button>
+  <button class="chip" data-vue="tout" aria-pressed="false">Tout</button>
+  <select id="ville" aria-label="Ville"><option value="">Toutes les villes</option></select>
+  <select id="tri" aria-label="Trier par">
+    <option value="remise">Tri : remise nécessaire</option>
+    <option value="cf">Tri : cash-flow</option>
+    <option value="note">Tri : note</option>
+    <option value="rdt">Tri : rendement brut</option>
+    <option value="prix">Tri : prix</option>
+  </select>
+  <input id="q" type="search" placeholder="Quartier, mot du titre…" aria-label="Recherche">
+</div></div>
+
+<main class="band" style="padding-top:4px"><div class="wrap" id="listes"></div>
+<p class="foot wrap">Mis à jour le __DATE__ par <code>python -m agent run</code> puis <code>python -m agent dashboard</code>. Loyers = hypothèses à confiance faible ; vérifier chaque fiche avant toute décision.</p></main>
+
+<script id="data" type="application/json">__DONNEES__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur = n => n == null ? '—' : Math.round(n).toLocaleString('fr-FR') + ' €';
+const pct = n => n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(0) + ' %';
+const remise = a => a.pmax == null || !a.prix ? null : a.pmax / a.prix - 1;
+const ORDRE = ['À visiter', 'À surveiller', 'Poubelle', 'Non analysée'];
+const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier (prix max d’autofinancement à moins de 15 % du prix) ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.'};
+const st = {vue:'interet', ville:'', tri:'remise', q:'', plus:{}};
+const analysees = D.filter(a => a.classement !== 'Non analysée');
+const nb = c => D.filter(a => a.classement === c).length;
+const opp = a => a.badges.includes('opportunité');
+
+document.getElementById('soustitre').textContent = `${D.length} annonces Jinka · mise à jour le __DATE__ · profil 3,90 % sur 25 ans, apport ≤ 20 k€`;
+const nego = D.filter(a => a.badges.includes('à négocier')).length;
+document.getElementById('titre').textContent = nego ? `${nego} biens à négocier, aucun ne s'autofinance au prix affiché` : 'Aucun bien ne s’autofinance au prix affiché';
+document.getElementById('kpis').innerHTML = [
+  [analysees.length, 'analysées', ''], [nb('À visiter'), 'à visiter', nb('À visiter') ? 'acc' : ''],
+  [nb('À surveiller'), 'à surveiller / négocier', 'acc'], [D.filter(opp).length, 'opportunités prix + centre', ''],
+  [nb('Poubelle'), 'poubelle', ''], [nb('Non analysée'), 'non analysées', '']
+].map(([v, l, c]) => `<div class="kpi ${c}"><b>${v}</b><span>${l}</span></div>`).join('');
+
+[...new Set(D.map(a => a.ville))].sort().forEach(v => {
+  const o = document.createElement('option'); o.value = v; o.textContent = v; document.getElementById('ville').appendChild(o);
+});
+
+const fig = document.getElementById('fig');
+const draw = () => {
+  const W = fig.clientWidth, H = fig.clientHeight, m = {l: W < 520 ? 60 : 76, r: 24, t: 26, b: 30};
+  const pts = analysees.filter(a => remise(a) != null);
+  const lo = Math.max(-0.8, Math.min(-0.3, ...pts.map(remise))), hi = 0.1;
+  const x = v => m.l + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - m.l - m.r);
+  const rows = ['Béziers', 'Nîmes', 'Autres'], rowOf = a => rows.includes(a.ville) ? a.ville : 'Autres';
+  const rh = (H - m.t - m.b) / rows.length;
+  let s = `<rect x="${x(-0.15)}" y="${m.t - 18}" width="${x(0) - x(-0.15)}" height="${H - m.b - m.t + 18}" fill="var(--accbg)"/>`;
+  s += `<text x="${x(-0.075)}" y="${m.t - 6}" text-anchor="middle" style="fill:var(--acc);font-weight:600">à négocier</text>`;
+  s += `<line x1="${x(0)}" x2="${x(0)}" y1="${m.t - 18}" y2="${H - m.b}" stroke="var(--ink)" stroke-width="1"/>`;
+  const step = W < 520 ? 0.2 : 0.1;
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) s += `<text x="${x(v)}" y="${H - 8}" text-anchor="middle">${Math.round(v * 100)} %</text>`;
+  rows.forEach((r, i) => s += `<text x="0" y="${m.t + i * rh + rh / 2 + 4}" style="fill:var(--ink)">${r}</text>`);
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  pts.forEach(a => {
+    const i = rows.indexOf(rowOf(a)), cy = m.t + i * rh + rh * (0.35 + 0.5 * rnd());
+    const hot = a.badges.includes('à négocier') || opp(a);
+    s += `<circle class="dot" data-id="${esc(a.id)}" cx="${x(remise(a))}" cy="${cy}" r="${hot ? 6 : 4}" fill="${hot ? 'var(--acc)' : 'var(--mute)'}" fill-opacity="${hot ? 1 : .45}"><title>${esc(a.ville)} · ${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)} → remise ${pct(remise(a))}</title></circle>`;
+  });
+  fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Remise nécessaire par annonce">${s}</svg>`;
+};
+const ro = new ResizeObserver(draw); ro.observe(fig);
+fig.addEventListener('click', e => {
+  const id = e.target.closest('.dot')?.dataset.id; if (!id) return;
+  const a = D.find(d => d.id === id); st.vue = 'tout'; st.ville = ''; st.q = ''; st.plus[a.classement] = true;
+  document.getElementById('ville').value = ''; document.getElementById('q').value = ''; syncChips(); render();
+  const el = document.getElementById('c-' + id); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }
+});
+
+const keyTri = {remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
+const carte = a => {
+  const hot = a.badges.includes('à négocier') || opp(a);
+  const bd = a.badges.map(b => `<span class="bdg ${b === 'opportunité' || b === 'à négocier' ? 'o' : b === 'drapeau rouge' ? 'r' : ''}">${esc(b)}</span>`).join('');
+  const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${eur(a.pmax)}</b>prix max CF ≥ 0</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div></div>`;
+  return `<article class="card ${hot ? 'hot' : ''}" id="c-${esc(a.id)}">
+    <div class="where">${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}</div>
+    <div class="what">${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)}</div>
+    ${nums}${bd ? `<div class="badges">${bd}</div>` : ''}
+    <p class="raison">${esc(a.raison)}</p>
+    <div class="links">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">Voir l'annonce ↗</a>` : '<span class="na">lien absent</span>'}${a.fiche ? `<a href="${esc(a.fiche)}" target="_blank" rel="noopener">Fiche d'analyse</a>` : ''}</div>
+  </article>`;
+};
+const render = () => {
+  const q = st.q.toLowerCase();
+  let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id].join(' ').toLowerCase().includes(q)));
+  if (st.vue === 'opp') L = L.filter(opp);
+  if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas'));
+  L.sort((a, b) => keyTri[st.tri](a) - keyTri[st.tri](b));
+  const html = ORDRE.map(c => {
+    const G = L.filter(a => a.classement === c); if (!G.length) return '';
+    const lim = c === 'Poubelle' && !st.plus[c] ? 24 : 1e9;
+    return `<section><h3>${c} <small>${G.length}</small></h3><p class="why">${POURQUOI[c]}${st.vue === 'interet' && c === 'Poubelle' ? ' Ici : seulement celles au prix bas.' : ''}</p>
+      <div class="grid">${G.slice(0, lim).map(carte).join('')}</div>
+      ${G.length > lim ? `<button class="chip more" data-plus="${c}">Afficher les ${G.length - lim} autres</button>` : ''}</section>`;
+  }).join('');
+  document.getElementById('listes').innerHTML = html || '<p class="empty">Aucune annonce pour ces filtres.</p>';
+};
+const syncChips = () => document.querySelectorAll('[data-vue]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vue === st.vue));
+document.querySelectorAll('[data-vue]').forEach(b => b.addEventListener('click', () => { st.vue = b.dataset.vue; syncChips(); render(); }));
+document.getElementById('ville').addEventListener('change', e => { st.ville = e.target.value; render(); });
+document.getElementById('tri').addEventListener('change', e => { st.tri = e.target.value; render(); });
+document.getElementById('q').addEventListener('input', e => { st.q = e.target.value; render(); });
+document.getElementById('listes').addEventListener('click', e => { const p = e.target.closest('[data-plus]'); if (p) { st.plus[p.dataset.plus] = true; render(); } });
+render();
+}
+</script>

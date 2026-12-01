@@ -35,7 +35,10 @@ def passage(racine: Path = RACINE) -> str:
             "date": date.today().isoformat(), "note": n.total, "classement": n.classement, "raison": n.raison,
             "cashflow": round(m.cf_apres_impot_mensuel, 2), "rendement_brut": round(r["analyse"].rendement_brut, 4),
             "prix_max_cf0": r["prix_max_cf0"] and round(r["prix_max_cf0"]),
-            "infos_manquantes": n.infos_manquantes, "drapeaux_rouges": n.drapeaux_rouges})
+            "infos_manquantes": n.infos_manquantes, "drapeaux_rouges": n.drapeaux_rouges,
+            "badges": r["badges"], "alertes": n.alertes, "loyer_retenu": round(r["loyer"]["retenu"]),
+            "ecart_dvf": None if r["ecart_dvf"] is None else round(r["ecart_dvf"], 3),
+            "distance_centre_m": None if r["distance_centre_m"] is None else round(r["distance_centre_m"])})
         resultats.append((r, e))
     historique.sauver(hist, hist_path)
     return resume(resultats, ecartees)

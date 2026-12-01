@@ -82,6 +82,10 @@ Interpolation linéaire entre paliers. **Donnée inconnue = valeur prudente + ba
 - Hors budget : emprunt > capacité (loyer du bien pondéré) ou apport > 20 k€.
 
 ### Classement
+- **À négocier** (validé le 2026-12-01) : cash-flow < 0 mais prix max pour CF ≥ 0 ≥ 85 % du prix affiché →
+  « À surveiller » avec offre chiffrée, même si la note est < 55 (le filtre cash-flow est levé).
+- Badge **opportunité** (n'exclut rien) : (prix + travaux)/m² ≥ 15 % sous la médiane DVF, ≤ 1,5 km du centre,
+  DPE ≠ F/G, aucun travaux annoncés, ni QPV/nuisance connus. Badge « prix bas » si seule la décote est vraie.
 - **À visiter** : note ≥ 70, aucun drapeau rouge, **aucune info clé manquante** (charges, DPE, taxe foncière).
 - **À surveiller** : 55–69, ou bonne note avec infos clés manquantes (questions générées), ou baisse de prix probable.
 - **Poubelle** : < 55 ou filtre éliminatoire — **raison en une phrase**.
@@ -107,7 +111,8 @@ pip install -e ".[dev]"
 python -m pytest -q
 python -m agent exemples      # docs/exemples-calculs.md
 python -m agent fiches-marche # régénère les fiches marché .md + synthese-zones.md depuis les .yaml
-python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé
+python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé + dashboard
+python -m agent dashboard     # régénère dashboard/index.html (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
 ## Données de marché

@@ -83,9 +83,14 @@ class Note:
     alertes: list[str] = field(default_factory=list)
 
 
-def classer(n: Note, baisse_prix_probable: bool = False) -> Note:
+def classer(n: Note, baisse_prix_probable: bool = False, offre_max: float | None = None, prix: float | None = None) -> Note:
     if n.eliminatoire:
         n.classement, n.raison = POUBELLE, n.eliminatoire
+    elif offre_max is not None:
+        n.classement = A_SURVEILLER
+        n.raison = (f"À négocier : cash-flow ≥ 0 si achat ≤ {offre_max:,.0f} € ({offre_max / prix - 1:+.0%} vs affiché) ; "
+                    f"note {n.total:.0f}/100").replace(",", " ") + (
+                    f" ; infos manquantes : {', '.join(n.infos_manquantes)}" if n.infos_manquantes else "") + "."
     elif n.total < 55:
         n.classement, n.raison = POUBELLE, f"Note {n.total:.0f}/100 < 55."
     elif n.total >= 70 and not n.drapeaux_rouges and not n.infos_manquantes:

@@ -2,16 +2,26 @@
  "annonces": {
   "beziers-20261201-001": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -131.27,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 260,
     "drapeaux_rouges": [
      "Rénovation complète annoncée : hors stratégie (travaux légers uniquement)."
     ],
+    "ecart_dvf": -0.059,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 446,
     "note": 29.5,
     "prix_max_cf0": 32979,
     "raison": "Cash-flow -131 €/mois après impôt (< −50 €/mois).",
@@ -41,11 +51,21 @@
   },
   "beziers-20261201-002": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (2 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -75.93,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2984,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.414,
     "infos_manquantes": [],
+    "loyer_retenu": 688,
     "note": 37.0,
     "prix_max_cf0": 73290,
     "raison": "Cash-flow -76 €/mois après impôt (< −50 €/mois).",
@@ -77,13 +97,22 @@
   },
   "beziers-20261201-003": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -334.78,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.299,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 428,
     "note": 21.0,
     "prix_max_cf0": 29568,
     "raison": "Cash-flow -335 €/mois après impôt (< −50 €/mois).",
@@ -119,13 +148,22 @@
   },
   "beziers-20261201-004": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -204.8,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.074,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 472,
     "note": 24.5,
     "prix_max_cf0": 45030,
     "raison": "Cash-flow -205 €/mois après impôt (< −50 €/mois).",
@@ -157,13 +195,23 @@
   },
   "beziers-20261201-005": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -300.49,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.224,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 570,
     "note": 22.0,
     "prix_max_cf0": 60755,
     "raison": "Cash-flow -300 €/mois après impôt (< −50 €/mois).",
@@ -196,16 +244,26 @@
   },
   "beziers-20261201-006": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -246.95,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
     ],
+    "ecart_dvf": -0.005,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 532,
     "note": 26.3,
     "prix_max_cf0": 41918,
     "raison": "Bien occupé sans information sur le bail.",
@@ -239,14 +297,23 @@
   },
   "beziers-20261201-007": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -382.38,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.194,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 598,
     "note": 21.0,
     "prix_max_cf0": 48869,
     "raison": "Cash-flow -382 €/mois après impôt (< −50 €/mois).",
@@ -278,14 +345,24 @@
   },
   "beziers-20261201-008": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -110.18,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.35,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 812,
     "note": 36.0,
     "prix_max_cf0": 67106,
     "raison": "Cash-flow -110 €/mois après impôt (< −50 €/mois).",
@@ -315,15 +392,25 @@
   },
   "beziers-20261201-009": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -362.23,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
     ],
+    "ecart_dvf": 0.212,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 667,
     "note": 22.0,
     "prix_max_cf0": 62609,
     "raison": "Cash-flow -362 €/mois après impôt (< −50 €/mois).",
@@ -353,13 +440,24 @@
   },
   "beziers-20261201-010": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -194.62,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1265,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.215,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 817,
     "note": 37.0,
     "prix_max_cf0": 92863,
     "raison": "Cash-flow -195 €/mois après impôt (< −50 €/mois).",
@@ -389,13 +487,22 @@
   },
   "beziers-20261201-011": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -327.98,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 819,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.233,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 688,
     "note": 24.0,
     "prix_max_cf0": 67368,
     "raison": "Cash-flow -328 €/mois après impôt (< −50 €/mois).",
@@ -425,14 +532,23 @@
   },
   "beziers-20261201-012": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -293.09,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2008,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.019,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 650,
     "note": 27.1,
     "prix_max_cf0": 52092,
     "raison": "Cash-flow -293 €/mois après impôt (< −50 €/mois).",
@@ -465,11 +581,18 @@
   },
   "beziers-20261201-013": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -189.65,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.033,
     "infos_manquantes": [],
+    "loyer_retenu": 618,
     "note": 32.0,
     "prix_max_cf0": 63762,
     "raison": "Cash-flow -190 €/mois après impôt (< −50 €/mois).",
@@ -501,13 +624,22 @@
   },
   "beziers-20261201-014": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -319.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2503,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.026,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 518,
     "note": 28.4,
     "prix_max_cf0": 51401,
     "raison": "Cash-flow -319 €/mois après impôt (< −50 €/mois).",
@@ -541,11 +673,18 @@
   },
   "beziers-20261201-015": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -167.88,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.09,
     "infos_manquantes": [],
+    "loyer_retenu": 618,
     "note": 33.4,
     "prix_max_cf0": 61691,
     "raison": "Cash-flow -168 €/mois après impôt (< −50 €/mois).",
@@ -577,13 +716,22 @@
   },
   "beziers-20261201-016": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -271.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1283,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.213,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 518,
     "note": 22.0,
     "prix_max_cf0": 46067,
     "raison": "Cash-flow -271 €/mois après impôt (< −50 €/mois).",
@@ -617,13 +765,22 @@
   },
   "beziers-20261201-017": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -189.03,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1604,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.136,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 590,
     "note": 36.2,
     "prix_max_cf0": 57875,
     "raison": "Cash-flow -189 €/mois après impôt (< −50 €/mois).",
@@ -655,11 +812,18 @@
   },
   "beziers-20261201-018": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -296.06,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1012,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.181,
     "infos_manquantes": [],
+    "loyer_retenu": 532,
     "note": 23.0,
     "prix_max_cf0": 41551,
     "raison": "Cash-flow -296 €/mois après impôt (< −50 €/mois).",
@@ -692,13 +856,23 @@
   },
   "beziers-20261201-019": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (3 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -299.51,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 266,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.533,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 522,
     "note": 24.0,
     "prix_max_cf0": 54934,
     "raison": "Cash-flow -300 €/mois après impôt (< −50 €/mois).",
@@ -733,13 +907,22 @@
   },
   "beziers-20261201-020": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -200.88,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 258,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.077,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 830,
     "note": 31.6,
     "prix_max_cf0": 82737,
     "raison": "Cash-flow -201 €/mois après impôt (< −50 €/mois).",
@@ -769,13 +952,22 @@
   },
   "beziers-20261201-021": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -287.4,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2846,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.009,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 428,
     "note": 27.4,
     "prix_max_cf0": 30119,
     "raison": "Cash-flow -287 €/mois après impôt (< −50 €/mois).",
@@ -809,16 +1001,27 @@
   },
   "beziers-20261201-022": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -70.99,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1761,
     "drapeaux_rouges": [
      "Copropriété en cours de création : charges et règlement inconnus."
     ],
+    "ecart_dvf": -0.328,
     "infos_manquantes": [
      "charges de copropriété",
      "DPE"
     ],
+    "loyer_retenu": 744,
     "note": 30.0,
     "prix_max_cf0": 65179,
     "raison": "Cash-flow -71 €/mois après impôt (< −50 €/mois).",
@@ -848,14 +1051,23 @@
   },
   "beziers-20261201-023": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -233.37,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 702,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.042,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 598,
     "note": 23.5,
     "prix_max_cf0": 46869,
     "raison": "Cash-flow -233 €/mois après impôt (< −50 €/mois).",
@@ -885,11 +1097,18 @@
   },
   "beziers-20261201-024": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -372.2,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1781,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.301,
     "infos_manquantes": [],
+    "loyer_retenu": 513,
     "note": 22.0,
     "prix_max_cf0": 40812,
     "raison": "Cash-flow -372 €/mois après impôt (< −50 €/mois).",
@@ -922,13 +1141,22 @@
   },
   "beziers-20261201-025": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -434.06,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2694,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.076,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 532,
     "note": 23.4,
     "prix_max_cf0": 47031,
     "raison": "Cash-flow -434 €/mois après impôt (< −50 €/mois).",
@@ -961,13 +1189,22 @@
   },
   "beziers-20261201-026": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -314.12,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2840,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.087,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 439,
     "note": 22.8,
     "prix_max_cf0": 32297,
     "raison": "Cash-flow -314 €/mois après impôt (< −50 €/mois).",
@@ -1003,15 +1240,27 @@
   },
   "beziers-20261201-027": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Opportunité : 27% sous la médiane DVF, 0.8 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -66.66,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 810,
     "drapeaux_rouges": [
      "Copropriété en cours de création : charges et règlement inconnus."
     ],
+    "ecart_dvf": -0.267,
     "infos_manquantes": [
      "charges de copropriété"
     ],
+    "loyer_retenu": 676,
     "note": 35.0,
     "prix_max_cf0": 57964,
     "raison": "Cash-flow -67 €/mois après impôt (< −50 €/mois).",
@@ -1041,14 +1290,23 @@
   },
   "beziers-20261201-028": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -363.63,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1085,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.513,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 439,
     "note": 21.0,
     "prix_max_cf0": 34260,
     "raison": "Cash-flow -364 €/mois après impôt (< −50 €/mois).",
@@ -1082,13 +1340,22 @@
   },
   "beziers-20261201-029": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -359.08,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 792,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.362,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 570,
     "note": 23.0,
     "prix_max_cf0": 48182,
     "raison": "Cash-flow -359 €/mois après impôt (< −50 €/mois).",
@@ -1121,13 +1388,22 @@
   },
   "beziers-20261201-030": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -313.69,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2637,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.149,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 416,
     "note": 23.0,
     "prix_max_cf0": 32373,
     "raison": "Cash-flow -314 €/mois après impôt (< −50 €/mois).",
@@ -1160,16 +1436,26 @@
   },
   "beziers-20261201-031": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -277.53,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 694,
     "drapeaux_rouges": [
      "Résidence de tourisme sous bail commercial : rendement fixé par l'exploitant, revente difficile ; l'analyse au loyer de marché n'est pas pertinente."
     ],
+    "ecart_dvf": 0.214,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 560,
     "note": 22.0,
     "prix_max_cf0": 44902,
     "raison": "Cash-flow -278 €/mois après impôt (< −50 €/mois).",
@@ -1199,15 +1485,26 @@
   },
   "beziers-20261201-032": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -96.38,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 880,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
     ],
+    "ecart_dvf": -0.197,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 608,
     "note": 37.0,
     "prix_max_cf0": 54597,
     "raison": "Cash-flow -96 €/mois après impôt (< −50 €/mois).",
@@ -1237,13 +1534,24 @@
   },
   "beziers-20261201-033": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Opportunité : 16% sous la médiane DVF, 0.3 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante"
+    ],
     "cashflow": -77.0,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 257,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.159,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 551,
     "note": 38.0,
     "prix_max_cf0": 48098,
     "raison": "Cash-flow -77 €/mois après impôt (< −50 €/mois).",
@@ -1273,13 +1581,23 @@
   },
   "beziers-20261201-034": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -151.4,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 308,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.139,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 642,
     "note": 22.0,
     "prix_max_cf0": 72670,
     "raison": "Cash-flow -151 €/mois après impôt (< −50 €/mois).",
@@ -1312,15 +1630,25 @@
   },
   "beziers-20261201-035": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -563.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3535,
     "drapeaux_rouges": [
      "surface 31 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 0.314,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 294,
     "note": 23.0,
     "prix_max_cf0": 17378,
     "raison": "Cash-flow -563 €/mois après impôt (< −50 €/mois).",
@@ -1352,15 +1680,25 @@
   },
   "beziers-20261201-036": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -492.38,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3692,
     "drapeaux_rouges": [
      "surface 30 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 0.202,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 285,
     "note": 23.0,
     "prix_max_cf0": 16114,
     "raison": "Cash-flow -492 €/mois après impôt (< −50 €/mois).",
@@ -1392,13 +1730,22 @@
   },
   "beziers-20261201-037": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -244.79,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 946,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.023,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 750,
     "note": 31.4,
     "prix_max_cf0": 75912,
     "raison": "Cash-flow -245 €/mois après impôt (< −50 €/mois).",
@@ -1428,13 +1775,22 @@
   },
   "beziers-20261201-038": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -416.62,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1783,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.419,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 513,
     "note": 22.0,
     "prix_max_cf0": 42790,
     "raison": "Cash-flow -417 €/mois après impôt (< −50 €/mois).",
@@ -1467,14 +1823,23 @@
   },
   "beziers-20261201-039": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -490.52,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1057,
     "drapeaux_rouges": [],
+    "ecart_dvf": 1.19,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 450,
     "note": 22.0,
     "prix_max_cf0": 35451,
     "raison": "Cash-flow -491 €/mois après impôt (< −50 €/mois).",
@@ -1504,13 +1869,22 @@
   },
   "beziers-20261201-040": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -204.76,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 720,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.023,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 744,
     "note": 26.6,
     "prix_max_cf0": 75036,
     "raison": "Cash-flow -205 €/mois après impôt (< −50 €/mois).",
@@ -1540,13 +1914,22 @@
   },
   "beziers-20261201-041": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -382.27,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2568,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.101,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 506,
     "note": 23.0,
     "prix_max_cf0": 42991,
     "raison": "Cash-flow -382 €/mois après impôt (< −50 €/mois).",
@@ -1580,13 +1963,22 @@
   },
   "beziers-20261201-042": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -335.95,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1262,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.054,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 439,
     "note": 24.8,
     "prix_max_cf0": 36355,
     "raison": "Cash-flow -336 €/mois après impôt (< −50 €/mois).",
@@ -1621,17 +2013,27 @@
   },
   "beziers-20261201-043": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -459.44,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail.",
      "surface 35 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 0.903,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 332,
     "note": 22.0,
     "prix_max_cf0": 21061,
     "raison": "Cash-flow -459 €/mois après impôt (< −50 €/mois).",
@@ -1665,17 +2067,27 @@
   },
   "beziers-20261201-044": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -392.96,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail.",
      "surface 35 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 0.689,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 332,
     "note": 21.0,
     "prix_max_cf0": 21062,
     "raison": "Cash-flow -393 €/mois après impôt (< −50 €/mois).",
@@ -1707,13 +2119,22 @@
   },
   "beziers-20261201-045": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -453.15,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.77,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 371,
     "note": 22.0,
     "prix_max_cf0": 25197,
     "raison": "Cash-flow -453 €/mois après impôt (< −50 €/mois).",
@@ -1743,15 +2164,25 @@
   },
   "beziers-20261201-046": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -532.55,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "surface 36 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 1.092,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 342,
     "note": 23.0,
     "prix_max_cf0": 21866,
     "raison": "Cash-flow -533 €/mois après impôt (< −50 €/mois).",
@@ -1784,13 +2215,23 @@
   },
   "beziers-20261201-047": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (2 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -219.49,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.133,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 506,
     "note": 24.0,
     "prix_max_cf0": 53379,
     "raison": "Cash-flow -219 €/mois après impôt (< −50 €/mois).",
@@ -1826,13 +2267,23 @@
   },
   "beziers-20261201-048": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -224.82,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.192,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 446,
     "note": 24.0,
     "prix_max_cf0": 46415,
     "raison": "Cash-flow -225 €/mois après impôt (< −50 €/mois).",
@@ -1862,13 +2313,22 @@
   },
   "beziers-20261201-049": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -345.51,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.148,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 608,
     "note": 23.0,
     "prix_max_cf0": 52628,
     "raison": "Cash-flow -346 €/mois après impôt (< −50 €/mois).",
@@ -1901,15 +2361,25 @@
   },
   "beziers-20261201-050": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -531.23,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "surface 36 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 1.109,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 342,
     "note": 23.0,
     "prix_max_cf0": 23125,
     "raison": "Cash-flow -531 €/mois après impôt (< −50 €/mois).",
@@ -1942,14 +2412,23 @@
   },
   "beziers-20261201-051": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -240.61,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.038,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 506,
     "note": 25.7,
     "prix_max_cf0": 41564,
     "raison": "Cash-flow -241 €/mois après impôt (< −50 €/mois).",
@@ -1983,16 +2462,27 @@
   },
   "beziers-20261201-052": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -189.26,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Rénovation complète annoncée : hors stratégie (travaux légers uniquement)."
     ],
+    "ecart_dvf": -0.228,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 698,
     "note": 36.0,
     "prix_max_cf0": 58333,
     "raison": "Cash-flow -189 €/mois après impôt (< −50 €/mois).",
@@ -2022,14 +2512,23 @@
   },
   "beziers-20261201-053": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -234.6,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.062,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 461,
     "note": 24.3,
     "prix_max_cf0": 36648,
     "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
@@ -2063,14 +2562,23 @@
   },
   "beziers-20261201-054": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -272.83,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.08,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 494,
     "note": 21.2,
     "prix_max_cf0": 37950,
     "raison": "Cash-flow -273 €/mois après impôt (< −50 €/mois).",
@@ -2102,13 +2610,22 @@
   },
   "beziers-20261201-055": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -290.43,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.421,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 349,
     "note": 23.0,
     "prix_max_cf0": 27568,
     "raison": "Cash-flow -290 €/mois après impôt (< −50 €/mois).",
@@ -2138,14 +2655,23 @@
   },
   "beziers-20261201-056": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -178.43,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.104,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 529,
     "note": 33.3,
     "prix_max_cf0": 44082,
     "raison": "Cash-flow -178 €/mois après impôt (< −50 €/mois).",
@@ -2175,13 +2701,22 @@
   },
   "beziers-20261201-057": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -259.82,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 826,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.317,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 450,
     "note": 23.0,
     "prix_max_cf0": 36595,
     "raison": "Cash-flow -260 €/mois après impôt (< −50 €/mois).",
@@ -2214,13 +2749,22 @@
   },
   "beziers-20261201-058": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -120.96,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 126,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.091,
     "infos_manquantes": [
      "charges de copropriété"
     ],
+    "loyer_retenu": 570,
     "note": 32.5,
     "prix_max_cf0": 44164,
     "raison": "Cash-flow -121 €/mois après impôt (< −50 €/mois).",
@@ -2250,13 +2794,23 @@
   },
   "beziers-20261201-059": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (6 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -291.9,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1090,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.335,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 466,
     "note": 24.0,
     "prix_max_cf0": 46303,
     "raison": "Cash-flow -292 €/mois après impôt (< −50 €/mois).",
@@ -2286,11 +2840,18 @@
   },
   "beziers-20261201-060": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -259.25,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2017,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.01,
     "infos_manquantes": [],
+    "loyer_retenu": 551,
     "note": 29.6,
     "prix_max_cf0": 47199,
     "raison": "Cash-flow -259 €/mois après impôt (< −50 €/mois).",
@@ -2322,13 +2883,22 @@
   },
   "beziers-20261201-061": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "drapeau rouge"
+    ],
     "cashflow": -371.24,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2648,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
     ],
+    "ecart_dvf": 0.011,
     "infos_manquantes": [],
+    "loyer_retenu": 495,
     "note": 28.4,
     "prix_max_cf0": 37981,
     "raison": "Cash-flow -371 €/mois après impôt (< −50 €/mois).",
@@ -2364,11 +2934,18 @@
   },
   "beziers-20261201-062": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -254.88,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1628,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.072,
     "infos_manquantes": [],
+    "loyer_retenu": 665,
     "note": 25.7,
     "prix_max_cf0": 62989,
     "raison": "Cash-flow -255 €/mois après impôt (< −50 €/mois).",
@@ -2398,13 +2975,22 @@
   },
   "beziers-20261201-063": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "drapeau rouge"
+    ],
     "cashflow": -283.3,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3110,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
     ],
+    "ecart_dvf": -0.007,
     "infos_manquantes": [],
+    "loyer_retenu": 484,
     "note": 28.4,
     "prix_max_cf0": 28851,
     "raison": "Cash-flow -283 €/mois après impôt (< −50 €/mois).",
@@ -2436,13 +3022,24 @@
   },
   "beziers-20261201-064": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Opportunité : 36% sous la médiane DVF, 0.8 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante"
+    ],
     "cashflow": -45.36,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 767,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.362,
     "infos_manquantes": [
      "charges de copropriété"
     ],
+    "loyer_retenu": 756,
     "note": 37.1,
     "prix_max_cf0": 66807,
     "raison": "Bien occupé sans information sur le bail.",
@@ -2472,11 +3069,18 @@
   },
   "beziers-20261201-065": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -185.05,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 764,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.089,
     "infos_manquantes": [],
+    "loyer_retenu": 522,
     "note": 23.7,
     "prix_max_cf0": 41595,
     "raison": "Cash-flow -185 €/mois après impôt (< −50 €/mois).",
@@ -2506,13 +3110,22 @@
   },
   "beziers-20261201-066": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "drapeau rouge"
+    ],
     "cashflow": -439.46,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3312,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
     ],
+    "ecart_dvf": 0.352,
     "infos_manquantes": [],
+    "loyer_retenu": 484,
     "note": 23.0,
     "prix_max_cf0": 30665,
     "raison": "Cash-flow -439 €/mois après impôt (< −50 €/mois).",
@@ -2542,11 +3155,18 @@
   },
   "beziers-20261201-067": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -342.34,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 620,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.096,
     "infos_manquantes": [],
+    "loyer_retenu": 712,
     "note": 22.2,
     "prix_max_cf0": 55198,
     "raison": "Cash-flow -342 €/mois après impôt (< −50 €/mois).",
@@ -2576,13 +3196,22 @@
   },
   "beziers-20261201-068": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -418.21,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 231,
     "drapeaux_rouges": [],
+    "ecart_dvf": 1.101,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 416,
     "note": 22.0,
     "prix_max_cf0": 31505,
     "raison": "Cash-flow -418 €/mois après impôt (< −50 €/mois).",
@@ -2612,14 +3241,23 @@
   },
   "beziers-20261201-069": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -404.87,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 520,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.565,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 542,
     "note": 21.0,
     "prix_max_cf0": 42911,
     "raison": "Cash-flow -405 €/mois après impôt (< −50 €/mois).",
@@ -2651,11 +3289,18 @@
   },
   "beziers-20261201-070": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -355.97,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 586,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.37,
     "infos_manquantes": [],
+    "loyer_retenu": 484,
     "note": 22.0,
     "prix_max_cf0": 30742,
     "raison": "Cash-flow -356 €/mois après impôt (< −50 €/mois).",
@@ -2690,13 +3335,22 @@
   },
   "beziers-20261201-071": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -521.12,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2348,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.914,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 380,
     "note": 22.0,
     "prix_max_cf0": 26029,
     "raison": "Cash-flow -521 €/mois après impôt (< −50 €/mois).",
@@ -2726,13 +3380,22 @@
   },
   "beziers-20261201-072": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -287.27,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1816,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.272,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 495,
     "note": 23.0,
     "prix_max_cf0": 43141,
     "raison": "Cash-flow -287 €/mois après impôt (< −50 €/mois).",
@@ -2768,13 +3431,22 @@
   },
   "beziers-20261201-073": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -99.61,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 192,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.046,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 405,
     "note": 26.2,
     "prix_max_cf0": 37018,
     "raison": "Cash-flow -100 €/mois après impôt (< −50 €/mois).",
@@ -2804,11 +3476,18 @@
   },
   "beziers-20261201-074": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -371.79,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1747,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.133,
     "infos_manquantes": [],
+    "loyer_retenu": 560,
     "note": 23.0,
     "prix_max_cf0": 52983,
     "raison": "Cash-flow -372 €/mois après impôt (< −50 €/mois).",
@@ -2841,11 +3520,18 @@
   },
   "beziers-20261201-075": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -231.26,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1038,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.018,
     "infos_manquantes": [],
+    "loyer_retenu": 455,
     "note": 24.9,
     "prix_max_cf0": 25751,
     "raison": "Cash-flow -231 €/mois après impôt (< −50 €/mois).",
@@ -2875,11 +3561,18 @@
   },
   "beziers-20261201-076": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -432.73,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1048,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.673,
     "infos_manquantes": [],
+    "loyer_retenu": 394,
     "note": 23.0,
     "prix_max_cf0": 21883,
     "raison": "Cash-flow -433 €/mois après impôt (< −50 €/mois).",
@@ -2909,13 +3602,23 @@
   },
   "beziers-20261201-077": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "drapeau rouge"
+    ],
     "cashflow": -231.91,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3105,
     "drapeaux_rouges": [
      "Occupation et bail à confirmer (le texte évoque des locataires)."
     ],
+    "ecart_dvf": -0.289,
     "infos_manquantes": [],
+    "loyer_retenu": 450,
     "note": 37.0,
     "prix_max_cf0": 27632,
     "raison": "Cash-flow -232 €/mois après impôt (< −50 €/mois).",
@@ -2947,11 +3650,18 @@
   },
   "beziers-20261201-078": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -223.61,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1879,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.127,
     "infos_manquantes": [],
+    "loyer_retenu": 590,
     "note": 35.6,
     "prix_max_cf0": 52632,
     "raison": "Cash-flow -224 €/mois après impôt (< −50 €/mois).",
@@ -2983,13 +3693,22 @@
   },
   "beziers-20261201-079": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -174.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2037,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.261,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 360,
     "note": 23.0,
     "prix_max_cf0": 28577,
     "raison": "Cash-flow -174 €/mois après impôt (< −50 €/mois).",
@@ -3019,14 +3738,23 @@
   },
   "beziers-20261201-080": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -237.69,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 235,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.018,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 650,
     "note": 24.9,
     "prix_max_cf0": 52091,
     "raison": "Cash-flow -238 €/mois après impôt (< −50 €/mois).",
@@ -3059,11 +3787,20 @@
   },
   "beziers-20261201-081": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -155.88,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2785,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.204,
     "infos_manquantes": [],
+    "loyer_retenu": 495,
     "note": 37.0,
     "prix_max_cf0": 35861,
     "raison": "Cash-flow -156 €/mois après impôt (< −50 €/mois).",
@@ -3095,11 +3832,20 @@
   },
   "beziers-20261201-082": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -195.05,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2808,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.205,
     "infos_manquantes": [],
+    "loyer_retenu": 495,
     "note": 37.0,
     "prix_max_cf0": 28688,
     "raison": "Cash-flow -195 €/mois après impôt (< −50 €/mois).",
@@ -3131,13 +3877,22 @@
   },
   "beziers-20261201-083": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "drapeau rouge"
+    ],
     "cashflow": -230.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1917,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
     ],
+    "ecart_dvf": -0.071,
     "infos_manquantes": [],
+    "loyer_retenu": 551,
     "note": 31.3,
     "prix_max_cf0": 46465,
     "raison": "Cash-flow -230 €/mois après impôt (< −50 €/mois).",
@@ -3169,14 +3924,23 @@
   },
   "beziers-20261201-084": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -199.9,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.105,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 542,
     "note": 33.3,
     "prix_max_cf0": 42914,
     "raison": "Cash-flow -200 €/mois après impôt (< −50 €/mois).",
@@ -3208,11 +3972,20 @@
   },
   "beziers-20261201-085": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -60.99,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.297,
     "infos_manquantes": [],
+    "loyer_retenu": 450,
     "note": 38.0,
     "prix_max_cf0": 38988,
     "raison": "Cash-flow -61 €/mois après impôt (< −50 €/mois).",
@@ -3242,11 +4015,18 @@
   },
   "beziers-20261201-086": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -197.52,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.138,
     "infos_manquantes": [],
+    "loyer_retenu": 684,
     "note": 37.3,
     "prix_max_cf0": 63843,
     "raison": "Cash-flow -198 €/mois après impôt (< −50 €/mois).",
@@ -3278,14 +4058,23 @@
   },
   "beziers-20261201-087": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -253.05,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 404,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.054,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 761,
     "note": 29.2,
     "prix_max_cf0": 63319,
     "raison": "Cash-flow -253 €/mois après impôt (< −50 €/mois).",
@@ -3315,15 +4104,25 @@
   },
   "beziers-20261201-088": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -322.68,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
     ],
+    "ecart_dvf": 0.231,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 495,
     "note": 23.0,
     "prix_max_cf0": 40747,
     "raison": "Bien occupé sans information sur le bail.",
@@ -3360,14 +4159,25 @@
   },
   "lattes-20261201-001": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Cash-flow -344 €/mois < −50 : NON éliminé car zone patrimoniale (à arbitrer)."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -343.88,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.231,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 598,
     "note": 34.0,
     "prix_max_cf0": 52921,
     "raison": "Note 34/100 < 55.",
@@ -3397,14 +4207,23 @@
   },
   "lunel-20261201-001": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -428.28,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.292,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 543,
     "note": 19.0,
     "prix_max_cf0": 47689,
     "raison": "Cash-flow -428 €/mois après impôt (< −50 €/mois).",
@@ -3434,11 +4253,18 @@
   },
   "lunel-20261201-002": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -333.69,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 613,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.055,
     "infos_manquantes": [],
+    "loyer_retenu": 583,
     "note": 25.7,
     "prix_max_cf0": 60758,
     "raison": "Cash-flow -334 €/mois après impôt (< −50 €/mois).",
@@ -3468,15 +4294,27 @@
   },
   "lunel-20261201-003": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -83.64,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 305,
     "drapeaux_rouges": [
      "surface 37 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": -0.236,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 434,
     "note": 37.0,
     "prix_max_cf0": 44801,
     "raison": "Cash-flow -84 €/mois après impôt (< −50 €/mois).",
@@ -3506,13 +4344,25 @@
   },
   "mauguio-20261201-001": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier.",
+     "Cash-flow -270 €/mois < −50 : NON éliminé car zone patrimoniale (à arbitrer)."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -270.23,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1186,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.303,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 567,
     "note": 35.0,
     "prix_max_cf0": 61215,
     "raison": "Note 35/100 < 55.",
@@ -3542,13 +4392,22 @@
   },
   "nimes-20261201-001": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -315.68,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.13,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 554,
     "note": 21.0,
     "prix_max_cf0": 52911,
     "raison": "Cash-flow -316 €/mois après impôt (< −50 €/mois).",
@@ -3578,15 +4437,26 @@
   },
   "nimes-20261201-002": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -262.15,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
     ],
+    "ecart_dvf": -0.192,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 732,
     "note": 36.0,
     "prix_max_cf0": 68678,
     "raison": "Cash-flow -262 €/mois après impôt (< −50 €/mois).",
@@ -3619,13 +4489,22 @@
   },
   "nimes-20261201-003": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -472.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 925,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.431,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 454,
     "note": 22.0,
     "prix_max_cf0": 39780,
     "raison": "Cash-flow -472 €/mois après impôt (< −50 €/mois).",
@@ -3658,15 +4537,25 @@
   },
   "nimes-20261201-004": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -403.84,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
     ],
+    "ecart_dvf": -0.001,
     "infos_manquantes": [
      "charges de copropriété"
     ],
+    "loyer_retenu": 636,
     "note": 27.1,
     "prix_max_cf0": 49359,
     "raison": "Cash-flow -404 €/mois après impôt (< −50 €/mois).",
@@ -3701,13 +4590,22 @@
   },
   "nimes-20261201-005": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -229.8,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.025,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 416,
     "note": 25.5,
     "prix_max_cf0": 35512,
     "raison": "Cash-flow -230 €/mois après impôt (< −50 €/mois).",
@@ -3739,13 +4637,22 @@
   },
   "nimes-20261201-006": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -398.24,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1344,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.016,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 582,
     "note": 23.0,
     "prix_max_cf0": 54108,
     "raison": "Cash-flow -398 €/mois après impôt (< −50 €/mois).",
@@ -3775,13 +4682,25 @@
   },
   "nimes-20261201-007": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (8 €/m²/an) : vérifier.",
+     "Opportunité : 15% sous la médiane DVF, 0.5 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante"
+    ],
     "cashflow": -160.8,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 484,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.153,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 570,
     "note": 37.0,
     "prix_max_cf0": 55971,
     "raison": "Cash-flow -161 €/mois après impôt (< −50 €/mois).",
@@ -3813,13 +4732,23 @@
   },
   "nimes-20261201-008": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -423.96,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1253,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.396,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 482,
     "note": 21.0,
     "prix_max_cf0": 51126,
     "raison": "Cash-flow -424 €/mois après impôt (< −50 €/mois).",
@@ -3849,13 +4778,22 @@
   },
   "nimes-20261201-009": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -488.45,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1267,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.61,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 466,
     "note": 22.0,
     "prix_max_cf0": 39827,
     "raison": "Cash-flow -488 €/mois après impôt (< −50 €/mois).",
@@ -3888,14 +4826,23 @@
   },
   "nimes-20261201-010": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -461.64,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1048,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.228,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 544,
     "note": 21.0,
     "prix_max_cf0": 44328,
     "raison": "Cash-flow -462 €/mois après impôt (< −50 €/mois).",
@@ -3927,13 +4874,22 @@
   },
   "nimes-20261201-011": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -191.23,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1735,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.102,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 655,
     "note": 33.1,
     "prix_max_cf0": 54480,
     "raison": "Cash-flow -191 €/mois après impôt (< −50 €/mois).",
@@ -3965,13 +4921,22 @@
   },
   "nimes-20261201-012": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -372.74,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 666,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.317,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 502,
     "note": 21.0,
     "prix_max_cf0": 47716,
     "raison": "Cash-flow -373 €/mois après impôt (< −50 €/mois).",
@@ -4007,13 +4972,22 @@
   },
   "nimes-20261201-013": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -273.4,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1239,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.006,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 526,
     "note": 26.4,
     "prix_max_cf0": 35643,
     "raison": "Cash-flow -273 €/mois après impôt (< −50 €/mois).",
@@ -4045,15 +5019,25 @@
   },
   "nimes-20261201-014": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -170.06,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 640,
     "drapeaux_rouges": [
      "Honoraires : à la charge du vendeur selon iad, à la charge de l'acquéreur (4 000 € inclus) selon l'annonce Superimmo du même bien : à clarifier."
     ],
+    "ecart_dvf": 0.034,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 478,
     "note": 25.9,
     "prix_max_cf0": 44296,
     "raison": "Cash-flow -170 €/mois après impôt (< −50 €/mois).",
@@ -4083,13 +5067,23 @@
   },
   "nimes-20261201-015": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -331.43,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 307,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.228,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 552,
     "note": 21.0,
     "prix_max_cf0": 60166,
     "raison": "Cash-flow -331 €/mois après impôt (< −50 €/mois).",
@@ -4123,13 +5117,22 @@
   },
   "nimes-20261201-016": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -254.49,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3711,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.051,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 683,
     "note": 27.1,
     "prix_max_cf0": 62056,
     "raison": "Cash-flow -254 €/mois après impôt (< −50 €/mois).",
@@ -4162,13 +5165,23 @@
   },
   "nimes-20261201-017": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -287.17,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2292,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.2,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 490,
     "note": 36.0,
     "prix_max_cf0": 35161,
     "raison": "Cash-flow -287 €/mois après impôt (< −50 €/mois).",
@@ -4200,13 +5213,23 @@
   },
   "nimes-20261201-018": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -259.8,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1719,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.323,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 753,
     "note": 37.0,
     "prix_max_cf0": 63098,
     "raison": "Cash-flow -260 €/mois après impôt (< −50 €/mois).",
@@ -4238,13 +5261,22 @@
   },
   "nimes-20261201-019": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -144.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2598,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.104,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 718,
     "note": 22.0,
     "prix_max_cf0": 72993,
     "raison": "Cash-flow -144 €/mois après impôt (< −50 €/mois).",
@@ -4278,11 +5310,18 @@
   },
   "nimes-20261201-020": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -381.86,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 413,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.234,
     "infos_manquantes": [],
+    "loyer_retenu": 514,
     "note": 20.0,
     "prix_max_cf0": 47066,
     "raison": "Cash-flow -382 €/mois après impôt (< −50 €/mois).",
@@ -4317,13 +5356,22 @@
   },
   "nimes-20261201-021": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -241.81,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1228,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.095,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 646,
     "note": 32.7,
     "prix_max_cf0": 66344,
     "raison": "Cash-flow -242 €/mois après impôt (< −50 €/mois).",
@@ -4359,13 +5407,23 @@
   },
   "nimes-20261201-022": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -330.37,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1719,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.278,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 758,
     "note": 36.0,
     "prix_max_cf0": 59381,
     "raison": "Cash-flow -330 €/mois après impôt (< −50 €/mois).",
@@ -4397,13 +5455,22 @@
   },
   "nimes-20261201-023": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -298.42,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1388,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.047,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 637,
     "note": 24.2,
     "prix_max_cf0": 60632,
     "raison": "Cash-flow -298 €/mois après impôt (< −50 €/mois).",
@@ -4435,13 +5502,22 @@
   },
   "nimes-20261201-024": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -448.05,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 725,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.303,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 454,
     "note": 21.0,
     "prix_max_cf0": 34022,
     "raison": "Cash-flow -448 €/mois après impôt (< −50 €/mois).",
@@ -4474,15 +5550,25 @@
   },
   "nimes-20261201-025": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -249.79,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2589,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
     ],
+    "ecart_dvf": 0.1,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 646,
     "note": 21.0,
     "prix_max_cf0": 59906,
     "raison": "Cash-flow -250 €/mois après impôt (< −50 €/mois).",
@@ -4517,11 +5603,20 @@
   },
   "nimes-20261201-026": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -176.63,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1588,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.441,
     "infos_manquantes": [],
+    "loyer_retenu": 708,
     "note": 37.0,
     "prix_max_cf0": 60113,
     "raison": "Cash-flow -177 €/mois après impôt (< −50 €/mois).",
@@ -4556,13 +5651,22 @@
   },
   "nimes-20261201-027": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -263.5,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 570,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.086,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 600,
     "note": 20.9,
     "prix_max_cf0": 61434,
     "raison": "Cash-flow -264 €/mois après impôt (< −50 €/mois).",
@@ -4595,14 +5699,23 @@
   },
   "nimes-20261201-028": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -363.99,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 212,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.178,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 539,
     "note": 21.0,
     "prix_max_cf0": 46290,
     "raison": "Cash-flow -364 €/mois après impôt (< −50 €/mois).",
@@ -4637,13 +5750,22 @@
   },
   "nimes-20261201-029": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -266.87,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1180,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.23,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 552,
     "note": 22.0,
     "prix_max_cf0": 51823,
     "raison": "Cash-flow -267 €/mois après impôt (< −50 €/mois).",
@@ -4681,13 +5803,22 @@
   },
   "nimes-20261201-030": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -289.76,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1479,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.125,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 600,
     "note": 34.5,
     "prix_max_cf0": 46692,
     "raison": "Cash-flow -290 €/mois après impôt (< −50 €/mois).",
@@ -4719,13 +5850,23 @@
   },
   "nimes-20261201-031": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -270.25,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1209,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.17,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 618,
     "note": 34.0,
     "prix_max_cf0": 59215,
     "raison": "Cash-flow -270 €/mois après impôt (< −50 €/mois).",
@@ -4759,13 +5900,22 @@
   },
   "nimes-20261201-032": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -362.35,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3419,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.198,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 502,
     "note": 22.0,
     "prix_max_cf0": 43590,
     "raison": "Cash-flow -362 €/mois après impôt (< −50 €/mois).",
@@ -4801,13 +5951,23 @@
   },
   "nimes-20261201-033": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -198.48,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 440,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.061,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 552,
     "note": 31.6,
     "prix_max_cf0": 60172,
     "raison": "Cash-flow -198 €/mois après impôt (< −50 €/mois).",
@@ -4844,13 +6004,22 @@
   },
   "nimes-20261201-034": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -264.34,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1127,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.141,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 590,
     "note": 34.4,
     "prix_max_cf0": 47283,
     "raison": "Cash-flow -264 €/mois après impôt (< −50 €/mois).",
@@ -4882,13 +6051,22 @@
   },
   "nimes-20261201-035": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -241.5,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1269,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.198,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 544,
     "note": 23.0,
     "prix_max_cf0": 51402,
     "raison": "Cash-flow -241 €/mois après impôt (< −50 €/mois).",
@@ -4922,19 +6100,31 @@
   },
   "nimes-20261201-036": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "à négocier",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -33.28,
-    "classement": "Poubelle",
+    "classement": "À surveiller",
     "date": "2026-12-01",
+    "distance_centre_m": 1924,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé.",
      "prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)"
     ],
+    "ecart_dvf": -0.488,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 636,
     "note": 40.0,
     "prix_max_cf0": 63986,
-    "raison": "Note 40/100 < 55.",
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 63 986 € (-9% vs affiché) ; note 40/100 ; infos manquantes : taxe foncière.",
     "rendement_brut": 0.1089
    },
    "cle": [
@@ -4961,13 +6151,23 @@
   },
   "nimes-20261201-037": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (7 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -275.05,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 513,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.011,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 462,
     "note": 28.3,
     "prix_max_cf0": 45349,
     "raison": "Cash-flow -275 €/mois après impôt (< −50 €/mois).",
@@ -4997,13 +6197,22 @@
   },
   "nimes-20261201-038": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -371.71,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1866,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.178,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 574,
     "note": 22.0,
     "prix_max_cf0": 51919,
     "raison": "Cash-flow -372 €/mois après impôt (< −50 €/mois).",
@@ -5033,13 +6242,22 @@
   },
   "nimes-20261201-039": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -341.32,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 558,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.149,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 514,
     "note": 21.0,
     "prix_max_cf0": 46382,
     "raison": "Cash-flow -341 €/mois après impôt (< −50 €/mois).",
@@ -5074,13 +6292,22 @@
   },
   "nimes-20261201-040": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -364.44,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1060,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.004,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 512,
     "note": 25.7,
     "prix_max_cf0": 44210,
     "raison": "Cash-flow -364 €/mois après impôt (< −50 €/mois).",
@@ -5110,13 +6337,23 @@
   },
   "nimes-20261201-041": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -225.71,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1853,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.231,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 554,
     "note": 36.0,
     "prix_max_cf0": 47256,
     "raison": "Cash-flow -226 €/mois après impôt (< −50 €/mois).",
@@ -5151,15 +6388,26 @@
   },
   "nimes-20261201-042": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -295.37,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 628,
     "drapeaux_rouges": [
      "Annonce introuvable sur iadfrance.fr le 2026-12-01 (redirection vers la liste) : probablement retirée ou vendue."
     ],
+    "ecart_dvf": -0.22,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 718,
     "note": 37.0,
     "prix_max_cf0": 66783,
     "raison": "Cash-flow -295 €/mois après impôt (< −50 €/mois).",
@@ -5189,15 +6437,25 @@
   },
   "nimes-20261201-043": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -146.48,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1719,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
     ],
+    "ecart_dvf": 0.047,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 849,
     "note": 23.2,
     "prix_max_cf0": 72556,
     "raison": "Cash-flow -146 €/mois après impôt (< −50 €/mois).",
@@ -5227,13 +6485,23 @@
   },
   "nimes-20261201-044": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -252.7,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1568,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.163,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 646,
     "note": 32.0,
     "prix_max_cf0": 56382,
     "raison": "Cash-flow -253 €/mois après impôt (< −50 €/mois).",
@@ -5265,13 +6533,22 @@
   },
   "nimes-20261201-045": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -288.55,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3053,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.296,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 692,
     "note": 21.0,
     "prix_max_cf0": 69912,
     "raison": "Cash-flow -289 €/mois après impôt (< −50 €/mois).",
@@ -5303,13 +6580,22 @@
   },
   "nimes-20261201-046": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -239.56,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2620,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.412,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 728,
     "note": 20.0,
     "prix_max_cf0": 66757,
     "raison": "Cash-flow -240 €/mois après impôt (< −50 €/mois).",
@@ -5342,13 +6628,22 @@
   },
   "nimes-20261201-047": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -354.51,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1950,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.129,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 626,
     "note": 34.7,
     "prix_max_cf0": 54001,
     "raison": "Cash-flow -355 €/mois après impôt (< −50 €/mois).",
@@ -5381,13 +6676,22 @@
   },
   "nimes-20261201-048": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -267.29,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 240,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.009,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 588,
     "note": 27.5,
     "prix_max_cf0": 59751,
     "raison": "Cash-flow -267 €/mois après impôt (< −50 €/mois).",
@@ -5419,13 +6723,22 @@
   },
   "nimes-20261201-049": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -172.32,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3717,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.376,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 604,
     "note": 21.0,
     "prix_max_cf0": 53890,
     "raison": "Cash-flow -172 €/mois après impôt (< −50 €/mois).",
@@ -5458,13 +6771,22 @@
   },
   "nimes-20261201-050": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -343.37,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1049,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.079,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 564,
     "note": 30.8,
     "prix_max_cf0": 37014,
     "raison": "Cash-flow -343 €/mois après impôt (< −50 €/mois).",
@@ -5502,16 +6824,26 @@
   },
   "nimes-20261201-051": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -291.14,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1279,
     "drapeaux_rouges": [
      "surface 33 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": 0.179,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 338,
     "note": 21.0,
     "prix_max_cf0": 22445,
     "raison": "Cash-flow -291 €/mois après impôt (< −50 €/mois).",
@@ -5541,13 +6873,24 @@
   },
   "nimes-20261201-052": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Opportunité : 21% sous la médiane DVF, 0.7 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante"
+    ],
     "cashflow": -344.51,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 729,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.212,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 698,
     "note": 36.0,
     "prix_max_cf0": 54809,
     "raison": "Cash-flow -345 €/mois après impôt (< −50 €/mois).",
@@ -5577,13 +6920,22 @@
   },
   "nimes-20261201-053": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -146.34,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2593,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.056,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 643,
     "note": 25.6,
     "prix_max_cf0": 62580,
     "raison": "Cash-flow -146 €/mois après impôt (< −50 €/mois).",
@@ -5613,13 +6965,23 @@
   },
   "nimes-20261201-054": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -197.32,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 440,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.022,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 404,
     "note": 26.7,
     "prix_max_cf0": 40377,
     "raison": "Cash-flow -197 €/mois après impôt (< −50 €/mois).",
@@ -5651,13 +7013,23 @@
   },
   "nimes-20261201-055": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -180.56,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2282,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.261,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 646,
     "note": 38.0,
     "prix_max_cf0": 63804,
     "raison": "Cash-flow -181 €/mois après impôt (< −50 €/mois).",
@@ -5691,18 +7063,31 @@
   },
   "nimes-20261201-056": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (7 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "prix bas",
+     "à négocier",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -51.65,
-    "classement": "Poubelle",
+    "classement": "À surveiller",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
     ],
+    "ecart_dvf": -0.367,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 728,
     "note": 35.0,
     "prix_max_cf0": 79676,
-    "raison": "Cash-flow -52 €/mois après impôt (< −50 €/mois).",
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 79 676 € (-10% vs affiché) ; note 35/100 ; infos manquantes : taxe foncière.",
     "rendement_brut": 0.0981
    },
    "cle": [
@@ -5731,13 +7116,22 @@
   },
   "nimes-20261201-057": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -45.58,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3721,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.094,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 564,
     "note": 31.7,
     "prix_max_cf0": 42766,
     "raison": "Note 32/100 < 55.",
@@ -5767,13 +7161,22 @@
   },
   "nimes-20261201-058": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -186.21,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.109,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 572,
     "note": 34.5,
     "prix_max_cf0": 55382,
     "raison": "Cash-flow -186 €/mois après impôt (< −50 €/mois).",
@@ -5803,13 +7206,22 @@
   },
   "nimes-20261201-059": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -268.82,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.09,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 626,
     "note": 34.4,
     "prix_max_cf0": 60471,
     "raison": "Cash-flow -269 €/mois après impôt (< −50 €/mois).",
@@ -5842,13 +7254,22 @@
   },
   "nimes-20261201-060": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -303.39,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.074,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 608,
     "note": 21.6,
     "prix_max_cf0": 60234,
     "raison": "Cash-flow -303 €/mois après impôt (< −50 €/mois).",
@@ -5882,11 +7303,20 @@
   },
   "nimes-20261201-061": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -245.94,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.306,
     "infos_manquantes": [],
+    "loyer_retenu": 718,
     "note": 35.0,
     "prix_max_cf0": 50599,
     "raison": "Cash-flow -246 €/mois après impôt (< −50 €/mois).",
@@ -5920,15 +7350,25 @@
   },
   "nimes-20261201-062": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -327.57,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (mention légale de l'annonce) : à identifier avant toute offre."
     ],
+    "ecart_dvf": -0.016,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 637,
     "note": 28.0,
     "prix_max_cf0": 59863,
     "raison": "Cash-flow -328 €/mois après impôt (< −50 €/mois).",
@@ -5960,13 +7400,23 @@
   },
   "nimes-20261201-063": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -211.13,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.248,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 594,
     "note": 35.0,
     "prix_max_cf0": 46886,
     "raison": "Cash-flow -211 €/mois après impôt (< −50 €/mois).",
@@ -5999,13 +7449,22 @@
   },
   "nimes-20261201-064": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -328.43,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.067,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 514,
     "note": 22.0,
     "prix_max_cf0": 40611,
     "raison": "Cash-flow -328 €/mois après impôt (< −50 €/mois).",
@@ -6039,13 +7498,22 @@
   },
   "nimes-20261201-065": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -275.73,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.191,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 368,
     "note": 22.0,
     "prix_max_cf0": 29222,
     "raison": "Cash-flow -276 €/mois après impôt (< −50 €/mois).",
@@ -6077,14 +7545,24 @@
   },
   "nimes-20261201-066": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -200.01,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.278,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 718,
     "note": 34.0,
     "prix_max_cf0": 62890,
     "raison": "Cash-flow -200 €/mois après impôt (< −50 €/mois).",
@@ -6118,13 +7596,22 @@
   },
   "nimes-20261201-067": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -323.99,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.304,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 544,
     "note": 22.0,
     "prix_max_cf0": 51515,
     "raison": "Cash-flow -324 €/mois après impôt (< −50 €/mois).",
@@ -6154,15 +7641,26 @@
   },
   "nimes-20261201-068": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -55.86,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
     ],
+    "ecart_dvf": -0.363,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 502,
     "note": 37.0,
     "prix_max_cf0": 46910,
     "raison": "Cash-flow -56 €/mois après impôt (< −50 €/mois).",
@@ -6192,13 +7690,22 @@
   },
   "nimes-20261201-069": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -440.63,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.383,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 490,
     "note": 22.0,
     "prix_max_cf0": 44460,
     "raison": "Cash-flow -441 €/mois après impôt (< −50 €/mois).",
@@ -6231,14 +7738,23 @@
   },
   "nimes-20261201-070": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -186.14,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.045,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 504,
     "note": 21.3,
     "prix_max_cf0": 41396,
     "raison": "Local à usage professionnel : changement d'usage en habitation soumis à autorisation, ce n'est pas un logement.",
@@ -6268,13 +7784,22 @@
   },
   "nimes-20261201-071": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -246.21,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.066,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 533,
     "note": 33.0,
     "prix_max_cf0": 50553,
     "raison": "Cash-flow -246 €/mois après impôt (< −50 €/mois).",
@@ -6307,13 +7832,23 @@
   },
   "nimes-20261201-072": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -177.19,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.229,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 646,
     "note": 37.0,
     "prix_max_cf0": 63015,
     "raison": "Cash-flow -177 €/mois après impôt (< −50 €/mois).",
@@ -6346,13 +7881,22 @@
   },
   "nimes-20261201-073": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -258.45,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.028,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 533,
     "note": 30.7,
     "prix_max_cf0": 52345,
     "raison": "Cash-flow -258 €/mois après impôt (< −50 €/mois).",
@@ -6385,13 +7929,22 @@
   },
   "nimes-20261201-074": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -258.89,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.098,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 656,
     "note": 33.9,
     "prix_max_cf0": 68263,
     "raison": "Cash-flow -259 €/mois après impôt (< −50 €/mois).",
@@ -6421,14 +7974,23 @@
   },
   "nimes-20261201-075": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -206.81,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.065,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 570,
     "note": 28.9,
     "prix_max_cf0": 47467,
     "raison": "Cash-flow -207 €/mois après impôt (< −50 €/mois).",
@@ -6460,11 +8022,18 @@
   },
   "nimes-20261201-076": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -243.69,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1243,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.005,
     "infos_manquantes": [],
+    "loyer_retenu": 564,
     "note": 27.7,
     "prix_max_cf0": 49005,
     "raison": "Cash-flow -244 €/mois après impôt (< −50 €/mois).",
@@ -6502,13 +8071,23 @@
   },
   "nimes-20261201-077": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "drapeau rouge"
+    ],
     "cashflow": -303.13,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1406,
     "drapeaux_rouges": [
      "DPE F : location interdite en 2028"
     ],
+    "ecart_dvf": -0.154,
     "infos_manquantes": [],
+    "loyer_retenu": 466,
     "note": 32.0,
     "prix_max_cf0": 32279,
     "raison": "Cash-flow -303 €/mois après impôt (< −50 €/mois).",
@@ -6540,14 +8119,23 @@
   },
   "nimes-20261201-078": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -323.01,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 519,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.039,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 552,
     "note": 24.6,
     "prix_max_cf0": 47687,
     "raison": "Cash-flow -323 €/mois après impôt (< −50 €/mois).",
@@ -6585,11 +8173,20 @@
   },
   "nimes-20261201-079": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -79.29,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2142,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.268,
     "infos_manquantes": [],
+    "loyer_retenu": 723,
     "note": 34.0,
     "prix_max_cf0": 62685,
     "raison": "Cash-flow -79 €/mois après impôt (< −50 €/mois).",
@@ -6619,14 +8216,23 @@
   },
   "nimes-20261201-080": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -305.32,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 3049,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.191,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 710,
     "note": 19.0,
     "prix_max_cf0": 59879,
     "raison": "Cash-flow -305 €/mois après impôt (< −50 €/mois).",
@@ -6656,13 +8262,22 @@
   },
   "nimes-20261201-081": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -323.08,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 270,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.259,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 380,
     "note": 21.0,
     "prix_max_cf0": 31675,
     "raison": "Cash-flow -323 €/mois après impôt (< −50 €/mois).",
@@ -6695,15 +8310,28 @@
   },
   "nimes-20261201-082": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier.",
+     "Opportunité : 17% sous la médiane DVF, 1.2 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -137.03,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Plusieurs lots de la même petite copropriété en vente simultanément (même vendeur probable) : demander la raison."
     ],
+    "ecart_dvf": -0.172,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 564,
     "note": 37.0,
     "prix_max_cf0": 60262,
     "raison": "Cash-flow -137 €/mois après impôt (< −50 €/mois).",
@@ -6738,15 +8366,28 @@
   },
   "nimes-20261201-083": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier.",
+     "Opportunité : 26% sous la médiane DVF, 1.2 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -87.18,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Plusieurs lots de la même petite copropriété en vente simultanément (même vendeur probable) : demander la raison."
     ],
+    "ecart_dvf": -0.256,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 564,
     "note": 37.0,
     "prix_max_cf0": 60262,
     "raison": "Cash-flow -87 €/mois après impôt (< −50 €/mois).",
@@ -6779,11 +8420,18 @@
   },
   "nimes-20261201-084": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -314.79,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1518,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.0,
     "infos_manquantes": [],
+    "loyer_retenu": 674,
     "note": 25.0,
     "prix_max_cf0": 52172,
     "raison": "Cash-flow -315 €/mois après impôt (< −50 €/mois).",
@@ -6815,13 +8463,22 @@
   },
   "nimes-20261201-085": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -296.76,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1274,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.147,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 618,
     "note": 35.8,
     "prix_max_cf0": 56926,
     "raison": "Cash-flow -297 €/mois après impôt (< −50 €/mois).",
@@ -6855,11 +8512,18 @@
   },
   "nimes-20261201-086": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -221.57,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1458,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.121,
     "infos_manquantes": [],
+    "loyer_retenu": 552,
     "note": 35.3,
     "prix_max_cf0": 45000,
     "raison": "Cash-flow -222 €/mois après impôt (< −50 €/mois).",
@@ -6892,13 +8556,22 @@
   },
   "nimes-20261201-087": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -234.91,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2241,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.259,
     "infos_manquantes": [
      "charges de copropriété"
     ],
+    "loyer_retenu": 516,
     "note": 16.0,
     "prix_max_cf0": 37389,
     "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
@@ -6928,13 +8601,22 @@
   },
   "nimes-20261201-088": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -206.69,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2585,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.505,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 564,
     "note": 23.0,
     "prix_max_cf0": 51687,
     "raison": "Cash-flow -207 €/mois après impôt (< −50 €/mois).",
@@ -6969,15 +8651,28 @@
   },
   "nimes-20261201-089": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier.",
+     "Opportunité : 27% sous la médiane DVF, 1.2 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -79.34,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
     ],
+    "ecart_dvf": -0.27,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 574,
     "note": 37.0,
     "prix_max_cf0": 61672,
     "raison": "Cash-flow -79 €/mois après impôt (< −50 €/mois).",
@@ -7011,18 +8706,32 @@
   },
   "nimes-20261201-090": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier.",
+     "Opportunité : 37% sous la médiane DVF, 1.2 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "à négocier",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -12.76,
-    "classement": "Poubelle",
+    "classement": "À surveiller",
     "date": "2026-12-01",
+    "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "surface 54 m² incohérente avec 1 pièce(s) : vérifier la surface Carrez"
     ],
+    "ecart_dvf": -0.374,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 693,
     "note": 47.9,
     "prix_max_cf0": 72697,
-    "raison": "Note 48/100 < 55.",
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 72 697 € (-3% vs affiché) ; note 48/100 ; infos manquantes : taxe foncière.",
     "rendement_brut": 0.1109
    },
    "cle": [
@@ -7049,15 +8758,26 @@
   },
   "nimes-20261201-091": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (6 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -57.85,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
     ],
+    "ecart_dvf": -0.147,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 512,
     "note": 36.8,
     "prix_max_cf0": 49557,
     "raison": "Cash-flow -58 €/mois après impôt (< −50 €/mois).",
@@ -7087,18 +8807,32 @@
   },
   "nimes-20261201-092": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (5 €/m²/an) : vérifier.",
+     "Opportunité : 27% sous la médiane DVF, 1.2 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "à négocier",
+     "info manquante",
+     "drapeau rouge"
+    ],
     "cashflow": -23.35,
-    "classement": "Poubelle",
+    "classement": "À surveiller",
     "date": "2026-12-01",
+    "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
     ],
+    "ecart_dvf": -0.274,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 552,
     "note": 44.4,
     "prix_max_cf0": 54780,
-    "raison": "Note 44/100 < 55.",
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 54 780 € (-7% vs affiché) ; note 44/100 ; infos manquantes : taxe foncière.",
     "rendement_brut": 0.1124
    },
    "cle": [
@@ -7125,13 +8859,22 @@
   },
   "nimes-20261201-093": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -394.14,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1664,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.168,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 627,
     "note": 20.0,
     "prix_max_cf0": 47850,
     "raison": "Cash-flow -394 €/mois après impôt (< −50 €/mois).",
@@ -7164,13 +8907,22 @@
   },
   "nimes-20261201-094": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -351.21,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1571,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.031,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 656,
     "note": 28.9,
     "prix_max_cf0": 56701,
     "raison": "Cash-flow -351 €/mois après impôt (< −50 €/mois).",
@@ -7203,13 +8955,22 @@
   },
   "nimes-20261201-095": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -357.14,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1159,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.263,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 368,
     "note": 20.0,
     "prix_max_cf0": 32529,
     "raison": "Cash-flow -357 €/mois après impôt (< −50 €/mois).",
@@ -7241,13 +9002,22 @@
   },
   "nimes-20261201-096": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -234.49,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 2621,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.412,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 728,
     "note": 20.0,
     "prix_max_cf0": 67668,
     "raison": "Cash-flow -234 €/mois après impôt (< −50 €/mois).",
@@ -7280,13 +9050,23 @@
   },
   "nimes-20261201-097": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -202.3,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.079,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 624,
     "note": 33.8,
     "prix_max_cf0": 70381,
     "raison": "Cash-flow -202 €/mois après impôt (< −50 €/mois).",
@@ -7318,11 +9098,20 @@
   },
   "nimes-20261201-098": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -192.11,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.161,
     "infos_manquantes": [],
+    "loyer_retenu": 576,
     "note": 37.0,
     "prix_max_cf0": 52819,
     "raison": "Cash-flow -192 €/mois après impôt (< −50 €/mois).",
@@ -7355,11 +9144,18 @@
   },
   "nimes-20261201-099": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
     "cashflow": -337.31,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.272,
     "infos_manquantes": [],
+    "loyer_retenu": 416,
     "note": 23.0,
     "prix_max_cf0": 35405,
     "raison": "Cash-flow -337 €/mois après impôt (< −50 €/mois).",
@@ -7389,13 +9185,22 @@
   },
   "nimes-20261201-100": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -224.49,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.111,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 612,
     "note": 33.7,
     "prix_max_cf0": 58476,
     "raison": "Cash-flow -224 €/mois après impôt (< −50 €/mois).",
@@ -7427,14 +9232,23 @@
   },
   "nimes-20261201-101": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -221.6,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.11,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 526,
     "note": 31.6,
     "prix_max_cf0": 44896,
     "raison": "Cash-flow -222 €/mois après impôt (< −50 €/mois).",
@@ -7466,14 +9280,24 @@
   },
   "nimes-20261201-102": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -151.21,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.313,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 584,
     "note": 36.0,
     "prix_max_cf0": 48699,
     "raison": "Cash-flow -151 €/mois après impôt (< −50 €/mois).",
@@ -7506,14 +9330,24 @@
   },
   "nimes-20261201-103": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
     "cashflow": -183.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.273,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 615,
     "note": 35.0,
     "prix_max_cf0": 51952,
     "raison": "Cash-flow -183 €/mois après impôt (< −50 €/mois).",
@@ -7545,13 +9379,23 @@
   },
   "nimes-20261201-104": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -251.65,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.008,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 618,
     "note": 28.5,
     "prix_max_cf0": 69571,
     "raison": "Cash-flow -252 €/mois après impôt (< −50 €/mois).",
@@ -7584,14 +9428,23 @@
   },
   "nimes-20261201-105": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -407.9,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.119,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 554,
     "note": 17.0,
     "prix_max_cf0": 45387,
     "raison": "Cash-flow -408 €/mois après impôt (< −50 €/mois).",
@@ -7623,13 +9476,22 @@
   },
   "nimes-20261201-106": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -491.06,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.64,
     "infos_manquantes": [
      "taxe foncière"
     ],
+    "loyer_retenu": 416,
     "note": 22.0,
     "prix_max_cf0": 36352,
     "raison": "Cash-flow -491 €/mois après impôt (< −50 €/mois).",
@@ -7659,14 +9521,23 @@
   },
   "nimes-20261201-107": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -315.65,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.032,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 564,
     "note": 25.1,
     "prix_max_cf0": 49020,
     "raison": "Cash-flow -316 €/mois après impôt (< −50 €/mois).",
@@ -7703,13 +9574,22 @@
   },
   "nimes-20261201-108": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -311.09,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": 1263,
     "drapeaux_rouges": [],
+    "ecart_dvf": 0.098,
     "infos_manquantes": [
      "charges de copropriété"
     ],
+    "loyer_retenu": 482,
     "note": 20.1,
     "prix_max_cf0": 42840,
     "raison": "Cash-flow -311 €/mois après impôt (< −50 €/mois).",
@@ -7739,11 +9619,20 @@
   },
   "nimes-20261201-109": {
    "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
     "cashflow": -300.11,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": -0.213,
     "infos_manquantes": [],
+    "loyer_retenu": 697,
     "note": 35.0,
     "prix_max_cf0": 50823,
     "raison": "Cash-flow -300 €/mois après impôt (< −50 €/mois).",
@@ -7775,14 +9664,24 @@
   },
   "saint-nazaire-20261201-001": {
    "analyse": {
+    "alertes": [
+     "Commune sans fiche marché : scores ville à 0 (prudent).",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
     "cashflow": -63.4,
     "classement": "Poubelle",
     "date": "2026-12-01",
+    "distance_centre_m": null,
     "drapeaux_rouges": [],
+    "ecart_dvf": null,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
+    "loyer_retenu": 490,
     "note": 12.0,
     "prix_max_cf0": 38552,
     "raison": "Cash-flow -63 €/mois après impôt (< −50 €/mois).",

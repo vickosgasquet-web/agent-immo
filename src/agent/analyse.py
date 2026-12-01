@@ -59,6 +59,7 @@ def reference_dvf(f: dict, racine: Path = RACINE) -> dict:
 
 
 # Le loyer au m² baisse avec la surface : au-delà de la surface courante d'une typologie, les m² comptent pour moitié.
+SEUIL_NEGOCIATION = 0.85  # prix max CF ≥ 0 ≥ 85 % du prix affiché → « À négocier »
 SURFACE_MAX_LOYER = {"T1": 30, "T2": 50, "T3": 70, "T4+": 90}
 COEF_T4_PLUS = 0.9  # T4+ : grille T3 × 0,9 (peu de demande meublée sur les grands logements)
 # Surface plausible par nombre de pièces (règle anti-erreur n°4) : hors bornes → drapeau rouge.
@@ -155,6 +156,7 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         alertes.append(f"Charges de copro anormalement basses ({charges_m2:.0f} €/m²/an) : vérifier.")
 
     elim = None
+    a_negocier = False
     patrimonial = bool((marche or {}).get("patrimonial"))
     if ev.get("eliminatoire"):
         elim = ev["eliminatoire"]
@@ -174,6 +176,28 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
             alertes.append(f"Cash-flow {cf:.0f} €/mois < −50 : NON éliminé car zone patrimoniale (à arbitrer).")
         else:
             elim = f"Cash-flow {cf:.0f} €/mois après impôt (< −50 €/mois)."
+    # « À négocier » (validé le 2026-12-01) : cash-flow négatif, mais le prix max pour un cash-flow ≥ 0
+    # est à ≤ 15 % du prix affiché → à surveiller avec une offre chiffrée (le filtre cash-flow est levé).
+    if cf < 0 and pmax is not None and pmax >= SEUIL_NEGOCIATION * f["prix"] and (elim is None or elim.startswith("Cash-flow")):
+        elim, a_negocier = None, True
+
+    # Badges (n'excluent rien, servent au tri du tableau de bord)
+    badges: list[str] = []
+    prix_bas = ecart is not None and ecart <= -0.15
+    peu_travaux = (dpe not in ("F", "G") and not f.get("travaux_mentionnes")
+                   and not any(m in str(f.get("etat") or "").lower() for m in ("rénov", "renov", "travaux", "rafraîch")))
+    centre = (((marche or {}).get("dvf") or {}).get("par_distance_au_centre_2024_2025") or {}).get("centre")
+    dist = (dvf.distance_m(centre[0], centre[1], f["lat"], f["lon"])
+            if centre and f.get("lat") is not None and f.get("lon") is not None else None)
+    bien_place = dist is not None and dist <= 1500 and not set(ev.get("penalites") or []) & {"qpv", "nuisance"}
+    if prix_bas and peu_travaux and bien_place:
+        badges.append("opportunité")
+        alertes.append(f"Opportunité : {-ecart:.0%} sous la médiane DVF, {dist / 1000:.1f} km du centre, peu de travaux "
+                       "annoncés (QPV et état à vérifier).")
+    elif prix_bas:
+        badges.append("prix bas")
+    if a_negocier:
+        badges.append("à négocier")
 
     hist = f.get("historique_prix") or []
     baisse = len(hist) >= 2 and hist[-1]["prix"] < hist[0]["prix"]
@@ -183,13 +207,20 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         alertes.append("En ligne depuis plus de 90 jours : levier de négociation.")
 
     note = nt.classer(nt.Note(details=details, total=total, eliminatoire=elim, infos_manquantes=manquantes,
-                              drapeaux_rouges=drapeaux, alertes=alertes), baisse_prix_probable=baisse)
+                              drapeaux_rouges=drapeaux, alertes=alertes), baisse_prix_probable=baisse,
+                     offre_max=pmax if a_negocier else None, prix=f["prix"])
+    if baisse:
+        badges.append("baisse de prix")
+    if manquantes:
+        badges.append("info manquante")
+    if drapeaux:
+        badges.append("drapeau rouge")
     h2 = apres_achat(h, an.financement.mensualite_totale, loyer["retenu"])
     return {"id": a["id"], "annonce": a, "marche": marche, "bien": bien, "analyse": an, "stress": stress,
             "prix_max_cf0": pmax, "loyer": loyer, "travaux": travaux, "copro_retenue": copro_ret, "tf_retenue": tf_ret,
             "reference_dvf": ref, "ecart_dvf": ecart, "note": note, "capacite": cap,
             "endettement_apres": taux_endettement(h2), "capacite_restante": capacite_emprunt(h2),
-            "baisse_prix_probable": baisse}
+            "baisse_prix_probable": baisse, "badges": badges, "a_negocier": a_negocier, "distance_centre_m": dist}
 
 
 def charger_annonce(chemin: Path) -> dict:

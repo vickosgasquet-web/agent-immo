@@ -78,3 +78,19 @@ def test_loyer_degressif_et_surface_incoherente():
     assert grand["note"].classement != "À visiter"
     t5 = analyser_annonce(annonce(pieces=5, surface=100, prix=80_000), H)
     assert "T3 × 0,9" in t5["loyer"]["source"]
+
+
+def test_a_negocier_et_badges():
+    from agent.analyse import SEUIL_NEGOCIATION
+    base_r = analyser_annonce(annonce(prix=60_000), H)
+    pmax = base_r["prix_max_cf0"]
+    # prix affiché juste au-dessus du prix max : à négocier, pas poubelle
+    r = analyser_annonce(annonce(prix=round(pmax / 0.95)), H)
+    assert r["a_negocier"] and r["note"].classement == "À surveiller" and "À négocier" in r["note"].raison
+    assert "à négocier" in r["badges"]
+    # trop loin du prix max : poubelle
+    r2 = analyser_annonce(annonce(prix=round(pmax / (SEUIL_NEGOCIATION - 0.1))), H)
+    assert r2["note"].classement == "Poubelle"
+    # très sous la médiane DVF, centre, DPE D, rien à signaler → opportunité
+    r3 = analyser_annonce(annonce(prix=40_000), H)
+    assert "opportunité" in r3["badges"]

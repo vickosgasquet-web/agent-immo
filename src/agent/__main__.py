@@ -3,6 +3,7 @@
 Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
+  dashboard  régénère dashboard/index.html depuis data/annonces.json
   run        analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé (dashboard : étape 6)
 """
 from __future__ import annotations
@@ -64,9 +65,12 @@ def main(argv: list[str]) -> int:
         (RACINE / "data" / "marches" / "synthese-zones.md").write_text(synthese_zones(marches, h), encoding="utf-8")
         print(f"{len(marches)} fiches traitées, synthese-zones.md écrit")
         return 0
-    if cmd == "run":
-        from agent.pipeline import passage
-        print(passage())
+    if cmd in ("run", "dashboard"):
+        from agent.dashboard import generer
+        if cmd == "run":
+            from agent.pipeline import passage
+            print(passage())
+        print(f"Tableau de bord : {generer().relative_to(RACINE)}")
         return 0
     print(__doc__)
     return 0
