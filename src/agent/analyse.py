@@ -83,7 +83,12 @@ def bail_en_cours(f: dict) -> dict | None:
     meuble = f.get("bail_meuble")
     if meuble is None:
         meuble = bool(re.search(r"meubl", texte, re.I))
-    return {"loyer": float(loyer), "meuble": bool(meuble)}
+    cc = f.get("loyer_actuel_hc") is None and bool(re.search(r"charges? compris|\bCC\b", texte, re.I))
+    if cc:  # loyer charges comprises : on retire la part récupérable estimée des charges de copro
+        copro = f.get("charges_copro_annuelles")
+        copro = copro if copro is not None else 30 * f["surface"]
+        loyer = float(loyer) - copro * 0.4 / 12
+    return {"loyer": float(loyer), "meuble": bool(meuble), "charges_comprises": cc}
 
 
 def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
@@ -92,7 +97,8 @@ def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
     if bail:
         c = bail["loyer"]
         l = {"bas": c, "central": c, "haut": c, "retenu": c, "bail": True,
-             "source": f"loyer du bail en cours indiqué dans l'annonce ({'meublé' if bail['meuble'] else 'location nue'})"}
+             "source": f"loyer du bail en cours indiqué dans l'annonce ({'meublé' if bail['meuble'] else 'location nue'}"
+                       + (", annoncé charges comprises : part récupérable estimée déduite" if bail["charges_comprises"] else "") + ")"}
         return l
     if hyp.get("loyer"):
         l = dict(hyp["loyer"])

@@ -104,3 +104,9 @@ def test_bien_loue_utilise_le_loyer_du_bail():
     assert any("Vendu loué" in x for x in r["note"].alertes)
     rm = analyser_annonce(annonce(pieces=1, surface=37, prix=59_000, occupe=True, bail_connu="bail meublé, 480 euros"), H)
     assert rm["loyer"]["retenu"] == 480 and rm["bien"].meuble
+
+
+def test_bail_charges_comprises_converti_en_hc():
+    r = analyser_annonce(annonce(pieces=3, surface=48, prix=50_000, occupe=True, charges_copro_annuelles=600,
+                                 bail_connu="loué 550 € charges comprises"), H)
+    assert r["loyer"]["retenu"] == 550 - 600 * 0.4 / 12

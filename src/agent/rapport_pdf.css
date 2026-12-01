@@ -1,0 +1,37 @@
+@page{size:A4;margin:16mm 15mm 16mm 15mm}
+*{box-sizing:border-box}
+body{font:10.5pt/1.45 "Helvetica Neue",Arial,sans-serif;color:#141414;margin:0}
+h1{font-size:22pt;line-height:1.12;margin:6px 0 10px;letter-spacing:-.01em}
+h2{font-size:14pt;margin:20px 0 6px;color:#141414;border-bottom:2px solid #e63e12;padding-bottom:3px}
+h3{font-size:13pt;margin:0}
+h4{font-size:10pt;margin:10px 0 4px;color:#e63e12}
+p{margin:4px 0 8px}
+a{color:#c2330c;text-decoration:none}
+.cover{border-left:6px solid #e63e12;padding:4px 0 4px 14px;margin-bottom:10px}
+.kicker{color:#6b6460;font-size:9.5pt;margin:0}
+.lead{font-size:11pt}
+.formule{background:#fff0eb;border:1px solid #f3c2b2;border-radius:6px;padding:8px 12px;font-weight:600;margin:6px 0 4px}
+table{border-collapse:collapse;width:100%;margin:4px 0 8px;font-size:9.5pt}
+td,th{border-bottom:1px solid #e6e1de;padding:4px 6px;text-align:left;vertical-align:top}
+th{background:#f6f3f1;font-weight:600}
+.grid2 td:first-child{width:26%;font-weight:600}
+.grille td:nth-child(2){width:12%;white-space:nowrap}
+.recap td:nth-child(n+5){white-space:nowrap;text-align:right}
+.recap th:nth-child(n+5){text-align:right}
+.zones td:nth-child(n+2){text-align:right}
+.sources li{margin-bottom:3px}
+.small{font-size:8.5pt;color:#6b6460}
+.break{break-before:page}
+.bien{break-inside:avoid;border:1px solid #e6e1de;border-radius:8px;padding:10px 12px;margin:12px 0}
+.bhead{display:flex;gap:10px;align-items:center}
+.rang{background:#e63e12;color:#fff;font-weight:700;border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;flex:none}
+.loc{margin:0;color:#6b6460;font-size:9.5pt}
+.verdict{font-weight:600;margin-top:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cols table td:first-child{color:#6b6460;width:48%}
+.desc{font-size:8.5pt;color:#444;font-style:italic}
+ul{margin:2px 0 6px;padding-left:16px}
+li{margin-bottom:1px}
+.liens{margin-top:6px;font-weight:600}
+.url{font-weight:400;font-size:7.5pt;color:#6b6460;word-break:break-all}
+footer{margin-top:16px;font-size:8pt;color:#6b6460;border-top:1px solid #e6e1de;padding-top:6px}

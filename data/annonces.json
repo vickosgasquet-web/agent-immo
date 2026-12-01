@@ -150,13 +150,13 @@
   "beziers-20261201-004": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 555 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 538 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -143.27,
+    "cashflow": -156.03,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -165,11 +165,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 555,
+    "loyer_retenu": 538,
     "note": 24.5,
-    "prix_max_cf0": 56134,
-    "raison": "Cash-flow -143 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0812
+    "prix_max_cf0": 53830,
+    "raison": "Cash-flow -156 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0787
    },
    "cle": [
     "34032",
@@ -1969,13 +1969,13 @@
   "beziers-20261201-042": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 517 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 485 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -224.93,
+    "cashflow": -243.06,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": 1262,
@@ -1984,11 +1984,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 517,
+    "loyer_retenu": 485,
     "note": 24.8,
-    "prix_max_cf0": 48783,
-    "raison": "Cash-flow -225 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.064
+    "prix_max_cf0": 45145,
+    "raison": "Cash-flow -243 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.06
    },
    "cle": [
     "34032",
@@ -2662,13 +2662,13 @@
   "beziers-20261201-056": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 500 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 453 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -154.9,
+    "cashflow": -180.07,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -2678,11 +2678,11 @@
      "charges de copropriété",
      "taxe foncière"
     ],
-    "loyer_retenu": 500,
+    "loyer_retenu": 453,
     "note": 33.3,
-    "prix_max_cf0": 43090,
-    "raison": "Cash-flow -155 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0786
+    "prix_max_cf0": 37694,
+    "raison": "Cash-flow -180 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0712
    },
    "cle": [
     "34032",
@@ -2983,13 +2983,13 @@
   "beziers-20261201-063": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 575 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 515 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "drapeau rouge"
     ],
-    "cashflow": -160.63,
+    "cashflow": -198.41,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": 3110,
@@ -2998,11 +2998,11 @@
     ],
     "ecart_dvf": -0.007,
     "infos_manquantes": [],
-    "loyer_retenu": 575,
+    "loyer_retenu": 515,
     "note": 28.4,
-    "prix_max_cf0": 45563,
-    "raison": "Cash-flow -161 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0862
+    "prix_max_cf0": 37520,
+    "raison": "Cash-flow -198 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0772
    },
    "cle": [
     "34032",
@@ -3391,13 +3391,13 @@
   "beziers-20261201-072": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 497 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 463 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -229.31,
+    "cashflow": -253.03,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": 1816,
@@ -3406,11 +3406,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 497,
+    "loyer_retenu": 463,
     "note": 23.0,
-    "prix_max_cf0": 45843,
-    "raison": "Cash-flow -229 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0628
+    "prix_max_cf0": 41907,
+    "raison": "Cash-flow -253 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0584
    },
    "cle": [
     "34032",
@@ -4221,13 +4221,13 @@
   "lunel-20261201-001": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 730 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 689 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -288.8,
+    "cashflow": -319.38,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -4237,11 +4237,11 @@
      "charges de copropriété",
      "taxe foncière"
     ],
-    "loyer_retenu": 730,
+    "loyer_retenu": 689,
     "note": 19.0,
-    "prix_max_cf0": 72862,
-    "raison": "Cash-flow -289 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0701
+    "prix_max_cf0": 67344,
+    "raison": "Cash-flow -319 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0661
    },
    "cle": [
     "34145",
@@ -5970,14 +5970,14 @@
   "nimes-20261201-033": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 530 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 529 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
      "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -178.82,
+    "cashflow": -179.54,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": 440,
@@ -5986,11 +5986,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 530,
+    "loyer_retenu": 529,
     "note": 31.6,
-    "prix_max_cf0": 57667,
-    "raison": "Cash-flow -179 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0663
+    "prix_max_cf0": 57511,
+    "raison": "Cash-flow -180 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0661
    },
    "cle": [
     "30189",
@@ -6985,14 +6985,14 @@
   "nimes-20261201-054": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 430 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 429 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
      "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -139.07,
+    "cashflow": -139.79,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": 440,
@@ -7001,11 +7001,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 430,
+    "loyer_retenu": 429,
     "note": 26.7,
-    "prix_max_cf0": 46181,
-    "raison": "Cash-flow -139 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0679
+    "prix_max_cf0": 46035,
+    "raison": "Cash-flow -140 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0677
    },
    "cle": [
     "30189",
@@ -7137,14 +7137,15 @@
   "nimes-20261201-057": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 680 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 612 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
+     "à négocier",
      "info manquante"
     ],
-    "cashflow": 41.31,
-    "classement": "Poubelle",
+    "cashflow": -9.31,
+    "classement": "À surveiller",
     "date": "2026-12-01",
     "distance_centre_m": 3721,
     "drapeaux_rouges": [],
@@ -7152,11 +7153,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 680,
-    "note": 53.8,
-    "prix_max_cf0": 58454,
-    "raison": "Note 54/100 < 55.",
-    "rendement_brut": 0.16
+    "loyer_retenu": 612,
+    "note": 42.4,
+    "prix_max_cf0": 49315,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 49 315 € (-3% vs affiché) ; note 42/100 ; infos manquantes : taxe foncière.",
+    "rendement_brut": 0.144
    },
    "cle": [
     "30189",
@@ -7276,13 +7277,13 @@
   "nimes-20261201-060": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 791 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 763 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -167.28,
+    "cashflow": -188.13,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -7291,11 +7292,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 791,
+    "loyer_retenu": 763,
     "note": 21.6,
-    "prix_max_cf0": 84802,
-    "raison": "Cash-flow -167 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0825
+    "prix_max_cf0": 81038,
+    "raison": "Cash-flow -188 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0796
    },
    "cle": [
     "30189",
@@ -7905,13 +7906,13 @@
   "nimes-20261201-073": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 583 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 563 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -185.66,
+    "cashflow": -196.37,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -7920,11 +7921,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 583,
+    "loyer_retenu": 563,
     "note": 30.7,
-    "prix_max_cf0": 59199,
-    "raison": "Cash-flow -186 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0707
+    "prix_max_cf0": 56903,
+    "raison": "Cash-flow -196 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0682
    },
    "cle": [
     "30189",
@@ -9311,14 +9312,14 @@
   "nimes-20261201-102": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 580 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 523 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "prix bas",
      "info manquante"
     ],
-    "cashflow": -122.03,
+    "cashflow": -152.55,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -9328,11 +9329,11 @@
      "charges de copropriété",
      "taxe foncière"
     ],
-    "loyer_retenu": 580,
+    "loyer_retenu": 523,
     "note": 36.0,
-    "prix_max_cf0": 49834,
-    "raison": "Cash-flow -122 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0916
+    "prix_max_cf0": 43297,
+    "raison": "Cash-flow -153 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0826
    },
    "cle": [
     "30189",
@@ -9744,7 +9745,7 @@
   "saint-nazaire-20261201-001": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 550 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 502 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Commune sans fiche marché : scores ville à 0 (prudent).",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
@@ -9752,7 +9753,7 @@
      "à négocier",
      "info manquante"
     ],
-    "cashflow": -6.57,
+    "cashflow": -32.28,
     "classement": "À surveiller",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -9762,11 +9763,11 @@
      "charges de copropriété",
      "taxe foncière"
     ],
-    "loyer_retenu": 550,
-    "note": 26.4,
-    "prix_max_cf0": 48588,
-    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 48 588 € (-3% vs affiché) ; note 26/100 ; infos manquantes : charges de copropriété, taxe foncière.",
-    "rendement_brut": 0.132
+    "loyer_retenu": 502,
+    "note": 16.3,
+    "prix_max_cf0": 43079,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 43 079 € (-14% vs affiché) ; note 16/100 ; infos manquantes : charges de copropriété, taxe foncière.",
+    "rendement_brut": 0.1205
    },
    "cle": [
     "30288",
@@ -9793,14 +9794,14 @@
   "sete-20261201-002": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 423 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 407 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Commune sans fiche marché : scores ville à 0 (prudent).",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -243.22,
+    "cashflow": -255.45,
     "classement": "Poubelle",
     "date": "2026-12-01",
     "distance_centre_m": null,
@@ -9809,11 +9810,11 @@
     "infos_manquantes": [
      "taxe foncière"
     ],
-    "loyer_retenu": 423,
+    "loyer_retenu": 407,
     "note": 14.0,
-    "prix_max_cf0": 41710,
-    "raison": "Cash-flow -243 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0546
+    "prix_max_cf0": 39829,
+    "raison": "Cash-flow -255 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0525
    },
    "cle": [
     "34301",
