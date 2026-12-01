@@ -1,3 +1,4146 @@
 {
- "annonces": {}
+ "annonces": {
+  "nimes-20261201-001": {
+   "analyse": {
+    "cashflow": -269.81,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 61193,
+    "raison": "Cash-flow -270 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0672
+   },
+   "cle": [
+    "30189",
+    4,
+    60
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 109900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 109900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/2d71e674-971e-47f5-97c4-a6877d3df68b"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-002": {
+   "analyse": {
+    "cashflow": -250.22,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 36.0,
+    "prix_max_cf0": 70832,
+    "raison": "Cash-flow -250 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0774
+   },
+   "cle": [
+    "30189",
+    3,
+    73
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 116000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 116000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/3ca59a1a-d3d1-4858-ace8-5fa20a62d3c2"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-003": {
+   "analyse": {
+    "cashflow": -472.07,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 39780,
+    "raison": "Cash-flow -472 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0435
+   },
+   "cle": [
+    "30189",
+    2,
+    37
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 125000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 125000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/df802861-56e2-4943-983c-453d89b641d3"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-004": {
+   "analyse": {
+    "cashflow": -403.84,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
+    ],
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "note": 27.1,
+    "prix_max_cf0": 49359,
+    "raison": "Cash-flow -404 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0625
+   },
+   "cle": [
+    "30189",
+    3,
+    62
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 122000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 122000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.best-home.fr/vente/1-nimes/appartement/4721-sous-promesse-par-nos-soins"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-005": {
+   "analyse": {
+    "cashflow": -229.8,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 25.5,
+    "prix_max_cf0": 35512,
+    "raison": "Cash-flow -230 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0649
+   },
+   "cle": [
+    "30189",
+    2,
+    34
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 77000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 77000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienurbain-immobilier.com/vente/appartement-t2-2-pieces-nimes-30000,VA2246"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-006": {
+   "analyse": {
+    "cashflow": -350.51,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 23.0,
+    "prix_max_cf0": 62722,
+    "raison": "Cash-flow -351 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0615
+   },
+   "cle": [
+    "30189",
+    4,
+    63
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 126000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 126000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2064065"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-007": {
+   "analyse": {
+    "cashflow": -108.53,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 65405,
+    "raison": "Cash-flow -109 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0908
+   },
+   "cle": [
+    "30189",
+    1,
+    39
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r1967066"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-008": {
+   "analyse": {
+    "cashflow": -423.96,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 51126,
+    "raison": "Cash-flow -424 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0455
+   },
+   "cle": [
+    "30189",
+    3,
+    47
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 127000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 127000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2150630"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-009": {
+   "analyse": {
+    "cashflow": -488.45,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 39827,
+    "raison": "Cash-flow -488 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0436
+   },
+   "cle": [
+    "30189",
+    2,
+    38
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-003"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 128000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 128000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2148025"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-010": {
+   "analyse": {
+    "cashflow": -461.64,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 44328,
+    "raison": "Cash-flow -462 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0514
+   },
+   "cle": [
+    "30189",
+    3,
+    53
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 127000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 127000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2143520"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-011": {
+   "analyse": {
+    "cashflow": -137.15,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 33.1,
+    "prix_max_cf0": 64239,
+    "raison": "Cash-flow -137 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0981
+   },
+   "cle": [
+    "30189",
+    4,
+    71
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 89000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 89000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r1932773"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-012": {
+   "analyse": {
+    "cashflow": -372.74,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 47716,
+    "raison": "Cash-flow -373 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0524
+   },
+   "cle": [
+    "30189",
+    2,
+    41
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 115000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 115000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r1969037"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-013": {
+   "analyse": {
+    "cashflow": -273.4,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 26.4,
+    "prix_max_cf0": 35643,
+    "raison": "Cash-flow -273 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0743
+   },
+   "cle": [
+    "30189",
+    2,
+    43
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r1874361"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-014": {
+   "analyse": {
+    "cashflow": -170.06,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Honoraires : à la charge du vendeur selon iad, à la charge de l'acquéreur (4 000 € inclus) selon l'annonce Superimmo du même bien : à clarifier."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 25.9,
+    "prix_max_cf0": 44296,
+    "raison": "Cash-flow -170 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0764
+   },
+   "cle": [
+    "30189",
+    2,
+    39
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 75000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 75000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2160927"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-015": {
+   "analyse": {
+    "cashflow": -331.43,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 60166,
+    "raison": "Cash-flow -331 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0551
+   },
+   "cle": [
+    "30189",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 120000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 120000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2142794"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-016": {
+   "analyse": {
+    "cashflow": -198.18,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 27.1,
+    "prix_max_cf0": 72224,
+    "raison": "Cash-flow -198 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0843
+   },
+   "cle": [
+    "30189",
+    4,
+    74
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 108000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 108000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2118883"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-017": {
+   "analyse": {
+    "cashflow": -287.17,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 36.0,
+    "prix_max_cf0": 35161,
+    "raison": "Cash-flow -287 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0676
+   },
+   "cle": [
+    "30189",
+    2,
+    40
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-014"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 87000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 87000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2117378"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-018": {
+   "analyse": {
+    "cashflow": -232.58,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 68014,
+    "raison": "Cash-flow -233 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0861
+   },
+   "cle": [
+    "30189",
+    3,
+    77
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2112254"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-019": {
+   "analyse": {
+    "cashflow": -144.07,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 72993,
+    "raison": "Cash-flow -144 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.087
+   },
+   "cle": [
+    "30189",
+    3,
+    70
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2092656"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-020": {
+   "analyse": {
+    "cashflow": -381.86,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 20.0,
+    "prix_max_cf0": 47066,
+    "raison": "Cash-flow -382 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0532
+   },
+   "cle": [
+    "30189",
+    2,
+    42
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-012"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 116000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 116000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/64b99d2a-9ecb-4457-b35a-0412553b336f"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-021": {
+   "analyse": {
+    "cashflow": -241.81,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 32.7,
+    "prix_max_cf0": 66344,
+    "raison": "Cash-flow -242 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0704
+   },
+   "cle": [
+    "30189",
+    3,
+    63
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-004"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2091245"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-022": {
+   "analyse": {
+    "cashflow": -299.79,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 36.0,
+    "prix_max_cf0": 64897,
+    "raison": "Cash-flow -300 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0806
+   },
+   "cle": [
+    "30189",
+    3,
+    78
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-018"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 119000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 119000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2084502"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-023": {
+   "analyse": {
+    "cashflow": -280.14,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 24.2,
+    "prix_max_cf0": 63929,
+    "raison": "Cash-flow -280 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0693
+   },
+   "cle": [
+    "30189",
+    2,
+    54
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 114500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 114500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2065685"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-024": {
+   "analyse": {
+    "cashflow": -448.05,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 34022,
+    "raison": "Cash-flow -448 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0474
+   },
+   "cle": [
+    "30189",
+    2,
+    37
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-003",
+    "nimes-20261201-009"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 114900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 114900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2048942"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-025": {
+   "analyse": {
+    "cashflow": -249.79,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 59906,
+    "raison": "Cash-flow -250 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0738
+   },
+   "cle": [
+    "30189",
+    3,
+    63
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-021"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 105000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 105000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2113185"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-026": {
+   "analyse": {
+    "cashflow": -176.63,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 37.0,
+    "prix_max_cf0": 60113,
+    "raison": "Cash-flow -177 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0923
+   },
+   "cle": [
+    "30189",
+    3,
+    69
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-019"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 92000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 92000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://homki-immobilier.com/details-bien/23907"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-027": {
+   "analyse": {
+    "cashflow": -263.5,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 20.9,
+    "prix_max_cf0": 61434,
+    "raison": "Cash-flow -264 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0661
+   },
+   "cle": [
+    "30189",
+    2,
+    49
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 109000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 109000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2155391"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-028": {
+   "analyse": {
+    "cashflow": -363.99,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 46290,
+    "raison": "Cash-flow -364 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0578
+   },
+   "cle": [
+    "30189",
+    2,
+    44
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-015"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 112000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 112000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/79f6e632-1ca6-43b1-a4a1-72bfba15e3b9"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-029": {
+   "analyse": {
+    "cashflow": -266.87,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 51823,
+    "raison": "Cash-flow -267 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0662
+   },
+   "cle": [
+    "30189",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-028"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 100000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 100000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2139150"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-030": {
+   "analyse": {
+    "cashflow": -240.16,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 34.5,
+    "prix_max_cf0": 55646,
+    "raison": "Cash-flow -240 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0808
+   },
+   "cle": [
+    "30189",
+    4,
+    65
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2094274"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-031": {
+   "analyse": {
+    "cashflow": -219.16,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 34.0,
+    "prix_max_cf0": 68437,
+    "raison": "Cash-flow -219 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0763
+   },
+   "cle": [
+    "30189",
+    4,
+    67
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 108000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 108000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2091109"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-032": {
+   "analyse": {
+    "cashflow": -362.35,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 43590,
+    "raison": "Cash-flow -362 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0553
+   },
+   "cle": [
+    "30189",
+    2,
+    41
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-012",
+    "nimes-20261201-020"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 109000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 109000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2081156"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-033": {
+   "analyse": {
+    "cashflow": -198.48,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 31.6,
+    "prix_max_cf0": 60172,
+    "raison": "Cash-flow -198 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0689
+   },
+   "cle": [
+    "30189",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-029"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 96000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 96000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2050296"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-034": {
+   "analyse": {
+    "cashflow": -215.49,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 34.4,
+    "prix_max_cf0": 56101,
+    "raison": "Cash-flow -215 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0829
+   },
+   "cle": [
+    "30189",
+    4,
+    64
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-030"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2163205"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-035": {
+   "analyse": {
+    "cashflow": -241.5,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 23.0,
+    "prix_max_cf0": 51402,
+    "raison": "Cash-flow -241 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0687
+   },
+   "cle": [
+    "30189",
+    3,
+    53
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2148830"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-036": {
+   "analyse": {
+    "cashflow": -33.28,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé.",
+     "prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)"
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 40.0,
+    "prix_max_cf0": 63986,
+    "raison": "Note 40/100 < 55.",
+    "rendement_brut": 0.1089
+   },
+   "cle": [
+    "30189",
+    3,
+    62
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 70000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 70000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2117772"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-037": {
+   "analyse": {
+    "cashflow": -275.05,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 28.3,
+    "prix_max_cf0": 45349,
+    "raison": "Cash-flow -275 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0583
+   },
+   "cle": [
+    "30189",
+    3,
+    45
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2096393"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-038": {
+   "analyse": {
+    "cashflow": -371.71,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 51919,
+    "raison": "Cash-flow -372 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0579
+   },
+   "cle": [
+    "30189",
+    3,
+    56
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 119000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 119000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2126152"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-039": {
+   "analyse": {
+    "cashflow": -341.32,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 46382,
+    "raison": "Cash-flow -341 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0572
+   },
+   "cle": [
+    "30189",
+    2,
+    42
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-012",
+    "nimes-20261201-020",
+    "nimes-20261201-032"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 108000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 108000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2094340"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-040": {
+   "analyse": {
+    "cashflow": -364.44,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 25.7,
+    "prix_max_cf0": 44210,
+    "raison": "Cash-flow -364 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0559
+   },
+   "cle": [
+    "30189",
+    3,
+    50
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2089587"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-041": {
+   "analyse": {
+    "cashflow": -225.71,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 36.0,
+    "prix_max_cf0": 47256,
+    "raison": "Cash-flow -226 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0755
+   },
+   "cle": [
+    "30189",
+    3,
+    54
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-035"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 88000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 88000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r1979952"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-042": {
+   "analyse": {
+    "cashflow": -295.37,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Annonce introuvable sur iadfrance.fr le 2026-12-01 (redirection vers la liste) : probablement retirée ou vendue."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 66783,
+    "raison": "Cash-flow -295 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0717
+   },
+   "cle": [
+    "30189",
+    3,
+    70
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 120000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 120000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2057717"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-043": {
+   "analyse": {
+    "cashflow": -61.08,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 23.2,
+    "prix_max_cf0": 87970,
+    "raison": "Cash-flow -61 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1168
+   },
+   "cle": [
+    "30189",
+    4,
+    94
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2051857"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-044": {
+   "analyse": {
+    "cashflow": -199.0,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 32.0,
+    "prix_max_cf0": 66073,
+    "raison": "Cash-flow -199 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0844
+   },
+   "cle": [
+    "30189",
+    4,
+    70
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-011"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 102000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 102000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/30bfbf52-e82a-4e7b-a3d8-4da3b3db961b"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-045": {
+   "analyse": {
+    "cashflow": -231.12,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 80273,
+    "raison": "Cash-flow -231 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0756
+   },
+   "cle": [
+    "30189",
+    4,
+    75
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-016"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 122000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 122000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2052372"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-046": {
+   "analyse": {
+    "cashflow": -231.72,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 20.0,
+    "prix_max_cf0": 68167,
+    "raison": "Cash-flow -232 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0805
+   },
+   "cle": [
+    "30189",
+    3,
+    72
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-002"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2047902"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-047": {
+   "analyse": {
+    "cashflow": -354.51,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 34.7,
+    "prix_max_cf0": 54001,
+    "raison": "Cash-flow -355 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0636
+   },
+   "cle": [
+    "30189",
+    3,
+    61
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-004"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 118000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 118000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/7e262917-5795-4b7b-9d55-e9f6ab1317a9"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-048": {
+   "analyse": {
+    "cashflow": -267.29,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 27.5,
+    "prix_max_cf0": 59751,
+    "raison": "Cash-flow -267 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0653
+   },
+   "cle": [
+    "30189",
+    2,
+    48
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-027"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 108000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 108000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2157191"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-049": {
+   "analyse": {
+    "cashflow": -172.32,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 53890,
+    "raison": "Cash-flow -172 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0853
+   },
+   "cle": [
+    "30189",
+    3,
+    59
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2111009"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-050": {
+   "analyse": {
+    "cashflow": -343.37,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 30.8,
+    "prix_max_cf0": 37014,
+    "raison": "Cash-flow -343 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0683
+   },
+   "cle": [
+    "30189",
+    2,
+    46
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-029",
+    "nimes-20261201-033"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2103174"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-051": {
+   "analyse": {
+    "cashflow": -291.14,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 22445,
+    "raison": "Cash-flow -291 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0542
+   },
+   "cle": [
+    "30189",
+    3,
+    33
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 75000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 75000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2085263"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-052": {
+   "analyse": {
+    "cashflow": -280.74,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 36.0,
+    "prix_max_cf0": 66321,
+    "raison": "Cash-flow -281 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0804
+   },
+   "cle": [
+    "30189",
+    2,
+    64
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 117000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 117000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2080634"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-053": {
+   "analyse": {
+    "cashflow": -123.6,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 25.6,
+    "prix_max_cf0": 66688,
+    "raison": "Cash-flow -124 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0908
+   },
+   "cle": [
+    "30189",
+    2,
+    55
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 89000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 89000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2077667"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-054": {
+   "analyse": {
+    "cashflow": -197.32,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 26.7,
+    "prix_max_cf0": 40377,
+    "raison": "Cash-flow -197 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0639
+   },
+   "cle": [
+    "30189",
+    2,
+    33
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-005"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 76000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 76000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2050294"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-055": {
+   "analyse": {
+    "cashflow": -180.56,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 38.0,
+    "prix_max_cf0": 63804,
+    "raison": "Cash-flow -181 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0804
+   },
+   "cle": [
+    "30189",
+    3,
+    63
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-021",
+    "nimes-20261201-025"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 96400,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 96400,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/06ab82e8-cefe-4a98-96be-9d4cb70b4a01"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-056": {
+   "analyse": {
+    "cashflow": -43.82,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 36.5,
+    "prix_max_cf0": 81088,
+    "raison": "Note 36/100 < 55.",
+    "rendement_brut": 0.0995
+   },
+   "cle": [
+    "30189",
+    3,
+    72
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 89000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 89000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2098453"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-057": {
+   "analyse": {
+    "cashflow": -45.58,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 31.7,
+    "prix_max_cf0": 42766,
+    "raison": "Note 32/100 < 55.",
+    "rendement_brut": 0.1326
+   },
+   "cle": [
+    "30189",
+    3,
+    55
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 51000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 51000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.iadfrance.fr/annonce/a/r2080438"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-058": {
+   "analyse": {
+    "cashflow": -138.85,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 34.5,
+    "prix_max_cf0": 63933,
+    "raison": "Cash-flow -139 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0857
+   },
+   "cle": [
+    "30189",
+    4,
+    62
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 89000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 89000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/94f762ed-2e5d-4416-b3c2-d12ef05a9b2a"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-059": {
+   "analyse": {
+    "cashflow": -268.82,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 34.4,
+    "prix_max_cf0": 60471,
+    "raison": "Cash-flow -269 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0689
+   },
+   "cle": [
+    "30189",
+    3,
+    61
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-004",
+    "nimes-20261201-047"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 109000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 109000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/9b4f652e-9683-4ff2-912a-cc837b30ae36"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-060": {
+   "analyse": {
+    "cashflow": -252.67,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.6,
+    "prix_max_cf0": 69383,
+    "raison": "Cash-flow -253 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0706
+   },
+   "cle": [
+    "30189",
+    4,
+    66
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-030",
+    "nimes-20261201-031"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 115000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 115000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/79bcbe13-b322-48c3-a6ea-fc9786aa8a81"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-061": {
+   "analyse": {
+    "cashflow": -245.94,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 35.0,
+    "prix_max_cf0": 50599,
+    "raison": "Cash-flow -246 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0906
+   },
+   "cle": [
+    "30189",
+    3,
+    70
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-019",
+    "nimes-20261201-026"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.ddm-immobilier.com/vente/439-nimes/appartement/1906-appartement-traversant-de-type-t3-70-m"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-062": {
+   "analyse": {
+    "cashflow": -309.29,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Copropriété avec « procédure en cours » (mention légale de l'annonce) : à identifier avant toute offre."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 28.0,
+    "prix_max_cf0": 63162,
+    "raison": "Cash-flow -309 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0667
+   },
+   "cle": [
+    "30189",
+    2,
+    54
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-023"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 119000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 119000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/0f8a0499-2c27-46ef-b7ae-f8023bf65bbf"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-063": {
+   "analyse": {
+    "cashflow": -211.13,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 35.0,
+    "prix_max_cf0": 46886,
+    "raison": "Cash-flow -211 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0839
+   },
+   "cle": [
+    "30189",
+    3,
+    58
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-049"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/ab46900b-6728-41fd-9927-06b7bf310e6a"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-064": {
+   "analyse": {
+    "cashflow": -328.43,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 40611,
+    "raison": "Cash-flow -328 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0618
+   },
+   "cle": [
+    "30189",
+    2,
+    42
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-013",
+    "nimes-20261201-032",
+    "nimes-20261201-039"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/c1ae04d6-9dc2-4e2f-a0fa-9e5554eaeb44"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-065": {
+   "analyse": {
+    "cashflow": -275.73,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 29222,
+    "raison": "Cash-flow -276 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0558
+   },
+   "cle": [
+    "30189",
+    2,
+    30
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 79000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 79000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/2666be7a-7163-4405-9c3c-58ec4fba3b0b"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-066": {
+   "analyse": {
+    "cashflow": -200.01,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 34.0,
+    "prix_max_cf0": 62890,
+    "raison": "Cash-flow -200 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.087
+   },
+   "cle": [
+    "30189",
+    3,
+    70
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-019",
+    "nimes-20261201-026",
+    "nimes-20261201-061"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/53617c43-fae7-4470-958b-5903395613ac"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-067": {
+   "analyse": {
+    "cashflow": -289.03,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 57822,
+    "raison": "Cash-flow -289 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0648
+   },
+   "cle": [
+    "30189",
+    1,
+    36
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/3df0c725-7300-4525-881a-a2f3ddc3ac07"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-068": {
+   "analyse": {
+    "cashflow": -55.86,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 46910,
+    "raison": "Cash-flow -56 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1058
+   },
+   "cle": [
+    "30189",
+    2,
+    41
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 57000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 57000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/0e41b807-625d-47ca-ae30-7308e1ae015d"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-069": {
+   "analyse": {
+    "cashflow": -440.63,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 44460,
+    "raison": "Cash-flow -441 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0474
+   },
+   "cle": [
+    "30189",
+    2,
+    40
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-012",
+    "nimes-20261201-032"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 124000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 124000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/fc1ca948-2fb3-41ca-9f1e-5223edda7b2a"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-070": {
+   "analyse": {
+    "cashflow": -180.49,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 21.3,
+    "prix_max_cf0": 42417,
+    "raison": "Local à usage professionnel : changement d'usage en habitation soumis à autorisation, ce n'est pas un logement.",
+    "rendement_brut": 0.0818
+   },
+   "cle": [
+    "30189",
+    1,
+    31
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 75000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 75000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/1b87b8ea-2966-4fa4-8ef7-28d94cc64749"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-071": {
+   "analyse": {
+    "cashflow": -246.21,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 33.0,
+    "prix_max_cf0": 50553,
+    "raison": "Cash-flow -246 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0673
+   },
+   "cle": [
+    "30189",
+    3,
+    52
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-035"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/3d8757f8-16ed-460f-83db-ea58143f14c6"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-072": {
+   "analyse": {
+    "cashflow": -177.19,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 63015,
+    "raison": "Cash-flow -177 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0815
+   },
+   "cle": [
+    "30189",
+    3,
+    63
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-025",
+    "nimes-20261201-055"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/2004bab5-936f-444f-a3b7-30e29578cb9d"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-073": {
+   "analyse": {
+    "cashflow": -258.45,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 30.7,
+    "prix_max_cf0": 52345,
+    "raison": "Cash-flow -258 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0646
+   },
+   "cle": [
+    "30189",
+    3,
+    52
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-035",
+    "nimes-20261201-071"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/0dbe575e-cdeb-4784-a764-3e21385d7f70"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-074": {
+   "analyse": {
+    "cashflow": -226.82,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 33.9,
+    "prix_max_cf0": 74052,
+    "raison": "Cash-flow -227 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0729
+   },
+   "cle": [
+    "30189",
+    2,
+    57
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 115000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 115000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/0d90d38b-51b9-4f6e-91de-7fecda909bc8"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-075": {
+   "analyse": {
+    "cashflow": -154.55,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 28.9,
+    "prix_max_cf0": 56899,
+    "raison": "Cash-flow -155 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0911
+   },
+   "cle": [
+    "30189",
+    1,
+    39
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-007"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 84800,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 84800,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/5a3f743e-917c-4bcd-a785-245bf23b23e1"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-076": {
+   "analyse": {
+    "cashflow": -243.69,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 27.7,
+    "prix_max_cf0": 49005,
+    "raison": "Cash-flow -244 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0727
+   },
+   "cle": [
+    "30189",
+    2,
+    46
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-029",
+    "nimes-20261201-033",
+    "nimes-20261201-050"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 93000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 93000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-46m-nimes-30000-x11vz9f"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-077": {
+   "analyse": {
+    "cashflow": -303.13,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "DPE F : location interdite en 2028"
+    ],
+    "infos_manquantes": [],
+    "note": 32.0,
+    "prix_max_cf0": 32279,
+    "raison": "Cash-flow -303 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0642
+   },
+   "cle": [
+    "30189",
+    2,
+    38
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-014"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 87000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 87000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-38m-nimes-30900-x12l5wz"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-078": {
+   "analyse": {
+    "cashflow": -323.01,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 24.6,
+    "prix_max_cf0": 47687,
+    "raison": "Cash-flow -323 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0624
+   },
+   "cle": [
+    "30189",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-015",
+    "nimes-20261201-028",
+    "nimes-20261201-029",
+    "nimes-20261201-033",
+    "nimes-20261201-050",
+    "nimes-20261201-076"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 106000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 106000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-45m-nimes-30000-x12d8i3"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-079": {
+   "analyse": {
+    "cashflow": -75.37,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 34.0,
+    "prix_max_cf0": 63390,
+    "raison": "Cash-flow -75 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1134
+   },
+   "cle": [
+    "30189",
+    3,
+    71
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 77000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 77000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-71m-nimes-30000-x11e27y"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-080": {
+   "analyse": {
+    "cashflow": -246.03,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 19.0,
+    "prix_max_cf0": 70587,
+    "raison": "Cash-flow -246 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0824
+   },
+   "cle": [
+    "30189",
+    4,
+    77
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 115000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 115000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-77m-nimes-30000-x10bed4"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-081": {
+   "analyse": {
+    "cashflow": -323.08,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 21.0,
+    "prix_max_cf0": 31675,
+    "raison": "Cash-flow -323 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0506
+   },
+   "cle": [
+    "30189",
+    2,
+    31
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-065"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 90000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 90000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-32m-nimes-30000-x12eqaq"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-082": {
+   "analyse": {
+    "cashflow": -137.03,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Plusieurs lots de la même petite copropriété en vente simultanément (même vendeur probable) : demander la raison."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 60262,
+    "raison": "Cash-flow -137 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0796
+   },
+   "cle": [
+    "30189",
+    3,
+    55
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-041"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x12co4t"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-083": {
+   "analyse": {
+    "cashflow": -87.18,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Plusieurs lots de la même petite copropriété en vente simultanément (même vendeur probable) : demander la raison."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 60262,
+    "raison": "Cash-flow -87 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.089
+   },
+   "cle": [
+    "30189",
+    3,
+    55
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-082"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 76000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 76000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x127qnx"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-084": {
+   "analyse": {
+    "cashflow": -249.48,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 25.0,
+    "prix_max_cf0": 63965,
+    "raison": "Cash-flow -249 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0824
+   },
+   "cle": [
+    "30189",
+    4,
+    73
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-016"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 109000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 109000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-73m-nimes-30000-x122has"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-085": {
+   "analyse": {
+    "cashflow": -245.67,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 35.8,
+    "prix_max_cf0": 66149,
+    "raison": "Cash-flow -246 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0746
+   },
+   "cle": [
+    "30189",
+    4,
+    67
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-031",
+    "nimes-20261201-060"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-66m-nimes-30000-x11avs0"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-086": {
+   "analyse": {
+    "cashflow": -221.57,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 35.3,
+    "prix_max_cf0": 45000,
+    "raison": "Cash-flow -222 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0779
+   },
+   "cle": [
+    "30189",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-033",
+    "nimes-20261201-076"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-45m-nimes-30000-x11vuo4"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-087": {
+   "analyse": {
+    "cashflow": -184.84,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "note": 16.0,
+    "prix_max_cf0": 46431,
+    "raison": "Cash-flow -185 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0863
+   },
+   "cle": [
+    "30189",
+    4,
+    56
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 79800,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 79800,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x12k51s"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-088": {
+   "analyse": {
+    "cashflow": -206.69,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 23.0,
+    "prix_max_cf0": 51687,
+    "raison": "Cash-flow -207 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.076
+   },
+   "cle": [
+    "30189",
+    3,
+    55
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-041",
+    "nimes-20261201-082",
+    "nimes-20261201-083"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 89000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 89000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x12g5ik"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-089": {
+   "analyse": {
+    "cashflow": -79.34,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.0,
+    "prix_max_cf0": 61672,
+    "raison": "Cash-flow -79 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0906
+   },
+   "cle": [
+    "30189",
+    3,
+    56
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-082",
+    "nimes-20261201-083"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 76000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 76000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-56m-nimes-30000-x128d6c"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-090": {
+   "analyse": {
+    "cashflow": 109.84,
+    "classement": "À surveiller",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 68.8,
+    "prix_max_cf0": 97935,
+    "raison": "note 69/100 ; infos manquantes : taxe foncière.",
+    "rendement_brut": 0.1426
+   },
+   "cle": [
+    "30189",
+    1,
+    54
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 75000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 75000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-54m-nimes-30000-x127qnw"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-091": {
+   "analyse": {
+    "cashflow": -46.19,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 37.7,
+    "prix_max_cf0": 51660,
+    "raison": "Note 38/100 < 55.",
+    "rendement_brut": 0.1056
+   },
+   "cle": [
+    "30189",
+    1,
+    32
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 60000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 60000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-32m-nimes-30000-x127qn5"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-092": {
+   "analyse": {
+    "cashflow": 17.61,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [
+     "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
+    ],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 54.8,
+    "prix_max_cf0": 62178,
+    "raison": "Note 55/100 < 55.",
+    "rendement_brut": 0.1242
+   },
+   "cle": [
+    "30189",
+    1,
+    37
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 59000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 59000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-37m-nimes-30000-x127qn8"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-093": {
+   "analyse": {
+    "cashflow": -341.93,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 20.0,
+    "prix_max_cf0": 57278,
+    "raison": "Cash-flow -342 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0703
+   },
+   "cle": [
+    "30189",
+    4,
+    68
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-031",
+    "nimes-20261201-085"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 119000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 119000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-68m-nimes-30000-x11zrnu"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-094": {
+   "analyse": {
+    "cashflow": -351.21,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 28.9,
+    "prix_max_cf0": 56701,
+    "raison": "Cash-flow -351 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0656
+   },
+   "cle": [
+    "30189",
+    3,
+    64
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-021",
+    "nimes-20261201-025"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 120000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 120000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-64m-nimes-30000-x10bfrd"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-095": {
+   "analyse": {
+    "cashflow": -357.14,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 20.0,
+    "prix_max_cf0": 32529,
+    "raison": "Cash-flow -357 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0455
+   },
+   "cle": [
+    "30189",
+    2,
+    30
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-081"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 97000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 97000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-30m-nimes-30000-x1001cp"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-096": {
+   "analyse": {
+    "cashflow": -226.66,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 20.0,
+    "prix_max_cf0": 69085,
+    "raison": "Cash-flow -227 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0805
+   },
+   "cle": [
+    "30189",
+    3,
+    72
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-002",
+    "nimes-20261201-046"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 110000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 110000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-72m-nimes-30000-x10iryt"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-097": {
+   "analyse": {
+    "cashflow": -192.98,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 33.8,
+    "prix_max_cf0": 72061,
+    "raison": "Cash-flow -193 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0715
+   },
+   "cle": [
+    "30189",
+    2,
+    52
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 106900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 106900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-52m-nimes-30000-x12gdk9"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-098": {
+   "analyse": {
+    "cashflow": -192.11,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 37.0,
+    "prix_max_cf0": 52819,
+    "raison": "Cash-flow -192 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0789
+   },
+   "cle": [
+    "30189",
+    2,
+    47
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-050",
+    "nimes-20261201-076"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 87500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 87500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-47m-nimes-30000-x10nli9"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-099": {
+   "analyse": {
+    "cashflow": -337.31,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 23.0,
+    "prix_max_cf0": 35405,
+    "raison": "Cash-flow -337 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0519
+   },
+   "cle": [
+    "30189",
+    2,
+    34
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 96300,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 96300,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-34m-nimes-30900-x12djk1"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-100": {
+   "analyse": {
+    "cashflow": -224.49,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 33.7,
+    "prix_max_cf0": 58476,
+    "raison": "Cash-flow -224 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0742
+   },
+   "cle": [
+    "30189",
+    2,
+    50
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-027"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-50m-nimes-30000-x128hgg"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-101": {
+   "analyse": {
+    "cashflow": -221.6,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 31.6,
+    "prix_max_cf0": 44896,
+    "raison": "Cash-flow -222 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0744
+   },
+   "cle": [
+    "30189",
+    2,
+    43
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-013"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 84900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 84900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4634064"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-102": {
+   "analyse": {
+    "cashflow": -151.21,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 36.0,
+    "prix_max_cf0": 48699,
+    "raison": "Cash-flow -151 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0923
+   },
+   "cle": [
+    "30189",
+    3,
+    57
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-063",
+    "nimes-20261201-089"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 76000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 76000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4631874"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-103": {
+   "analyse": {
+    "cashflow": -183.07,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 35.0,
+    "prix_max_cf0": 51952,
+    "raison": "Cash-flow -183 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0868
+   },
+   "cle": [
+    "30189",
+    3,
+    60
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-049"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4631875"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-104": {
+   "analyse": {
+    "cashflow": -247.18,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 28.5,
+    "prix_max_cf0": 70378,
+    "raison": "Cash-flow -247 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0652
+   },
+   "cle": [
+    "30189",
+    2,
+    51
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-097",
+    "nimes-20261201-100"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 115000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 115000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4376256"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-105": {
+   "analyse": {
+    "cashflow": -407.9,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 17.0,
+    "prix_max_cf0": 45387,
+    "raison": "Cash-flow -408 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0558
+   },
+   "cle": [
+    "30189",
+    3,
+    54
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-010"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 119000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 119000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4352475"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-106": {
+   "analyse": {
+    "cashflow": -491.06,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "note": 22.0,
+    "prix_max_cf0": 36352,
+    "raison": "Cash-flow -491 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.04
+   },
+   "cle": [
+    "30189",
+    2,
+    34
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 125000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 125000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4352472"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-107": {
+   "analyse": {
+    "cashflow": -315.65,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 25.1,
+    "prix_max_cf0": 49020,
+    "raison": "Cash-flow -316 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0638
+   },
+   "cle": [
+    "30189",
+    2,
+    46
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-015",
+    "nimes-20261201-029",
+    "nimes-20261201-033",
+    "nimes-20261201-050",
+    "nimes-20261201-076",
+    "nimes-20261201-078"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 106000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 106000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.maisonsetappartements.fr/ads/4617548"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-108": {
+   "analyse": {
+    "cashflow": -311.09,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "note": 20.1,
+    "prix_max_cf0": 42840,
+    "raison": "Cash-flow -311 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0584
+   },
+   "cle": [
+    "30189",
+    3,
+    47
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://gensdeconfiance.com/fr/annonce/coup-de-coeur-a-nimes-appartement-t3-en-duplex-refait-a-neuf-esprit-maison-de-ville-a-800-m-des-arenes-7131e5e"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261201-109": {
+   "analyse": {
+    "cashflow": -300.11,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [],
+    "note": 35.0,
+    "prix_max_cf0": 50823,
+    "raison": "Cash-flow -300 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0797
+   },
+   "cle": [
+    "30189",
+    3,
+    68
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [
+    "nimes-20261201-026"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 105000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 105000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://gensdeconfiance.com/fr/annonce/t3-lumineux-montcalm-nimes-centre-limite-ecusson-a83eb56"
+   ],
+   "ville": "Nîmes"
+  },
+  "saint-nazaire-20261201-001": {
+   "analyse": {
+    "cashflow": -63.4,
+    "classement": "Poubelle",
+    "date": "2026-12-01",
+    "drapeaux_rouges": [],
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "note": 12.0,
+    "prix_max_cf0": 38552,
+    "raison": "Cash-flow -63 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1176
+   },
+   "cle": [
+    "30288",
+    3,
+    48
+   ],
+   "derniere_vue": "2026-12-01",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "prix": 50000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-01",
+   "prix": 50000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-48m-saint-nazaire-30200-x10tcge"
+   ],
+   "ville": "Saint-Nazaire"
+  }
+ }
 }

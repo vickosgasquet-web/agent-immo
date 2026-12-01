@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 58d307dd-2db4-4f75-8a9c-6ddaef65cc38).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-048
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2157191
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/58d307dd-2db4-4f75-8a9c-6ddaef65cc38
+faits:
+  titre: Appartement 48 m² – à deux pas de la Maison Carrée
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Centre ville (Maison Carrée)
+  adresse_approx: null
+  lat: 43.8365
+  lon: 4.35467
+  prix: 108000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 48
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 600
+  taxe_fonciere: null
+  nb_lots: 100
+  etat: très bon état
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Accès indépendant depuis la rue ; copropriété de 100 lots ; charges 50 €/mois.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

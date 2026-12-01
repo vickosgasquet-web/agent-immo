@@ -1,0 +1,64 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 72f5e008-aec2-4be4-8f69-374fd6f9dd8e).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-014
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2160927
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/72f5e008-aec2-4be4-8f69-374fd6f9dd8e
+  - https://www.superimmo.com/annonces/achat-appartement-38m-nimes-30000-x12it16
+faits:
+  titre: T2 40 m² – rue Rangueil, 1er et dernier étage
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faubourg (rue Rangueil, bas de Clérisseau)
+  adresse_approx: rue Rangueil
+  lat: 43.843
+  lon: 4.36089
+  prix: 75000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 39
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 660
+  taxe_fonciere: null
+  nb_lots: 33
+  etat: null
+  travaux_mentionnes: 'modernisation à prévoir : cuisine, salle d''eau, menuiseries'
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-19'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Petite copropriété de 13 lots (texte) / 33 lots (mention légale) ; 2 climatisations réversibles.
+    Même bien publié sur Superimmo (« Bas de Clérisseau », 75 000 € dont 4 000 € d'honoraires à la charge de l'acquéreur,
+    prix hors honoraires 71 000 €).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Honoraires : à la charge du vendeur selon iad, à la charge de l''acquéreur (4 000 € inclus) selon l''annonce
+    Superimmo du même bien : à clarifier.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

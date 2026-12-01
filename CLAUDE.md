@@ -128,6 +128,10 @@ python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/
 - [~] Étape 4 — chaîne d'analyse prête (`data/annonces/MODELE.yaml` → `python -m agent run` → `fiches/` +
   `data/annonces.json`) ; **récupération bloquée** : aucun mail d'alerte Jinka reçu au 2026-12-01, sites
   d'annonces inaccessibles depuis la session cloud (voir décision en attente)
+  - 2026-12-01 : 110 annonces de l'alerte Jinka « Alerte Gard » (Nîmes + Saint-Nazaire) importées via le
+    navigateur de l'utilisateur (Claude in Chrome), annonces d'origine ouvertes quand une URL publique existe
+    (iad, Superimmo, Maisons & Appartements, best-home, Bien Urbain, Homki, DDM, Gens de Confiance) ;
+    évaluations (quartier, typologie, emplacement, pénalités) non encore renseignées → valeurs prudentes
 - [ ] Étape 5 — lot de 10 annonces, calibrage de la grille
 - [ ] Étape 6 — tout le stock + dashboard
 - [ ] Étape 7 — automatisation

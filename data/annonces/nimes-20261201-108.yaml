@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka f2b8bbc3-4163-4350-9f5c-dfc5e6f67bfb).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-108
+source:
+  url: https://gensdeconfiance.com/fr/annonce/coup-de-coeur-a-nimes-appartement-t3-en-duplex-refait-a-neuf-esprit-maison-de-ville-a-800-m-des-arenes-7131e5e
+  site: Gens de Confiance (particulier)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/f2b8bbc3-4163-4350-9f5c-dfc5e6f67bfb
+faits:
+  titre: T3 duplex 47 m² refait à neuf – 15 rue Silly (particulier)
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Mont Duplan (rue Silly)
+  adresse_approx: null
+  lat: 43.8418
+  lon: 4.37112
+  prix: 99000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 380
+  nb_lots: null
+  etat: rénovation complète récente, aucun travaux
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-17'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Taxe foncière 380 €/an ; « charges de copropriété très basses » (montant non indiqué) ; annonce publiée
+    le 17/11/2026.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

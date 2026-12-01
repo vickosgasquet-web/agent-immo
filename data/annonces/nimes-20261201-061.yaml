@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 599a93a1-28af-4d8e-91a6-8def007bca75).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-061
+source:
+  url: https://www.ddm-immobilier.com/vente/439-nimes/appartement/1906-appartement-traversant-de-type-t3-70-m
+  site: Agences De France (DDM Immobilier)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/599a93a1-28af-4d8e-91a6-8def007bca75
+faits:
+  titre: T3 traversant 70 m² – avenue Jean Jaurès
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Avenue Jean Jaurès
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 95000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 70
+  pieces: 3
+  etage: 2
+  ascenseur: true
+  dpe: D
+  ges: C
+  chauffage: collectif (inclus dans les charges)
+  charges_copro_annuelles: 2800
+  taxe_fonciere: 1450
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: à rafraîchir
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-11-24'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2e étage avec ascenseur ; charges trimestrielles 600 € (chauffage et eau froide), quote-part annuelle
+    2 800 €, récupérables 225 € ; taxe foncière 1 450 € ; pas de plan de sauvegarde.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

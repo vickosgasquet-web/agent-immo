@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 79658dbf-3d22-467e-8141-6d7f7e8d282a).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-006
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2064065
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/79658dbf-3d22-467e-8141-6d7f7e8d282a
+faits:
+  titre: T4 63 m² vendu loué – très bon état
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Kennedy
+  adresse_approx: null
+  lat: 43.8273
+  lon: 4.34946
+  prix: 126000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 63
+  pieces: 4
+  etage: 4
+  ascenseur: false
+  dpe: E
+  ges: E
+  chauffage: null
+  charges_copro_annuelles: 1100
+  taxe_fonciere: null
+  nb_lots: 110
+  etat: très bon état
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: meublé, loyer 650 €/mois, locataire en place depuis 2022
+  description: 4e et dernier étage sans ascenseur ; résidence sécurisée ; annonce vise 2 lots sur 110.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

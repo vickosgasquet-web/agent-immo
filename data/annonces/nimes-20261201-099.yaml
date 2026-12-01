@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka b3e7c142-237d-451f-ac64-ce084eb1e998).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-099
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-34m-nimes-30900-x12djk1
+  site: Superimmo
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/b3e7c142-237d-451f-ac64-ce084eb1e998
+faits:
+  titre: T2 avenue Jean Jaurès (2007)
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Avenue Jean Jaurès
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 96300
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34
+  pieces: 2
+  etage: 3
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 502
+  taxe_fonciere: 770
+  nb_lots: 71
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-11-07'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 3e étage avec ascenseur ; loyer estimé par l'agence 500–550 € HC ; taxe foncière 770 €/an ; charges
+    courantes 502 €/an ; copropriété de 71 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

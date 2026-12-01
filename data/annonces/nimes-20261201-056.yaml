@@ -1,0 +1,61 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 0b4b2a3c-79f9-4827-9a11-9b22168dc047).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-056
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2098453
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/0b4b2a3c-79f9-4827-9a11-9b22168dc047
+faits:
+  titre: Appartement rez-de-jardin 72 m² avec garage
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 72
+  pieces: 3
+  etage: 0
+  ascenseur: null
+  dpe: E
+  ges: E
+  chauffage: null
+  charges_copro_annuelles: 480
+  taxe_fonciere: null
+  nb_lots: 9
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: true
+  date_publication: '2026-11-23'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Vente interactive le 6/12/2026 (texte mentionne aussi le 22/11/2026) ; surface 77 m² selon Jinka,
+    72 m² dans le texte ; petite copropriété (9 lots) ; DPE E.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

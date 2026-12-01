@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 37a74600-0b8d-4da9-a90c-1846bfa5eee9).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-080
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-77m-nimes-30000-x10bed4
+  site: Superimmo
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/37a74600-0b8d-4da9-a90c-1846bfa5eee9
+faits:
+  titre: Appartement 77 m², 3 chambres
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Les 3 ponts
+  adresse_approx: null
+  lat: 43.8491
+  lon: 4.3911
+  prix: 115000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 77
+  pieces: 4
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 1er étage d'une résidence sécurisée de 16 logements ; charges non indiquées.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

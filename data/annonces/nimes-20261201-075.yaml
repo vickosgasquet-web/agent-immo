@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 5a3f743e-917c-4bcd-a785-245bf23b23e1).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-075
+source:
+  url: https://www.jinka.fr/ad/5a3f743e-917c-4bcd-a785-245bf23b23e1
+  site: jinka (flux de l'agence SELARL Vincent Cuillé (notaire), pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: Appartement meublé 38 m² – proche faculté Vauban (vente notariale)
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faculté Vauban
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 84800
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 39
+  pieces: 1
+  etage: 5
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: jardin
+  parking: null
+  date_publication: '2026-11-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 5e étage avec ascenseur ; fenêtres bois simple vitrage ; potentiel locatif annoncé 550 € HC/mois
+    avec provisions sur charges de 95 €.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

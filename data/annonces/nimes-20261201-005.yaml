@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka f4846ad4-2727-4ae9-a3e6-ea98a0c368fb).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-005
+source:
+  url: https://www.bienurbain-immobilier.com/vente/appartement-t2-2-pieces-nimes-30000,VA2246
+  site: Bien Urbain Immobilier
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/f4846ad4-2727-4ae9-a3e6-ea98a0c368fb
+faits:
+  titre: T2 lumineux avec grand balcon et cave – rue de Grézan
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Rue de Grézan
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 77000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34
+  pieces: 2
+  etage: 3
+  ascenseur: false
+  dpe: C
+  ges: A
+  chauffage: électrique
+  charges_copro_annuelles: 720
+  taxe_fonciere: null
+  nb_lots: 30
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-01'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 3e étage, copropriété de 30 lots dont 10 d'habitation (bienurbain-immobilier.com).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

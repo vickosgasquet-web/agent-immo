@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 0718b601-aff9-4888-8e48-e009d156abbf).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-077
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-38m-nimes-30900-x12l5wz
+  site: Propriétés Privées (via Superimmo)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/0718b601-aff9-4888-8e48-e009d156abbf
+faits:
+  titre: Appartement 38 m² en rez-de-chaussée – Camplanier
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Camplanier (Cadereau)
+  adresse_approx: null
+  lat: 43.8384
+  lon: 4.33857
+  prix: 87000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 38
+  pieces: 2
+  etage: 0
+  ascenseur: false
+  dpe: F
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 960
+  taxe_fonciere: 1200
+  nb_lots: 35
+  etat: null
+  travaux_mentionnes: quelques travaux de rafraîchissement
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: '2026-11-30'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Charges 960 €/an ; taxe foncière 1 200 € ; copropriété de 35 lots ; DPE F.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

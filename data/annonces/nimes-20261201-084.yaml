@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka f392a654-1589-44e4-b16d-dc0c8558b1ce).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-084
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-73m-nimes-30000-x122has
+  site: Propriétés Privées (via Superimmo)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/f392a654-1589-44e4-b16d-dc0c8558b1ce
+faits:
+  titre: Appartement 4 pièces 73,29 m² – résidence Le Celtique
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route de Beaucaire (résidence Le Celtique)
+  adresse_approx: null
+  lat: 43.8381
+  lon: 4.37502
+  prix: 109000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 73
+  pieces: 4
+  etage: 4
+  ascenseur: false
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 2089
+  taxe_fonciere: 1336
+  nb_lots: 200
+  etat: null
+  travaux_mentionnes: rafraîchissements à prévoir
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 4e et dernier étage sans ascenseur ; charges 2 089 €/an ; taxe foncière 1 336 €/an ; copropriété
+    de 200 lots (78 d'habitation).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

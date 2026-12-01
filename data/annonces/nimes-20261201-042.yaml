@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 96698260-2bad-4c01-a313-498cd7744031).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-042
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2057717
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/96698260-2bad-4c01-a313-498cd7744031
+faits:
+  titre: T3 70 m² avec balcon – rue Colbert
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faubourg (rue Colbert)
+  adresse_approx: null
+  lat: 43.8383
+  lon: 4.36393
+  prix: 120000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 70
+  pieces: 3
+  etage: 2
+  ascenseur: false
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 1692
+  taxe_fonciere: null
+  nb_lots: 10
+  etat: null
+  travaux_mentionnes: rafraîchissement des peintures ; cave non exploitable suite à une inondation du sous-sol
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2e étage sans ascenseur d'un immeuble de 5 appartements ; rénové en 2017.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Annonce introuvable sur iadfrance.fr le 2026-12-01 (redirection vers la liste) : probablement retirée ou vendue.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

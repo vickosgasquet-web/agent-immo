@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 900f22f3-1654-423f-a25c-4e18a62e73e2).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-033
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2050296
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/900f22f3-1654-423f-a25c-4e18a62e73e2
+faits:
+  titre: T2 45 m² – Nîmes centre, Jardin de la Fontaine
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Centre ville (Jardin de la Fontaine)
+  adresse_approx: null
+  lat: 43.8359
+  lon: 4.35185
+  prix: 96000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 45
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 40
+  taxe_fonciere: null
+  nb_lots: 4
+  etat: ne nécessite pas de travaux importants
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué 530 €/mois charges comprises
+  description: 1er étage d'une petite copropriété (4 lots) ; charges prévisionnelles 40 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

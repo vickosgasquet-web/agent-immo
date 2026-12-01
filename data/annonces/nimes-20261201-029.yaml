@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 39426012-33a6-4a27-a189-146f511820f0).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-029
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2139150
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/39426012-33a6-4a27-a189-146f511820f0
+faits:
+  titre: T2 rénové 45 m² – proche faculté Hoche
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Mont Duplan (Hoche)
+  adresse_approx: null
+  lat: 43.844
+  lon: 4.3686
+  prix: 100000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 45
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 916
+  taxe_fonciere: null
+  nb_lots: 8
+  etat: rénové
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2e et dernier étage d'un petit immeuble sécurisé ; copropriété de 8 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

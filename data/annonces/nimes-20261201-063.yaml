@@ -1,0 +1,58 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka ab46900b-6728-41fd-9927-06b7bf310e6a).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-063
+source:
+  url: https://www.jinka.fr/ad/ab46900b-6728-41fd-9927-06b7bf310e6a
+  site: jinka (flux de l'agence Laforêt Nîmes Jaurès, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: 3 pièces 58 m² loué meublé avec parking – résidence Saint-Exupéry
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Résidence Saint-Exupéry
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 85000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 58
+  pieces: 3
+  etage: 0
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 2042
+  taxe_fonciere: null
+  nb_lots: 216
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: '2026-11-27'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: meublé, 645 € HC + 105 € de provisions, parking loué 50 €
+  description: Copropriété de 216 lots, pas de procédure ; charges 2 041,90 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

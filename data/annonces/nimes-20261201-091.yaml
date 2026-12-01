@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka c44d60ce-e97f-4845-9c88-3d03b6aa16eb).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-091
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-32m-nimes-30000-x127qn5
+  site: Propriétés Privées (via Superimmo)
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/c44d60ce-e97f-4845-9c88-3d03b6aa16eb
+faits:
+  titre: Studio loué en rez-de-chaussée – secteur Richelieu
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faubourg (secteur Richelieu)
+  adresse_approx: null
+  lat: 43.8421
+  lon: 4.36963
+  prix: 60000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 32
+  pieces: 1
+  etage: 0
+  ascenseur: false
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 200
+  taxe_fonciere: null
+  nb_lots: 17
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loyer 450 € HC
+  description: Fond de cour ; charges 200 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

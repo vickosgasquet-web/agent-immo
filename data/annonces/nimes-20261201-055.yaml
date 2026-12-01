@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 06ab82e8-cefe-4a98-96be-9d4cb70b4a01).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-055
+source:
+  url: https://www.jinka.fr/ad/06ab82e8-cefe-4a98-96be-9d4cb70b4a01
+  site: jinka (flux de l'agence Quadral Transactions, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: T3 63,30 m² en rez-de-chaussée – rue J.-B. Chiariny (Opérateur national de vente)
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Costières (rue J.-B. Chiariny)
+  adresse_approx: null
+  lat: 43.8179
+  lon: 4.3549
+  prix: 96400
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 63
+  pieces: 3
+  etage: 0
+  ascenseur: false
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 987
+  taxe_fonciere: null
+  nb_lots: 128
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Copropriété de 128 lots (66 logements) sans procédure ; charges estimées 987 €/an ; parking en sous-sol
+    en option ; honoraires et frais d'acte à la charge du vendeur.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

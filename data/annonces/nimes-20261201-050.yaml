@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 88927e8f-f84c-4da7-94ea-960a9460375d).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-050
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2103174
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/88927e8f-f84c-4da7-94ea-960a9460375d
+faits:
+  titre: T2 46 m² rénové, balcon et parking – proche gare
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Quartier administrations (gare)
+  adresse_approx: null
+  lat: 43.8301
+  lon: 4.36231
+  prix: 99000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 46
+  pieces: 2
+  etage: 7
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: collectif (eau et chauffage inclus dans les charges)
+  charges_copro_annuelles: 2640
+  taxe_fonciere: null
+  nb_lots: 60
+  etat: récemment rénové (peintures, climatisations)
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: true
+  date_publication: '2026-11-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 7e étage avec ascenseurs ; copropriété de 60 lots ; charges 2 640 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka c274f1af-fb87-439d-af7f-10aeec340cc8).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-095
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-30m-nimes-30000-x1001cp
+  site: Superimmo
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/c274f1af-fb87-439d-af7f-10aeec340cc8
+faits:
+  titre: P2 30 m² meublé en rez-de-chaussée – proche gare
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route de Beaucaire (gare)
+  adresse_approx: null
+  lat: 43.8344
+  lon: 4.36944
+  prix: 97000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: E
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 341
+  taxe_fonciere: null
+  nb_lots: 3
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Copropriété de 3 lots ; charges prévisionnelles 341 €/an ; DPE E.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

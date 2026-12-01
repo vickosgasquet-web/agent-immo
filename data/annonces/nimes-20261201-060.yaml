@@ -1,0 +1,58 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 79bcbe13-b322-48c3-a6ea-fc9786aa8a81).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-060
+source:
+  url: https://www.jinka.fr/ad/79bcbe13-b322-48c3-a6ea-fc9786aa8a81
+  site: jinka (flux de l'agence Laforêt Nîmes Jaurès, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: 4 pièces vendu loué – résidence Les Mimosas
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Résidence Les Mimosas
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 115000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 66
+  pieces: 4
+  etage: 3
+  ascenseur: false
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 839
+  taxe_fonciere: null
+  nb_lots: 100
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: bail d'habitation non meublé de 3 ans, 791 € charges comprises
+  description: 3e étage ; copropriété de 100 lots, pas de procédure ; charges 839,28 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

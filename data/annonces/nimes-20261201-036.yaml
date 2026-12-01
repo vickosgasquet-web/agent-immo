@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 577f9cf4-4a5f-4d93-ad6d-9b69bfc59e47).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-036
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2117772
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/577f9cf4-4a5f-4d93-ad6d-9b69bfc59e47
+faits:
+  titre: Appartement 64 m² – quartier Capouchiné
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Costières (Capouchiné)
+  adresse_approx: null
+  lat: 43.8211
+  lon: 4.35555
+  prix: 70000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 62
+  pieces: 3
+  etage: 4
+  ascenseur: null
+  dpe: D
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 826
+  taxe_fonciere: null
+  nb_lots: 179
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-11-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 4e étage ; 70 000 € = prix de première offre possible, honoraires inclus ; copropriété de 179 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

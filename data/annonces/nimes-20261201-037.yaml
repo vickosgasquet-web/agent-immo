@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 0f261ec8-1d52-4f7f-8e16-3abb09d22a86).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-037
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2096393
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/0f261ec8-1d52-4f7f-8e16-3abb09d22a86
+faits:
+  titre: Appartement 44,6 m², 2 chambres – rue de la Baume
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faubourg (rue de la Baume)
+  adresse_approx: null
+  lat: 43.8424
+  lon: 4.35928
+  prix: 95000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 45
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 324
+  taxe_fonciere: null
+  nb_lots: 22
+  etat: null
+  travaux_mentionnes: des travaux sont à prévoir (non détaillés)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-11-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 1er étage d'un immeuble de 1950 ; charges 81 € par trimestre ; vendu libre, précédemment loué 650
+    €/mois.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

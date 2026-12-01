@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 3ca59a1a-d3d1-4858-ace8-5fa20a62d3c2).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-002
+source:
+  url: https://www.jinka.fr/ad/3ca59a1a-d3d1-4858-ace8-5fa20a62d3c2
+  site: jinka (flux de l'agence Comptoir Immobilier de France, pas d'URL publique)
+  date_vue: '2026-12-01'
+  autres_urls: []
+faits:
+  titre: T3 73 m² en vente interactive – 500 m des Jardins de la Fontaine
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 116000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 73
+  pieces: 3
+  etage: 2
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 1705
+  taxe_fonciere: null
+  nb_lots: 53
+  etat: null
+  travaux_mentionnes: travaux de rénovation mentionnés (non détaillés)
+  exposition: null
+  exterieur: balcon
+  parking: true
+  date_publication: '2026-10-26'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 116 000 € = premier prix d'offre possible ; garage en option non inclus ; photos meublées générées
+    par IA.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges:
+  - 'Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé.'
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

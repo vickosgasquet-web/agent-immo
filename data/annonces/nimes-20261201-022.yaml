@@ -1,0 +1,60 @@
+# Annonce importée de l'alerte Jinka « Alerte Gard » le 2026-12-01 (réf. Jinka 2bd35c11-0cbc-4f6a-883e-621a119ba0d1).
+# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
+id: nimes-20261201-022
+source:
+  url: https://www.iadfrance.fr/annonce/a/r2084502
+  site: IAD France
+  date_vue: '2026-12-01'
+  autres_urls:
+  - https://www.jinka.fr/ad/2bd35c11-0cbc-4f6a-883e-621a119ba0d1
+faits:
+  titre: T3 78 m² au 13e étage avec parking – Puech du Teil
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Kennedy (Puech du Teil)
+  adresse_approx: null
+  lat: 43.8281
+  lon: 4.34012
+  prix: 119000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 78
+  pieces: 3
+  etage: 13
+  ascenseur: true
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 3048
+  taxe_fonciere: null
+  nb_lots: 382
+  etat: très bon état
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: true
+  date_publication: '2026-11-28'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Résidence de 18 niveaux avec ascenseur ; copropriété de 382 lots ; charges prévisionnelles 3 048
+    €/an (iadfrance.fr).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []
