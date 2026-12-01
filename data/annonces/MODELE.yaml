@@ -1,0 +1,58 @@
+# Modèle d'annonce — copier en data/annonces/<id>.yaml (id = ville-AAAAMMJJ-NN).
+# Règle : une donnée absente de l'annonce reste `null` (= inconnu). Ne jamais l'inventer.
+id: beziers-20261201-01
+source:
+  url: null                 # lien de l'annonce d'origine
+  site: null                # leboncoin, seloger, pap, jinka…
+  date_vue: 2026-12-01
+  autres_urls: []           # doublons sur d'autres sites
+faits:                      # UNIQUEMENT ce que dit l'annonce (ou un document)
+  titre: null
+  ville: Béziers
+  code_insee: "34032"
+  quartier: null
+  adresse_approx: null
+  lat: null                 # si l'adresse est connue (comparaison DVF à 500 m)
+  lon: null
+  prix: 0                   # prix affiché (FAI si agence incluse)
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 0                # Carrez
+  pieces: 0
+  etage: null
+  ascenseur: null
+  dpe: null                 # A..G
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []       # [{date: 2026-10-01, prix: 65000}, …]
+  type_vente: classique     # classique | viager | nue-propriété
+  occupe: false
+  bail_connu: null
+  description: null
+hypotheses:                 # ESTIMATIONS de l'agent (fourchettes + confiance)
+  loyer: null               # {bas, central, haut, comparables: [...], source} ; null = grille de la fiche marché
+  loyer_reference_majore_mensuel: null   # Montpellier : plafond légal HC du logement
+  travaux: null             # {bas, probable, haut, confiance: faible|moyen|élevé, postes: [...]}
+  travaux_pour_dpe_E_haut: null          # obligatoire si DPE G
+  vacance_mois: null
+evaluation:                 # jugements de l'agent (justifiés dans la fiche)
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null       # true/false/null (PV d'AG)
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []             # qpv, ppri_bleu, nuisance, argile_fort_rdc, submersion
+  drapeaux_rouges: []
+  eliminatoire: null        # motif en une phrase si gros œuvre, péril, plan de sauvegarde, PPRI rouge…
+  points_forts: []
+  avocat_du_diable: []

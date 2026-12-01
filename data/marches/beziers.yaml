@@ -401,3 +401,8 @@ biens_types:
   surface: 65
   prix: 66430
 fichier: beziers
+notation_ville:
+  demande_ville_sur_6: 3
+  dynamique_sur_10: 6
+  statut: proposé 2026-12-01, à valider au calibrage
+patrimonial: false

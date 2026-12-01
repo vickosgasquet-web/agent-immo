@@ -105,7 +105,7 @@ pip install -e ".[dev]"
 python -m pytest -q
 python -m agent exemples      # docs/exemples-calculs.md
 python -m agent fiches-marche # régénère les fiches marché .md + synthese-zones.md depuis les .yaml
-python -m agent run           # (étapes 4-6, à venir)
+python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé
 ```
 
 ## Données de marché
@@ -125,7 +125,9 @@ python -m agent run           # (étapes 4-6, à venir)
 - [x] Étape 2 — calculs financiers + tests + exemples (`docs/exemples-calculs.md`)
 - [x] Étape 3 — fiches marché (2026-12-01) : Béziers, Lunel, Nîmes, Montpellier, Mauguio + métropole
   (Castelnau-le-Lez, Lattes, Pérols, Saint-Jean-de-Védas, Juvignac, Le Crès) ; comparatif `data/marches/synthese-zones.md`
-- [ ] Étape 4 — récupération des annonces (mails Jinka, puis liste Jinka)
+- [~] Étape 4 — chaîne d'analyse prête (`data/annonces/MODELE.yaml` → `python -m agent run` → `fiches/` +
+  `data/annonces.json`) ; **récupération bloquée** : aucun mail d'alerte Jinka reçu au 2026-12-01, sites
+  d'annonces inaccessibles depuis la session cloud (voir décision en attente)
 - [ ] Étape 5 — lot de 10 annonces, calibrage de la grille
 - [ ] Étape 6 — tout le stock + dashboard
 - [ ] Étape 7 — automatisation

@@ -382,3 +382,8 @@ biens_types:
   surface: 65.0
   prix: 238355
   vacance: 1
+notation_ville:
+  demande_ville_sur_6: 3
+  dynamique_sur_10: 4
+  statut: proposé 2026-12-01, à valider au calibrage
+patrimonial: true

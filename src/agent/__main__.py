@@ -3,7 +3,7 @@
 Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
-  run        (étapes 4-6) récupération → marché → analyse → notation → dashboard → résumé
+  run        analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé (dashboard : étape 6)
 """
 from __future__ import annotations
 
@@ -65,8 +65,9 @@ def main(argv: list[str]) -> int:
         print(f"{len(marches)} fiches traitées, synthese-zones.md écrit")
         return 0
     if cmd == "run":
-        print("Pas encore disponible (étapes 4 à 6).")
-        return 1
+        from agent.pipeline import passage
+        print(passage())
+        return 0
     print(__doc__)
     return 0
 

@@ -1,0 +1,179 @@
+"""Analyse complète d'une annonce (YAML dans data/annonces/<id>.yaml) → résultat structuré.
+
+Format d'annonce : voir data/annonces/MODELE.yaml. Toute donnée absente reste `null` (= inconnu) :
+elle est remplacée par une valeur PRUDENTE, signalée, et génère une question au vendeur.
+"""
+from __future__ import annotations
+
+from datetime import date
+from pathlib import Path
+
+import yaml
+
+from agent import notation as nt
+from agent.calculs.capacite import capacite_emprunt, taux_endettement, apres_achat
+from agent.calculs.cashflow import Analyse, Bien, analyser, prix_max_cashflow_nul
+from agent.calculs.stress import executer_stress
+from agent.config import RACINE, Hypotheses
+from agent.marche import dvf
+
+CLES_ESSENTIELLES = {"charges_copro_annuelles": "charges de copropriété", "dpe": "DPE",
+                     "taxe_fonciere": "taxe foncière"}
+TRAVAUX_DEFAUT = {"bas": 0, "probable": 3000, "haut": 8000, "confiance": "faible",
+                  "postes": ["estimation par défaut : photos/descriptif non encore analysés"]}
+
+
+def charger_marche(code_insee: str, racine: Path = RACINE) -> dict | None:
+    for f in (racine / "data" / "marches").glob("*.yaml"):
+        m = yaml.safe_load(f.read_text(encoding="utf-8"))
+        if str(m.get("code_insee")) == str(code_insee):
+            return m
+    return None
+
+
+def typologie(pieces: int) -> str:
+    return dvf.typologie(pieces)
+
+
+def reference_dvf(f: dict, racine: Path = RACINE) -> dict:
+    """Médiane DVF de comparaison : rayon 500 m puis 1 km (même typologie, depuis 2023), sinon commune."""
+    chemin = racine / "data" / "dvf" / f"{f['code_insee']}.csv"
+    if not chemin.exists():
+        return {"mediane": None, "q1": None, "n": 0, "base": "aucune donnée DVF pour la commune"}
+    ventes = dvf.lire(chemin)
+    t = typologie(f["pieces"])
+    if f.get("lat") is not None and f.get("lon") is not None:
+        for rayon in (500, 1000):
+            z = dvf.autour(ventes, f["lat"], f["lon"], rayon, t, depuis="2023-01-01")
+            if len(z) >= 8:
+                s = dvf.stats(z)
+                return {"mediane": s.mediane_m2, "q1": s.q1_m2, "n": s.n, "base": f"{t} à moins de {rayon} m, ventes 2023+"}
+    der = max(v.annee for v in ventes)
+    z = [v for v in ventes if v.typologie == t and v.annee >= der - 1]
+    s = dvf.stats(z)
+    return {"mediane": s.mediane_m2, "q1": s.q1_m2, "n": s.n, "base": f"{t} commune, ventes {der - 1}–{der} (adresse inconnue)"}
+
+
+def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
+    f, hyp = a["faits"], (a.get("hypotheses") or {})
+    if hyp.get("loyer"):
+        l = dict(hyp["loyer"])
+    elif marche:
+        t = typologie(f["pieces"])
+        grille = marche["loyers"]["hypothese_meuble_hc_eur_m2"]
+        g = grille.get(t) or grille.get("T3")
+        l = {k: round(g[k] * f["surface"]) for k in ("bas", "central", "haut")}
+        l["source"] = f"hypothèse fiche marché {marche['ville']} ({t}, €/m² × surface), confiance faible"
+    else:
+        raise ValueError("Ni loyer d'hypothèse dans l'annonce ni fiche marché pour la commune.")
+    l["retenu"] = l["bas"] + (l["central"] - l["bas"]) * 0.5
+    plafond = hyp.get("loyer_reference_majore_mensuel")
+    if plafond is not None and l["retenu"] > plafond:
+        l["retenu"], l["plafonne"] = plafond, True
+    return l
+
+
+def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
+    f = a["faits"]
+    ev = a.get("evaluation") or {}
+    hyp = a.get("hypotheses") or {}
+    marche = charger_marche(f["code_insee"], racine)
+    t = typologie(f["pieces"])
+    manquantes = [lib for cle, lib in CLES_ESSENTIELLES.items() if f.get(cle) in (None, "")]
+    alertes: list[str] = []
+
+    loyer = loyer_hypothese(a, marche, h)
+    travaux = hyp.get("travaux") or TRAVAUX_DEFAUT
+    copro = f.get("charges_copro_annuelles")
+    copro_ret = copro if copro is not None else 30 * f["surface"]
+    tf = f.get("taxe_fonciere")
+    tf_ret = tf if tf is not None else 1.5 * loyer["retenu"]
+    mobilier = h.mobilier_par_typo.get("studio" if f["pieces"] <= 1 else t, 6000)
+    bien = Bien(prix=f["prix"], surface=f["surface"], loyer_mensuel=loyer["retenu"],
+                charges_copro_annuelles=copro_ret, taxe_fonciere_annuelle=tf_ret,
+                frais_agence=0 if f.get("frais_agence_inclus", True) else (f.get("frais_agence") or 0),
+                travaux=travaux["probable"], travaux_haut=travaux["haut"], mobilier=mobilier,
+                vacance_mois=hyp.get("vacance_mois") or (1.5 if f["pieces"] <= 1 else 1))
+    an: Analyse = analyser(bien, h)
+    stress = executer_stress(bien, h)
+    pmax = prix_max_cashflow_nul(bien, h)
+    cf = an.meilleur.cf_apres_impot_mensuel
+    cap = capacite_emprunt(h, loyer["retenu"])
+
+    ref = reference_dvf(f, racine)
+    ecart = None
+    if ref["mediane"]:
+        ecart = (f["prix"] + travaux["probable"]) / f["surface"] / ref["mediane"] - 1
+
+    nv = (marche or {}).get("notation_ville", {})
+    if not marche:
+        alertes.append("Commune sans fiche marché : scores ville à 0 (prudent).")
+    demande = nv.get("demande_ville_sur_6", 0) + (ev.get("demande_quartier_sur_5") if ev.get("demande_quartier_sur_5") is not None else 1) + (ev.get("typologie_sur_4") if ev.get("typologie_sur_4") is not None else 2)
+    if ev.get("demande_quartier_sur_5") is None:
+        alertes.append("Demande quartier non évaluée : 1/5 par défaut.")
+    charges_m2 = copro / f["surface"] if copro is not None else None
+    details = {
+        "Cash-flow": nt.score_cashflow(cf),
+        "Stress": nt.score_stress([s.cf_apres_impot_mensuel for s in stress]),
+        "Prix vs DVF": nt.score_prix_dvf(ecart),
+        "Demande locative": float(demande),
+        "DPE et travaux": float(nt.score_dpe_travaux(f.get("dpe"), travaux["probable"], f["prix"], travaux["confiance"])),
+        "Dynamique ville": float(nv.get("dynamique_sur_10", 0)),
+        "Copropriété": float(nt.score_copro(charges_m2, ev.get("travaux_votes"), ev.get("sante_copro_sur_1"),
+                                            bool(ev.get("pv_ag_lus")))),
+        "Liquidité": float(nt.score_liquidite(f["pieces"], f.get("etage"), f.get("ascenseur"), (ev.get("emplacement_sur_2") if ev.get("emplacement_sur_2") is not None else 1))),
+        "Pénalités": nt.penalite(ev.get("penalites") or []),
+    }
+    total = round(sum(details.values()), 1)
+
+    drapeaux = list(ev.get("drapeaux_rouges") or [])
+    dpe = (f.get("dpe") or "").upper()
+    if dpe in ("F", "G"):
+        drapeaux.append(f"DPE {dpe} : location interdite {'depuis 2025' if dpe == 'G' else 'en 2028'}")
+    if ref["mediane"] and f["prix"] / f["surface"] < 0.5 * ref["mediane"]:
+        drapeaux.append("prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)")
+    if loyer.get("plafonne"):
+        alertes.append("Loyer plafonné par l'encadrement (loyer de référence majoré).")
+    if copro is not None and charges_m2 is not None and charges_m2 < 8:
+        alertes.append(f"Charges de copro anormalement basses ({charges_m2:.0f} €/m²/an) : vérifier.")
+
+    elim = None
+    patrimonial = bool((marche or {}).get("patrimonial"))
+    if ev.get("eliminatoire"):
+        elim = ev["eliminatoire"]
+    elif f.get("type_vente") in ("viager", "nue-propriété", "nue-propriete"):
+        elim = f"Vente en {f['type_vente']} : hors stratégie."
+    elif f.get("occupe") and not f.get("bail_connu"):
+        elim = "Bien occupé sans information sur le bail."
+    elif dpe == "G":
+        travaux_e = hyp.get("travaux_pour_dpe_E_haut")
+        marge = (ref["mediane"] * f["surface"] - f["prix"]) if ref["mediane"] else None
+        if travaux_e is None or marge is None or marge < travaux_e:
+            elim = "DPE G : décote vs DVF insuffisante (ou travaux pour atteindre E non chiffrés)."
+    if elim is None and an.financement.emprunt > cap:
+        elim = f"Hors budget : emprunt {an.financement.emprunt:,.0f} € > capacité {cap:,.0f} €.".replace(",", " ")
+    if elim is None and cf < -50:
+        if patrimonial:
+            alertes.append(f"Cash-flow {cf:.0f} €/mois < −50 : NON éliminé car zone patrimoniale (à arbitrer).")
+        else:
+            elim = f"Cash-flow {cf:.0f} €/mois après impôt (< −50 €/mois)."
+
+    hist = f.get("historique_prix") or []
+    baisse = len(hist) >= 2 and hist[-1]["prix"] < hist[0]["prix"]
+    pub = f.get("date_publication")
+    if pub and (date.today() - date.fromisoformat(str(pub))).days > 90:
+        baisse = True
+        alertes.append("En ligne depuis plus de 90 jours : levier de négociation.")
+
+    note = nt.classer(nt.Note(details=details, total=total, eliminatoire=elim, infos_manquantes=manquantes,
+                              drapeaux_rouges=drapeaux, alertes=alertes), baisse_prix_probable=baisse)
+    h2 = apres_achat(h, an.financement.mensualite_totale, loyer["retenu"])
+    return {"id": a["id"], "annonce": a, "marche": marche, "bien": bien, "analyse": an, "stress": stress,
+            "prix_max_cf0": pmax, "loyer": loyer, "travaux": travaux, "copro_retenue": copro_ret, "tf_retenue": tf_ret,
+            "reference_dvf": ref, "ecart_dvf": ecart, "note": note, "capacite": cap,
+            "endettement_apres": taux_endettement(h2), "capacite_restante": capacite_emprunt(h2),
+            "baisse_prix_probable": baisse}
+
+
+def charger_annonce(chemin: Path) -> dict:
+    return yaml.safe_load(chemin.read_text(encoding="utf-8"))
