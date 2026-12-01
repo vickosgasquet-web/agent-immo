@@ -1,0 +1,70 @@
+# Hypothèses par défaut et seuils — validés le 2026-12-01 (étape 1).
+# Toute hypothèse utilisée dans une fiche doit être affichée comme telle.
+
+acquisition:
+  frais_notaire_pct: 0.08          # ancien, haut de fourchette (hausse DMTO 2025 Hérault/Gard à vérifier étape 3)
+  garantie_pct_emprunt: 0.012      # caution type Crédit Logement
+  frais_dossier: 1000
+  mobilier:                        # LMNP, par typologie
+    studio: 4000
+    T1: 4000
+    T2: 6000
+    T3: 7500
+    T4: 9000
+
+charges:
+  copro_inconnue_eur_m2_an: 30     # si charges inconnues (badge « info manquante »)
+  part_copro_non_recuperable: 0.60 # prudent si non détaillé
+  taxe_fonciere_inconnue_mois_loyer: 1.5
+  pno_mensuelle: 12
+  cfe_annuelle: 300                # LMNP uniquement
+  comptable_annuel: 400            # LMNP réel uniquement
+  entretien_pct_loyers: 0.05
+  gestion_agence_pct_loyers: 0.10  # seulement si gestion = agence
+  vacance_mois:
+    defaut: 1
+    studio_etudiant: 1.5
+
+loyer:
+  # loyer retenu = point entre fourchette basse (0) et centrale (1)
+  position_basse_centrale: 0.5
+  # Montpellier : loyer retenu = min(loyer de marché, loyer de référence majoré)
+
+fiscalite:
+  micro_bic_abattement: 0.50       # meublé longue durée
+  micro_bic_plafond: 77700
+  micro_foncier_abattement: 0.30
+  micro_foncier_plafond: 15000
+  ps_lmnp: 0.186                   # LFSS 2026 : CSG 10,6 % → 18,6 % (date d'application à confirmer, on retient le taux haut)
+  ps_foncier: 0.172                # location nue : inchangé
+  source_ps: "LFSS 2026 ; pap.fr, cpim.fr, meilleurtaux.com, consultés 2026-12-01"
+  amortissement:
+    part_bati: 0.85                # 15 % terrain non amortissable
+    duree_bati_ans: 30
+    duree_travaux_ans: 10
+    duree_mobilier_ans: 7
+  horizon_moyenne_impot_ans: 10    # impôt « central » = moyenne sur 10 ans
+
+capacite:
+  taux_endettement_max: 0.35       # HCSF, assurance incluse
+  ponderation_loyers: 0.70         # loyers futurs retenus par la banque
+
+stress:
+  hausse_taux_points: 0.01
+  baisse_loyer_pct: 0.10
+  vacance_mois: 2
+  # + travaux au niveau « haut »
+
+seuils:
+  a_visiter_note_min: 70
+  a_surveiller_note_min: 55
+  cashflow_eliminatoire: -50       # €/mois, scénario central (sauf Montpellier patrimonial, signalé)
+  fraicheur_marche_jours: 90
+
+zones:
+  - {ville: Béziers, role: rendement, priorite: 1}
+  - {ville: Lunel, role: intermediaire, priorite: 2}
+  - {ville: Nîmes, role: intermediaire, priorite: 2}
+  - {ville: Montpellier, role: patrimonial, priorite: 3, encadrement_loyers: true}
+  - {ville: Mauguio, role: patrimonial, priorite: 3}
+  # Métropole de Montpellier : autres communes au cas par cas, rôle patrimonial

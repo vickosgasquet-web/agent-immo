@@ -1,0 +1,39 @@
+# Profil investisseur — modifiable. Toute valeur « a_confirmer: true » doit être vérifiée.
+# Dernière mise à jour : 2026-12-01
+
+revenus:
+  salaire_brut_annuel: 30000
+  revenu_net_mensuel: 1950        # à confirmer sur fiche de paie (net avant impôt)
+  contrat: CDI
+  a_confirmer: true
+
+emprunteur:
+  mode: seul                      # seul | co-emprunteur
+  credits_en_cours_mensuels: 0    # mensualités déjà en cours (assurance incluse)
+  loyers_existants_mensuels: 0    # loyers des biens déjà détenus (bruts, HC)
+
+foyer_fiscal:
+  situation: celibataire          # ni pacsé ni marié
+  parts: 1
+  tmi: 0.11                       # barème 2026 (revenus 2025) : 11 % de 11 601 à 29 579 €/part
+  source_tmi: "Loi n° 2026-103 du 19/02/2026 (barème +0,9 %), service-public.gouv.fr A18045, consulté 2026-12-01"
+
+apport:
+  total: 35000
+  reserve_securite: 10000         # jamais investie (8–10 k€ → on retient 10 k€, prudent)
+  max_par_bien: 20000             # validé le 2026-12-01
+
+credit:
+  taux_annuel: 0.039              # fin 2026, à mettre à jour
+  duree_annees: 25
+  taux_assurance_annuel: 0.003    # % du capital initial
+  date_taux: "2026-12-01"
+
+gestion:
+  mode: perso                     # perso (0 %) | agence (10 % des loyers encaissés)
+
+strategie:
+  objectif: "Rentier : enchaîner plusieurs biens, chacun à cash-flow >= 0 après toutes charges"
+  fiscalite_visee: LMNP
+  travaux_acceptes: [rafraichissement, cuisine, sols, peinture, petite_salle_d_eau]
+  travaux_refuses: [renovation_totale, gros_oeuvre, toiture, structure]

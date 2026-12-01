@@ -1,0 +1,62 @@
+"""Point d'entrée : python -m agent <commande>
+
+Commandes disponibles (étape 2) :
+  exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
+  run        (étapes 4-6) récupération → marché → analyse → notation → dashboard → résumé
+"""
+from __future__ import annotations
+
+import sys
+from datetime import date
+
+import yaml
+
+from agent.calculs.cashflow import Bien, analyser
+from agent.calculs.stress import executer_stress
+from agent.config import RACINE, charger
+from agent.rapport import bloc_financier
+
+EXEMPLES = [
+    ("Exemple 1 — T2 meublé 45 m², Béziers (FICTIF)",
+     Bien(prix=85_000, surface=45, loyer_mensuel=520, charges_copro_annuelles=900,
+          taxe_fonciere_annuelle=750, travaux=5_000, travaux_haut=9_000, mobilier=6_000, vacance_mois=1)),
+    ("Exemple 2 — Studio meublé étudiant 25 m², Nîmes (FICTIF)",
+     Bien(prix=60_000, surface=25, loyer_mensuel=400, charges_copro_annuelles=600,
+          taxe_fonciere_annuelle=450, travaux=3_000, travaux_haut=6_000, mobilier=4_000, vacance_mois=1.5)),
+]
+
+
+def exemples() -> str:
+    h = charger()
+    profil = yaml.safe_load((RACINE / "config" / "profil.yaml").read_text(encoding="utf-8"))
+    apport, reserve = profil["apport"]["total"], profil["apport"]["reserve_securite"]
+    out = [f"# Exemples de calculs — générés le {date.today().isoformat()}", "",
+           "> Biens **fictifs** servant uniquement à vérifier les calculs. Aucune donnée de marché réelle.",
+           f"> Hypothèses : `config/profil.yaml` et `config/parametres.yaml` (TMI {h.tmi:.0%}, "
+           f"PS LMNP {h.ps_lmnp:.1%}, taux {h.taux_credit:.2%} sur {h.duree_annees} ans).", ""]
+    for titre, b in EXEMPLES:
+        out += [f"## {titre}", "", bloc_financier(analyser(b, h), executer_stress(b, h), h, apport, reserve)]
+    titre, b = EXEMPLES[0]
+    ha = h.avec(gestion_agence=True)
+    out += ["## Variante de l'exemple 1 — gestion par agence (10 % des loyers encaissés)", "",
+            bloc_financier(analyser(b, ha), executer_stress(b, ha), ha, apport, reserve)]
+    return "\n".join(out)
+
+
+def main(argv: list[str]) -> int:
+    cmd = argv[1] if len(argv) > 1 else "aide"
+    if cmd == "exemples":
+        chemin = RACINE / "docs" / "exemples-calculs.md"
+        chemin.parent.mkdir(exist_ok=True)
+        chemin.write_text(exemples(), encoding="utf-8")
+        print(f"Écrit : {chemin.relative_to(RACINE)}")
+        return 0
+    if cmd == "run":
+        print("Pas encore disponible (étapes 4 à 6).")
+        return 1
+    print(__doc__)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))
