@@ -14,6 +14,7 @@ DEPOT_FICHES = "https://github.com/vickosgasquet-web/agent-immo/blob/claude/opti
 
 def donnees(racine: Path = RACINE) -> list[dict]:
     hist = json.loads((racine / "data" / "annonces.json").read_text(encoding="utf-8"))["annonces"]
+    derniere = max((e.get("premiere_vue") or "") for e in hist.values()) if hist else ""
     out = []
     for f in sorted((racine / "data" / "annonces").glob("*.yaml")):
         if f.stem == "MODELE":
@@ -31,7 +32,9 @@ def donnees(racine: Path = RACINE) -> list[dict]:
             "note": an and an["note"], "cf": an and an["cashflow"], "rdt": an and an["rendement_brut"],
             "pmax": an and an["prix_max_cf0"], "loyer": an and an.get("loyer_retenu"),
             "ecart": an and an.get("ecart_dvf"), "badges": (an or {}).get("badges", []) + (
-                ["nouveau"] if e.get("statut") == "nouvelle" else []),
+                ["baisse de prix"] if e.get("statut") == "baisse de prix" and "baisse de prix" not in (an or {}).get("badges", []) else []),
+            "vue": e.get("premiere_vue"), "publiee": str(fa["date_publication"]) if fa.get("date_publication") else None,
+            "nouvelle": bool(derniere) and e.get("premiere_vue") == derniere,
             "fiche": DEPOT_FICHES + a["id"] + ".md" if an else None,
         })
     return out

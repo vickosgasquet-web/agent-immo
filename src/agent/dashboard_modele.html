@@ -21,6 +21,7 @@ h1{font:800 clamp(32px,5vw,52px)/1.05 "Sofia Sans Condensed",sans-serif;letter-s
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
 .kpi{border-top:2px solid var(--ink);padding-top:8px}
 .kpi b{display:block;font:800 clamp(28px,4vw,40px)/1 "Sofia Sans Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.kpi.new{border-color:var(--ok)}.kpi.new b{color:var(--ok)}
 .kpi.acc{border-color:var(--acc)}.kpi.acc b{color:var(--acc)}
 .kpi span{font-size:14px;color:var(--mute)}
 .figbox{margin-top:22px}
@@ -50,6 +51,8 @@ section h3 small{font:400 15px "Instrument Sans",sans-serif;color:var(--mute)}
 .nums b.neg{color:var(--ink)}.nums b.pos{color:var(--ok)}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
 .bdg{font-size:12px;font-weight:600;border-radius:4px;padding:2px 7px;background:var(--soft);color:var(--ink)}
+.bdg.n{background:var(--ok);color:#fff}
+.card .when{font-size:12px;color:var(--mute);margin-top:-4px}
 .bdg.o{background:var(--acc);color:#fff}.bdg.r{border:1px solid var(--acc);background:transparent;color:var(--acc)}
 .raison{font-size:14px;margin:0}
 .links{display:flex;gap:16px;margin-top:auto;font-weight:600;font-size:15px}
@@ -77,6 +80,7 @@ foot,.foot{display:block;color:var(--mute);font-size:13px}
 
 <div class="bar band"><div class="wrap filters">
   <button class="chip" data-vue="interet" aria-pressed="true">À regarder</button>
+  <button class="chip" data-vue="nouv" aria-pressed="false" id="chip-nouv">Nouvelles</button>
   <button class="chip" data-vue="opp" aria-pressed="false">Opportunités</button>
   <button class="chip" data-vue="tout" aria-pressed="false">Tout</button>
   <select id="ville" aria-label="Ville"><option value="">Toutes les villes</option></select>
@@ -86,6 +90,7 @@ foot,.foot{display:block;color:var(--mute);font-size:13px}
     <option value="note">Tri : note</option>
     <option value="rdt">Tri : rendement brut</option>
     <option value="prix">Tri : prix</option>
+    <option value="recent">Tri : plus récentes</option>
   </select>
   <input id="q" type="search" placeholder="Quartier, mot du titre…" aria-label="Recherche">
 </div></div>
@@ -100,6 +105,7 @@ const D = JSON.parse(document.getElementById('data').textContent);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eur = n => n == null ? '—' : Math.round(n).toLocaleString('fr-FR') + ' €';
 const pct = n => n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(0) + ' %';
+const fr = d => { const [y, m, j] = String(d).slice(0, 10).split('-'); return j ? `${j}/${m}/${y}` : esc(d); };
 const remise = a => a.pmax == null || !a.prix ? null : a.pmax / a.prix - 1;
 const ORDRE = ['À visiter', 'À surveiller', 'Poubelle', 'Non analysée'];
 const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier (prix max d’autofinancement à moins de 15 % du prix) ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.'};
@@ -114,9 +120,10 @@ document.getElementById('titre').textContent = nego ? `${nego} biens à négocie
 document.getElementById('kpis').innerHTML = [
   [analysees.length, 'analysées', ''], [nb('À visiter'), 'à visiter', nb('À visiter') ? 'acc' : ''],
   [nb('À surveiller'), 'à surveiller / négocier', 'acc'], [D.filter(opp).length, 'opportunités prix + centre', ''],
-  [nb('Poubelle'), 'poubelle', ''], [nb('Non analysée'), 'non analysées', '']
+  [D.filter(a => a.nouvelle).length, 'nouvelles (dernier import)', 'new'], [nb('Poubelle'), 'poubelle', ''], [nb('Non analysée'), 'non analysées', '']
 ].map(([v, l, c]) => `<div class="kpi ${c}"><b>${v}</b><span>${l}</span></div>`).join('');
 
+document.getElementById('chip-nouv').textContent = `Nouvelles (${D.filter(a => a.nouvelle).length})`;
 [...new Set(D.map(a => a.ville))].sort().forEach(v => {
   const o = document.createElement('option'); o.value = v; o.textContent = v; document.getElementById('ville').appendChild(o);
 });
@@ -151,13 +158,15 @@ fig.addEventListener('click', e => {
   const el = document.getElementById('c-' + id); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }
 });
 
-const keyTri = {remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
+const ts = d => d ? Date.parse(d) || 0 : 0;
+const keyTri = {recent: a => -(ts(a.vue) * 10 + (ts(a.publiee) / 1e5)),remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
 const carte = a => {
   const hot = a.badges.includes('à négocier') || opp(a);
-  const bd = a.badges.map(b => `<span class="bdg ${b === 'opportunité' || b === 'à négocier' ? 'o' : b === 'drapeau rouge' ? 'r' : ''}">${esc(b)}</span>`).join('');
+  const bd = (a.nouvelle ? '<span class="bdg n">nouvelle</span>' : '') + a.badges.map(b => `<span class="bdg ${b === 'opportunité' || b === 'à négocier' ? 'o' : b === 'drapeau rouge' || b === 'loyer à vérifier' ? 'r' : ''}">${esc(b)}</span>`).join('');
   const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${eur(a.pmax)}</b>prix max CF ≥ 0</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div></div>`;
   return `<article class="card ${hot ? 'hot' : ''}" id="c-${esc(a.id)}">
     <div class="where">${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}</div>
+    <div class="when">${a.vue ? 'Vue le ' + fr(a.vue) : ''}${a.publiee ? ' · publiée le ' + fr(a.publiee) : ''}</div>
     <div class="what">${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)}</div>
     ${nums}${bd ? `<div class="badges">${bd}</div>` : ''}
     <p class="raison">${esc(a.raison)}</p>
@@ -168,7 +177,8 @@ const render = () => {
   const q = st.q.toLowerCase();
   let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id].join(' ').toLowerCase().includes(q)));
   if (st.vue === 'opp') L = L.filter(opp);
-  if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas'));
+  if (st.vue === 'nouv') L = L.filter(a => a.nouvelle);
+  if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas') || a.nouvelle);
   L.sort((a, b) => keyTri[st.tri](a) - keyTri[st.tri](b));
   const html = ORDRE.map(c => {
     const G = L.filter(a => a.classement === c); if (!G.length) return '';

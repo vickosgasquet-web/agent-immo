@@ -110,3 +110,8 @@ def test_bail_charges_comprises_converti_en_hc():
     r = analyser_annonce(annonce(pieces=3, surface=48, prix=50_000, occupe=True, charges_copro_annuelles=600,
                                  bail_connu="loué 550 € charges comprises"), H)
     assert r["loyer"]["retenu"] == 550 - 600 * 0.4 / 12
+
+
+def test_loyer_bail_tres_eleve_signale():
+    r = analyser_annonce(annonce(pieces=2, surface=35, prix=60_000, occupe=True, bail_connu="loué 900 € HC"), H)
+    assert "loyer à vérifier" in r["badges"] and any("130 %" in x for x in r["note"].alertes)

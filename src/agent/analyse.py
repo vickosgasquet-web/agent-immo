@@ -141,6 +141,16 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         alertes.append(f"Vendu loué : loyer réel {bail['loyer']:.0f} € HC "
                        f"({'meublé' if bail['meuble'] else 'location nue, donc pas de LMNP tant que le bail court'}) ; "
                        "demander bail, date d'échéance, dépôt de garantie, historique de paiement.")
+    if bail and marche:  # règle anti-erreur n°4 : loyer du bail très au-dessus du marché → à vérifier
+        ref_l = loyer_hypothese({"faits": dict(f, occupe=False), "hypotheses": {}}, marche, h)
+        if bail["loyer"] > 1.3 * ref_l["haut"]:
+            alertes.append(f"Loyer du bail ({bail['loyer']:.0f} €) > 130 % du haut de fourchette du marché "
+                           f"({ref_l['haut']:.0f} €) : vérifier bail, durée, saisonnier/colocation, pérennité à la relocation.")
+            badges_pre = ["loyer à vérifier"]
+        else:
+            badges_pre = []
+    else:
+        badges_pre = []
     meuble = bail["meuble"] if bail else True
     if not meuble:
         mobilier = 0
@@ -222,7 +232,7 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         elim, a_negocier = None, True
 
     # Badges (n'excluent rien, servent au tri du tableau de bord)
-    badges: list[str] = []
+    badges: list[str] = list(badges_pre)
     prix_bas = ecart is not None and ecart <= -0.15
     peu_travaux = (dpe not in ("F", "G") and not f.get("travaux_mentionnes")
                    and not any(m in str(f.get("etat") or "").lower() for m in ("rénov", "renov", "travaux", "rafraîch")))
