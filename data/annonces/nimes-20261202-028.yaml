@@ -1,0 +1,58 @@
+id: nimes-20261202-028
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-88m-nimes-30000-x10hoxq
+  site: superimmo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/8a27c459-9fdf-46ed-a4c9-35bcf06f6a60
+faits:
+  titre: Appartement 4 pièces 88.13 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Saint-Césaire
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 119800
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 88.13
+  pieces: 4
+  etage: 3
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: gaz
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon 10 m², loggia
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T4 de 88,13 m² au 3e étage d'une copropriété sécurisée, traversant, climatisation, double
+    vitrage PVC, garage privatif de plus de 15 m² et cave d'environ 14 m².
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

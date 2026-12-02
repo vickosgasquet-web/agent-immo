@@ -1,0 +1,58 @@
+id: nimes-20261202-017
+source:
+  url: https://www.alogna-immobilier.com/2524-nimes-grand-rue-p2-47-72-m-rdc-100-000.html
+  site: alogna-immobilier
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/cd2fe585-0b67-45e2-bf6c-95100e34c8e8
+faits:
+  titre: Appartement 2 pièces 47.92 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Grand'Rue / Beaux-Arts
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 100000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47.92
+  pieces: 2
+  etage: 0
+  ascenseur: false
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: bon état général (annonce)
+  travaux_mentionnes: null
+  exposition: Sud-Ouest
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'P2 en rez-de-chaussée face à l''École des Beaux-Arts, exposé Sud-Ouest. Surfaces annoncées
+    : 47,72 m² (texte), 47,92 m² (Carrez), 60 m² (surface habitable) : incohérentes.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

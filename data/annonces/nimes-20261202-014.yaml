@@ -1,0 +1,59 @@
+id: nimes-20261202-014
+source:
+  url: https://www.bienici.com/annonce/laforet-immo-facile-52942963
+  site: bienici (Laforêt)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/a55405c3-c137-4c75-af06-c1f5b9c8a141
+faits:
+  titre: Appartement 2 pièces 41 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: résidence Le Vaccarès
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 41
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 2080
+  taxe_fonciere: 1146
+  nb_lots: 630
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: loggia, balcon
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 430 € par mois + 90 € de charges
+  description: T2 au 2e étage, vendu loué (430 €/mois + 90 € de charges) avec parking, cave, loggia ;
+    pièce de vie climatisée, cuisine refaite à neuf. Copropriété de 630 lots, charges annuelles 2 080
+    €, taxe foncière 1 146 €/an. DPE réalisé le 14/10/2026.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

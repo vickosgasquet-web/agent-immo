@@ -1,0 +1,58 @@
+id: beziers-20261202-009
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-103820803.html
+  site: lefigaro (immobilier)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/8b17cf45-28cb-49cb-bb92-31ea6af59bf5
+faits:
+  titre: Appartement 3 pièces 50 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 119000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 50
+  pieces: 3
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: cuisine neuve (annonce)
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T2 bis d'environ 50 m² en rez-de-chaussée d'une résidence sécurisée, cuisine neuve entièrement
+    équipée.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

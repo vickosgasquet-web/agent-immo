@@ -1,0 +1,58 @@
+id: nimes-20261202-020
+source:
+  url: https://www.alogna-immobilier.com/2570-entre-carnot-et-l-esplanade-p2-44-4-m-en-cours-de-renovation.html
+  site: alogna-immobilier
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/d9b6c0f5-7af2-41c7-8627-bda9677cea12
+faits:
+  titre: Appartement 2 pièces 44.4 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: entre Carnot et l'Esplanade
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 87000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 44.4
+  pieces: 2
+  etage: 1
+  ascenseur: false
+  dpe: E
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 800
+  nb_lots: null
+  etat: en cours de rénovation (annonce)
+  travaux_mentionnes: rénovation en cours (montant non précisé)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: P2 de 44,40 m² au 1er étage, exposé Ouest, fenêtres PVC double vitrage, cumulus électrique,
+    2 caves. Taxe foncière 800 €/an.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

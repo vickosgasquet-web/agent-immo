@@ -1,0 +1,58 @@
+id: beziers-20261202-007
+source:
+  url: https://www.bienici.com/annonce/adapt-immo-343502125
+  site: bienici (Adapt Immo)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/a769e706-ed80-4f51-a07e-754d16760a99
+faits:
+  titre: Appartement 3 pièces 99 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Jean-Moulin
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 105000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 99
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 300
+  taxe_fonciere: null
+  nb_lots: 8
+  etat: null
+  travaux_mentionnes: null
+  exposition: plein sud
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T3 en duplex de 99 m², plein sud, grande cuisine indépendante, 2 chambres, construit en
+    1950. Charges annuelles 300 €, copropriété de 8 lots. DPE réalisé le 16/05/2025.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

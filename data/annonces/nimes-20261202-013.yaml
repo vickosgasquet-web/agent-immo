@@ -1,0 +1,58 @@
+id: nimes-20261202-013
+source:
+  url: https://www.bienici.com/annonce/ag301837-546053759
+  site: bienici (Agence Regard)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/0f54833c-20a2-4631-ba19-ccac7978a9d9
+faits:
+  titre: Appartement 2 pièces 38 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Jean-Jaurès / Cirque Romain
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 71000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 38
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 14
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: null
+  description: T2 de 38 m² vendu loué, copropriété de 14 lots, proche Jean-Jaurès et Cirque Romain. DPE
+    réalisé le 30/06/2026.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

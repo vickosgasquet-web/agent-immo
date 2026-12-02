@@ -1,0 +1,61 @@
+id: beziers-20261202-003
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-37m-beziers-34500-x12l8i7
+  site: superimmo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/92d92e6a-2c12-482b-9fad-4bbc31f989b7
+faits:
+  titre: Appartement 1 pièce 27 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60000
+  frais_agence_inclus: true
+  frais_agence: 5000
+  surface: 27
+  pieces: 1
+  etage: 4
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: immeuble entièrement rénové (annonce)
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 395 € charges comprises (dont 35 € de charges mensuelles) ; bail d'un an renouvelable, en
+    date du 18/08/2025
+  description: 'Studio au 4e étage d''un immeuble entièrement rénové, construit en 1948 ; copropriété
+    en cours de création. Surface incohérente dans l''annonce : 27 m² habitables dans le texte, 37 m²
+    dans les caractéristiques (27 retenu par prudence). Honoraires 5 000 € à la charge du vendeur, inclus
+    dans le prix.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

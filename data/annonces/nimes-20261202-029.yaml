@@ -1,0 +1,59 @@
+id: nimes-20261202-029
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-34m-nimes-30000-x12it0y
+  site: superimmo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/ac260056-1e28-4d28-ae93-c81590966b53
+faits:
+  titre: Appartement 2 pièces 34.63 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: face à la gare, résidence Oppidum
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 107000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34.63
+  pieces: 2
+  etage: 2
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 600 € charges comprises (dont 50 € de charges) ; meublé ; locataire étudiant ; bail jusqu'en
+    septembre 2027
+  description: T2 de 34,63 m² au 2e étage avec ascenseur, vendu meublé et équipé, loué à un étudiant (bail
+    jusqu'en septembre 2027). Rentabilité brute annoncée 6,1 %. Place de parking possible en supplément.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

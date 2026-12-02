@@ -1,0 +1,57 @@
+id: castries-20261202-001
+source:
+  url: https://www.jinka.fr/ad/1e8c6a2c-ef64-4662-b022-4b62f20ebd48
+  site: jinka (flux Vivre dans le neuf, pas d'URL publique)
+  date_vue: '2026-12-02'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 33 m² - Castries
+  ville: Castries
+  code_insee: '34058'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 126000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Programme neuf « Logements BRS » à Castries (bail réel solidaire), 10 appartements du T2
+    au T4 ; prix « à partir de 126 000 € », surfaces 33 à 35 m² pour le T2.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

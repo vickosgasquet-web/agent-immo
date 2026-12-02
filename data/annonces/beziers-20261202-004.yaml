@@ -1,0 +1,59 @@
+id: beziers-20261202-004
+source:
+  url: https://www.superimmo.com/annonces/achat-maison-75m-beziers-34500-x119i9q
+  site: superimmo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/8a9f05dc-746f-4c80-aec4-9633c789857b
+faits:
+  titre: Maison 3 pièces 75 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Saint-Aphrodise
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 104000
+  frais_agence_inclus: true
+  frais_agence: 9360
+  surface: 75
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: à rafraîchir (annonce)
+  travaux_mentionnes: menuiseries, cuisine, pièces d'eau (montant non précisé)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Maison de ville de 75 m² sur plusieurs niveaux (2 chambres), construite en 1900. Travaux
+    de rénovation à prévoir (menuiseries, cuisine, pièces d'eau). Honoraires 9 360 € à la charge du vendeur,
+    inclus dans le prix.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

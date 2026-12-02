@@ -1,0 +1,59 @@
+id: beziers-20261202-008
+source:
+  url: https://www.bienici.com/annonce/adapt-immo-341742883
+  site: bienici (Adapt Immo)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/ce4c89fb-25fd-4250-a1f4-d5dcdf291632
+faits:
+  titre: Appartement 3 pièces 64 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 86000
+  frais_agence_inclus: true
+  frais_agence: 6000
+  surface: 64
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 14
+  etat: null
+  travaux_mentionnes: null
+  exposition: plein sud
+  exterieur: balcon
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Appartement dans une résidence des années 1960 (construite en 1960), séjour plein sud,
+    cuisine équipée, balcon, 14 lots. Prix 86 000 € dont 6 000 € d'honoraires à la charge de l'acquéreur
+    (80 000 € hors honoraires). DPE réalisé le 23/08/2023.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

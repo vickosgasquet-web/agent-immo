@@ -1,0 +1,59 @@
+id: nimes-20261202-025
+source:
+  url: https://www.laforet.com/agence-immobiliere/nimes/acheter/nimes/appartement-2-pieces-53048224
+  site: laforet
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/ac38cb3f-baed-447a-bba9-1ddcd2ebbf93
+faits:
+  titre: Appartement 2 pièces 35 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Croix de Fer
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 99900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 220
+  taxe_fonciere: 254
+  nb_lots: 12
+  etat: menuiseries neuves (annonce)
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 680 € charges comprises (meublé) ; « loyer pratiqué » selon l'annonce
+  description: 'T2 secteur Croix de Fer, menuiseries neuves. Charges : 48 €/trimestre, montant moyen annuel
+    annoncé 220 €. Taxe foncière 254 €/an dont 40 € de TEOM. Loyer pratiqué 680 € charges comprises (meublé)
+    : occupation exacte (bail en cours ou non) non précisée. Copropriété de 12 lots, pas de procédure.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

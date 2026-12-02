@@ -1,0 +1,60 @@
+id: nimes-20261202-019
+source:
+  url: https://www.alogna-immobilier.com/412-est-de-nimes-dans-copropriete-securisee-p3-p4-en-tres-bon-etat-comme-neuf-de-81-m-expose-sud-ouest.html
+  site: alogna-immobilier
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/be467b14-6d3d-4ff8-a71a-1d6af07d45f0
+faits:
+  titre: Appartement 3 pièces 81 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Est de Nîmes
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 95000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 81
+  pieces: 3
+  etage: 12
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 1427
+  nb_lots: null
+  etat: très bon état, comme neuf (annonce)
+  travaux_mentionnes: null
+  exposition: Sud et Ouest
+  exterieur: 2 loggias
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 755 € charges comprises ; prise d'effet 01/12/2019 ; locataire fiable ; rentabilité actuelle
+    annoncée 6,56 %
+  description: 'P3/P4 de 81 m² au 12e étage avec ascenseur, copropriété sécurisée, 2 loggias, cellier
+    sur palier, place de parking. Annonce : loué 755 € charges comprises, foncier 1 427 €. DPE non lisible
+    (ancienne version).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

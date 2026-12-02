@@ -1,0 +1,58 @@
+id: nimes-20261202-011
+source:
+  url: https://www.atrium-immo.com/vente/1-nimes/appartement/t3/2338-appartement-t3-de-58-m-a-renover-quartier-richelieu-nimes/
+  site: atrium-immo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/ce9f549f-d65b-4a26-a21d-460173a5ce5c
+faits:
+  titre: Appartement 3 pièces 58 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Richelieu
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 58
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: E
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 6
+  etat: à rénover entièrement
+  travaux_mentionnes: rénovation complète annoncée (montant non précisé)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T3 au 1er étage d'une petite copropriété de 6 lots, à quelques minutes à pied du centre-ville,
+    à rénover entièrement.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

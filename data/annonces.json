@@ -11,7 +11,7 @@
     ],
     "cashflow": -131.27,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 260,
     "drapeaux_rouges": [
      "Rénovation complète annoncée : hors stratégie (travaux légers uniquement)."
@@ -32,7 +32,7 @@
     3,
     47
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -43,7 +43,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 56680,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.bienici.com/annonce/hektor-accordbeziers-7402"
    ],
@@ -61,7 +61,7 @@
     ],
     "cashflow": -97.21,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2984,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.414,
@@ -77,7 +77,7 @@
     3,
     75
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-086"
    ],
@@ -90,7 +90,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://immobilier.lefigaro.fr/annonces/annonce-109516965.html"
    ],
@@ -106,7 +106,7 @@
     ],
     "cashflow": -334.78,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.299,
@@ -124,7 +124,7 @@
     2,
     38
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-021",
     "beziers-20261201-026",
@@ -141,7 +141,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 90000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.paruvendu.fr/immobilier/vente/appartement/1291862871A1KIVHAP000"
    ],
@@ -158,7 +158,7 @@
     ],
     "cashflow": -156.03,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.074,
@@ -176,7 +176,7 @@
     2,
     42
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-053"
    ],
@@ -189,7 +189,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 82000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.paruvendu.fr/immobilier/vente/appartement/1288692561A1KIVHAP000"
    ],
@@ -206,7 +206,7 @@
     ],
     "cashflow": -300.49,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.224,
@@ -224,7 +224,7 @@
     3,
     60
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-029",
     "beziers-20261201-074"
@@ -238,7 +238,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4632739"
    ],
@@ -255,7 +255,7 @@
     ],
     "cashflow": -246.95,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
@@ -276,7 +276,7 @@
     3,
     56
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-018",
     "beziers-20261201-065",
@@ -291,7 +291,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 86500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4545439"
    ],
@@ -307,7 +307,7 @@
     ],
     "cashflow": -382.38,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.194,
@@ -326,7 +326,7 @@
     3,
     63
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-049"
    ],
@@ -339,7 +339,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 117900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4539686"
    ],
@@ -356,7 +356,7 @@
     ],
     "cashflow": -110.18,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.35,
@@ -375,7 +375,7 @@
     4,
     100
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -386,7 +386,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4514504"
    ],
@@ -403,7 +403,7 @@
     ],
     "cashflow": -362.23,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
@@ -423,7 +423,7 @@
     4,
     78
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -434,7 +434,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 128000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2164334"
    ],
@@ -452,7 +452,7 @@
     ],
     "cashflow": -194.62,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1265,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.215,
@@ -470,7 +470,7 @@
     4,
     101
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -481,7 +481,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 128000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2164515"
    ],
@@ -497,7 +497,7 @@
     ],
     "cashflow": -327.98,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 819,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.233,
@@ -515,7 +515,7 @@
     3,
     75
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -526,7 +526,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 126000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2121780"
    ],
@@ -542,7 +542,7 @@
     ],
     "cashflow": -293.09,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2008,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.019,
@@ -561,7 +561,7 @@
     4,
     76
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-034",
     "beziers-20261201-080"
@@ -575,7 +575,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 105000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1874774"
    ],
@@ -589,7 +589,7 @@
     "badges": [],
     "cashflow": -189.65,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.033,
@@ -605,7 +605,7 @@
     3,
     65
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-015"
    ],
@@ -618,7 +618,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 98000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://immobilier.lefigaro.fr/annonces/annonce-111509707.html"
    ],
@@ -634,7 +634,7 @@
     ],
     "cashflow": -319.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2503,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.026,
@@ -652,7 +652,7 @@
     2,
     46
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-016",
     "beziers-20261201-041",
@@ -667,7 +667,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://immobilier.lefigaro.fr/annonces/annonce-111507191.html"
    ],
@@ -681,7 +681,7 @@
     "badges": [],
     "cashflow": -167.88,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.09,
@@ -697,7 +697,7 @@
     3,
     65
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-013"
    ],
@@ -710,7 +710,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 92000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://immobilier.lefigaro.fr/annonces/annonce-110933713.html"
    ],
@@ -726,7 +726,7 @@
     ],
     "cashflow": -271.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1283,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.213,
@@ -744,7 +744,7 @@
     2,
     46
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-014",
     "beziers-20261201-047",
@@ -759,7 +759,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2141027"
    ],
@@ -775,7 +775,7 @@
     ],
     "cashflow": -189.03,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1604,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.136,
@@ -793,7 +793,7 @@
     2,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-078"
    ],
@@ -806,7 +806,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 92000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2072975"
    ],
@@ -820,7 +820,7 @@
     "badges": [],
     "cashflow": -296.06,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1012,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.181,
@@ -836,7 +836,7 @@
     3,
     56
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-006",
     "beziers-20261201-019"
@@ -850,7 +850,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2143957"
    ],
@@ -867,7 +867,7 @@
     ],
     "cashflow": -299.51,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 266,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.533,
@@ -885,7 +885,7 @@
     3,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-018",
     "beziers-20261201-024",
@@ -901,7 +901,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2060431"
    ],
@@ -917,7 +917,7 @@
     ],
     "cashflow": -200.88,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 258,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.077,
@@ -935,7 +935,7 @@
     5,
     104
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -946,7 +946,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2000857"
    ],
@@ -962,7 +962,7 @@
     ],
     "cashflow": -287.4,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2846,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.009,
@@ -980,7 +980,7 @@
     2,
     38
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-003",
     "beziers-20261201-026",
@@ -995,7 +995,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 82000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2164490"
    ],
@@ -1013,7 +1013,7 @@
     ],
     "cashflow": -70.99,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1761,
     "drapeaux_rouges": [
      "Copropriété en cours de création : charges et règlement inconnus."
@@ -1034,7 +1034,7 @@
     5,
     87
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1045,7 +1045,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 78000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/955b19db-a4ce-4ee2-9191-478bea2e32d3"
    ],
@@ -1061,7 +1061,7 @@
     ],
     "cashflow": -233.37,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 702,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.042,
@@ -1080,7 +1080,7 @@
     4,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1091,7 +1091,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2140267"
    ],
@@ -1105,7 +1105,7 @@
     "badges": [],
     "cashflow": -372.2,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1781,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.301,
@@ -1121,7 +1121,7 @@
     3,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-019",
     "beziers-20261201-038"
@@ -1135,7 +1135,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 108000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2136954"
    ],
@@ -1151,7 +1151,7 @@
     ],
     "cashflow": -434.06,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2694,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.076,
@@ -1169,7 +1169,7 @@
     3,
     56
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-019",
     "beziers-20261201-069"
@@ -1183,7 +1183,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 124900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2134114"
    ],
@@ -1199,7 +1199,7 @@
     ],
     "cashflow": -314.12,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2840,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.087,
@@ -1217,7 +1217,7 @@
     2,
     39
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-003",
     "beziers-20261201-021",
@@ -1234,7 +1234,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/81ee457f-a79c-45e7-a31d-260632f791ba"
    ],
@@ -1253,7 +1253,7 @@
     ],
     "cashflow": -66.66,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 810,
     "drapeaux_rouges": [
      "Copropriété en cours de création : charges et règlement inconnus."
@@ -1273,7 +1273,7 @@
     4,
     79
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1284,7 +1284,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 70000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/6d29a4e8-6818-4e03-bd06-3554dbec3bc8"
    ],
@@ -1300,7 +1300,7 @@
     ],
     "cashflow": -363.63,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1085,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.513,
@@ -1319,7 +1319,7 @@
     2,
     39
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-003",
     "beziers-20261201-026",
@@ -1334,7 +1334,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2133154"
    ],
@@ -1350,7 +1350,7 @@
     ],
     "cashflow": -359.08,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 792,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.362,
@@ -1368,7 +1368,7 @@
     3,
     60
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-005",
     "beziers-20261201-074"
@@ -1382,7 +1382,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 113000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2107477"
    ],
@@ -1398,7 +1398,7 @@
     ],
     "cashflow": -313.69,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2637,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.149,
@@ -1416,7 +1416,7 @@
     2,
     37
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-003",
     "beziers-20261201-021"
@@ -1430,7 +1430,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/d02c22a6-8010-4ea7-8eed-2db0210df026"
    ],
@@ -1448,7 +1448,7 @@
     ],
     "cashflow": -597.71,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 694,
     "drapeaux_rouges": [
      "Résidence de tourisme sous bail commercial : rendement fixé par l'exploitant, revente difficile ; l'analyse au loyer de marché n'est pas pertinente."
@@ -1469,7 +1469,7 @@
     3,
     59
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1480,7 +1480,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2078320"
    ],
@@ -1498,7 +1498,7 @@
     ],
     "cashflow": -96.38,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 880,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
@@ -1518,7 +1518,7 @@
     2,
     58
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1529,7 +1529,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 72000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1986140"
    ],
@@ -1548,7 +1548,7 @@
     ],
     "cashflow": -84.02,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 257,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.159,
@@ -1566,7 +1566,7 @@
     3,
     58
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1577,7 +1577,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 62000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/621d80f9-a005-4a56-9276-71926ae4f956"
    ],
@@ -1594,7 +1594,7 @@
     ],
     "cashflow": -151.4,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 308,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.139,
@@ -1612,7 +1612,7 @@
     4,
     75
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-012",
     "beziers-20261201-080"
@@ -1626,7 +1626,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 100000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-75m-beziers-34500-x12736f"
    ],
@@ -1643,7 +1643,7 @@
     ],
     "cashflow": -563.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3535,
     "drapeaux_rouges": [
      "surface 31 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
@@ -1663,7 +1663,7 @@
     3,
     31
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-036"
    ],
@@ -1676,7 +1676,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-31m-beziers-34500-x101d9o"
    ],
@@ -1693,7 +1693,7 @@
     ],
     "cashflow": -492.38,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3692,
     "drapeaux_rouges": [
      "surface 30 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
@@ -1713,7 +1713,7 @@
     3,
     30
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-035"
    ],
@@ -1726,7 +1726,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 105000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-26m-beziers-34500-x12gp8h"
    ],
@@ -1742,7 +1742,7 @@
     ],
     "cashflow": -244.79,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 946,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.023,
@@ -1760,7 +1760,7 @@
     3,
     88
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1771,7 +1771,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 120000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-87m-beziers-34500-x12aytd"
    ],
@@ -1787,7 +1787,7 @@
     ],
     "cashflow": -416.62,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1783,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.419,
@@ -1805,7 +1805,7 @@
     3,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-019",
     "beziers-20261201-024"
@@ -1819,7 +1819,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 118000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-54m-beziers-34500-x124b4n"
    ],
@@ -1836,7 +1836,7 @@
     ],
     "cashflow": -327.77,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1057,
     "drapeaux_rouges": [],
     "ecart_dvf": 1.19,
@@ -1855,7 +1855,7 @@
     2,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1866,7 +1866,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 124000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-40m-beziers-34500-x11o799"
    ],
@@ -1882,7 +1882,7 @@
     ],
     "cashflow": -204.76,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 720,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.023,
@@ -1900,7 +1900,7 @@
     4,
     87
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -1911,7 +1911,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 112000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-87m-beziers-34500-x117e1v"
    ],
@@ -1927,7 +1927,7 @@
     ],
     "cashflow": -382.27,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2568,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.101,
@@ -1945,7 +1945,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-014",
     "beziers-20261201-061",
@@ -1960,7 +1960,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 112000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-44m-beziers-34500-x11yzk6"
    ],
@@ -1977,7 +1977,7 @@
     ],
     "cashflow": -243.06,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1262,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.054,
@@ -1995,7 +1995,7 @@
     2,
     39
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-003",
     "beziers-20261201-026",
@@ -2011,7 +2011,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 97000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-39m-beziers-34500-x10is6g"
    ],
@@ -2028,7 +2028,7 @@
     ],
     "cashflow": -459.44,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail.",
@@ -2050,7 +2050,7 @@
     3,
     35
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-044",
     "beziers-20261201-046",
@@ -2065,7 +2065,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 104000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-35m-beziers-34500-x12hm7r"
    ],
@@ -2082,7 +2082,7 @@
     ],
     "cashflow": -392.96,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail.",
@@ -2104,7 +2104,7 @@
     3,
     35
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-043"
    ],
@@ -2117,7 +2117,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 92000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-35m-beziers-34500-x12hm6y"
    ],
@@ -2133,7 +2133,7 @@
     ],
     "cashflow": -453.15,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.77,
@@ -2151,7 +2151,7 @@
     2,
     33
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2162,7 +2162,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 107000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-33m-beziers-34500-x12l8is"
    ],
@@ -2179,7 +2179,7 @@
     ],
     "cashflow": -532.55,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "surface 36 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
@@ -2199,7 +2199,7 @@
     3,
     36
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-043",
     "beziers-20261201-050"
@@ -2213,7 +2213,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 118000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-36m-beziers-34500-x12f125"
    ],
@@ -2230,7 +2230,7 @@
     ],
     "cashflow": -219.49,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.133,
@@ -2248,7 +2248,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-016",
     "beziers-20261201-051",
@@ -2265,7 +2265,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 93000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-45m-beziers-34500-x12erh5"
    ],
@@ -2282,7 +2282,7 @@
     ],
     "cashflow": -224.82,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.192,
@@ -2300,7 +2300,7 @@
     3,
     47
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2311,7 +2311,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-47m-beziers-34500-x12bbcm"
    ],
@@ -2327,7 +2327,7 @@
     ],
     "cashflow": -345.51,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.148,
@@ -2345,7 +2345,7 @@
     3,
     64
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-007",
     "beziers-20261201-013"
@@ -2359,7 +2359,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-64m-beziers-34500-x108hvq"
    ],
@@ -2376,7 +2376,7 @@
     ],
     "cashflow": -531.23,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "surface 36 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
@@ -2396,7 +2396,7 @@
     3,
     36
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-043",
     "beziers-20261201-046"
@@ -2410,7 +2410,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-maison-35m-beziers-34500-x11l6io"
    ],
@@ -2426,7 +2426,7 @@
     ],
     "cashflow": -240.61,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.038,
@@ -2445,7 +2445,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-016",
     "beziers-20261201-047",
@@ -2460,7 +2460,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4632864"
    ],
@@ -2478,7 +2478,7 @@
     ],
     "cashflow": -189.26,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Rénovation complète annoncée : hors stratégie (travaux légers uniquement)."
@@ -2499,7 +2499,7 @@
     3,
     77
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2510,7 +2510,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 92500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4632865"
    ],
@@ -2526,7 +2526,7 @@
     ],
     "cashflow": -234.6,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.062,
@@ -2545,7 +2545,7 @@
     2,
     41
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-004",
     "beziers-20261201-057",
@@ -2560,7 +2560,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 79000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4624024"
    ],
@@ -2576,7 +2576,7 @@
     ],
     "cashflow": -272.83,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.08,
@@ -2595,7 +2595,7 @@
     3,
     52
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-063"
    ],
@@ -2608,7 +2608,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87200,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4523699"
    ],
@@ -2624,7 +2624,7 @@
     ],
     "cashflow": -290.43,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.421,
@@ -2642,7 +2642,7 @@
     2,
     31
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2653,7 +2653,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 80000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-31m-beziers-34500-x10rq57"
    ],
@@ -2670,7 +2670,7 @@
     ],
     "cashflow": -180.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.104,
@@ -2689,7 +2689,7 @@
     2,
     47
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2700,7 +2700,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 76300,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4407588"
    ],
@@ -2716,7 +2716,7 @@
     ],
     "cashflow": -259.82,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 826,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.317,
@@ -2734,7 +2734,7 @@
     2,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-026",
     "beziers-20261201-053"
@@ -2748,7 +2748,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 83500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-1793a2e5-9dc7-4b3a-a823-268351e2f0d6/"
    ],
@@ -2764,7 +2764,7 @@
     ],
     "cashflow": -120.96,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 126,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.091,
@@ -2782,7 +2782,7 @@
     3,
     60
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2793,7 +2793,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 66000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.century21-comminges-beziers.com/trouver_logement/detail/16973344671/"
    ],
@@ -2810,7 +2810,7 @@
     ],
     "cashflow": -291.9,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1090,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.335,
@@ -2828,7 +2828,7 @@
     3,
     49
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2839,7 +2839,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.century21-comminges-beziers.com/trouver_logement/detail/16993941087/"
    ],
@@ -2853,7 +2853,7 @@
     "badges": [],
     "cashflow": -259.25,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2017,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.01,
@@ -2869,7 +2869,7 @@
     2,
     49
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-083"
    ],
@@ -2882,7 +2882,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 94000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP966720"
    ],
@@ -2898,7 +2898,7 @@
     ],
     "cashflow": -371.24,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2648,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
@@ -2916,7 +2916,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-041",
     "beziers-20261201-047",
@@ -2933,7 +2933,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 105000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969083"
    ],
@@ -2947,7 +2947,7 @@
     "badges": [],
     "cashflow": -254.88,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1628,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.072,
@@ -2963,7 +2963,7 @@
     3,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -2974,7 +2974,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.century21-comminges-beziers-34500.com/trouver_logement/detail/16955053660/"
    ],
@@ -2991,7 +2991,7 @@
     ],
     "cashflow": -198.41,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3110,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
@@ -3009,7 +3009,7 @@
     3,
     51
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-054"
    ],
@@ -3022,7 +3022,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 80000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969151"
    ],
@@ -3040,7 +3040,7 @@
     ],
     "cashflow": -45.36,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 767,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.362,
@@ -3058,7 +3058,7 @@
     3,
     89
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3069,7 +3069,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 75000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969115"
    ],
@@ -3084,7 +3084,7 @@
     "badges": [],
     "cashflow": -566.05,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 764,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.089,
@@ -3100,7 +3100,7 @@
     3,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3111,7 +3111,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 75000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP501073"
    ],
@@ -3127,7 +3127,7 @@
     ],
     "cashflow": -439.46,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3312,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
@@ -3145,7 +3145,7 @@
     3,
     51
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3156,7 +3156,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP963740"
    ],
@@ -3170,7 +3170,7 @@
     "badges": [],
     "cashflow": -342.34,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 620,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.096,
@@ -3186,7 +3186,7 @@
     3,
     80
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3197,7 +3197,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 117000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.century21-comminges-beziers.com/trouver_logement/detail/16199194152/"
    ],
@@ -3213,7 +3213,7 @@
     ],
     "cashflow": -418.21,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 231,
     "drapeaux_rouges": [],
     "ecart_dvf": 1.101,
@@ -3231,7 +3231,7 @@
     2,
     37
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3242,7 +3242,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 107000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-27968998-4417-4ec5-b9f2-b09e5d88a79e/"
    ],
@@ -3258,7 +3258,7 @@
     ],
     "cashflow": -404.87,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 520,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.565,
@@ -3277,7 +3277,7 @@
     3,
     57
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-025"
    ],
@@ -3290,7 +3290,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 116000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-appartement-t3-beziers-34500-585bb8b9-dc84-4cc0-838e-8c604fb33988/"
    ],
@@ -3305,7 +3305,7 @@
     "badges": [],
     "cashflow": -296.77,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 586,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.37,
@@ -3321,7 +3321,7 @@
     2,
     43
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-004",
     "beziers-20261201-061",
@@ -3337,7 +3337,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP961785"
    ],
@@ -3353,7 +3353,7 @@
     ],
     "cashflow": -521.12,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2348,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.914,
@@ -3371,7 +3371,7 @@
     3,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3382,7 +3382,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 120000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-maison-t3-beziers-34500-80241041-f4f6-4fb5-824b-99c19b7e8ffb/"
    ],
@@ -3399,7 +3399,7 @@
     ],
     "cashflow": -253.03,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1816,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.272,
@@ -3417,7 +3417,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-047",
     "beziers-20261201-051",
@@ -3434,7 +3434,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-cd388655-5b40-4214-a3e6-70ccdf5abcfe/"
    ],
@@ -3450,7 +3450,7 @@
     ],
     "cashflow": -99.61,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 192,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.046,
@@ -3468,7 +3468,7 @@
     2,
     36
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3479,7 +3479,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 55000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-b3190286-02de-499e-a71d-0bf14834840f/"
    ],
@@ -3493,7 +3493,7 @@
     "badges": [],
     "cashflow": -371.79,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1747,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.133,
@@ -3509,7 +3509,7 @@
     3,
     59
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-005",
     "beziers-20261201-029"
@@ -3523,7 +3523,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 120000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969173"
    ],
@@ -3537,7 +3537,7 @@
     "badges": [],
     "cashflow": -231.26,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1038,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.018,
@@ -3553,7 +3553,7 @@
     1,
     35
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3564,7 +3564,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 67500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969131"
    ],
@@ -3579,7 +3579,7 @@
     "badges": [],
     "cashflow": -292.54,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1048,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.673,
@@ -3595,7 +3595,7 @@
     2,
     35
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3606,7 +3606,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 100000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP964763"
    ],
@@ -3623,7 +3623,7 @@
     ],
     "cashflow": -231.91,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3105,
     "drapeaux_rouges": [
      "Occupation et bail à confirmer (le texte évoque des locataires)."
@@ -3641,7 +3641,7 @@
     2,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-053"
    ],
@@ -3654,7 +3654,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 69500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP951755"
    ],
@@ -3668,7 +3668,7 @@
     "badges": [],
     "cashflow": -223.61,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1879,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.127,
@@ -3684,7 +3684,7 @@
     2,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-017"
    ],
@@ -3697,7 +3697,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 93000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969086"
    ],
@@ -3714,7 +3714,7 @@
     ],
     "cashflow": -381.25,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2037,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.261,
@@ -3732,7 +3732,7 @@
     2,
     32
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -3743,7 +3743,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 60000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.fnaim.fr/annonce-immobiliere/53267472/17-acheter-appartement-beziers-34500.htm"
    ],
@@ -3759,7 +3759,7 @@
     ],
     "cashflow": -237.69,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 235,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.018,
@@ -3778,7 +3778,7 @@
     4,
     76
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-012",
     "beziers-20261201-034"
@@ -3792,7 +3792,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.laforet.com/agence-immobiliere/beziers/acheter/beziers/maison-4-pieces-53002609"
    ],
@@ -3808,7 +3808,7 @@
     ],
     "cashflow": -155.88,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2785,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.204,
@@ -3824,7 +3824,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-082"
    ],
@@ -3837,7 +3837,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 64000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP942764"
    ],
@@ -3853,7 +3853,7 @@
     ],
     "cashflow": -195.05,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2808,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.205,
@@ -3869,7 +3869,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-081"
    ],
@@ -3882,7 +3882,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 63900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP524185A"
    ],
@@ -3898,7 +3898,7 @@
     ],
     "cashflow": -230.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1917,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
@@ -3916,7 +3916,7 @@
     2,
     49
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-060"
    ],
@@ -3929,7 +3929,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 88000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP923126"
    ],
@@ -3945,7 +3945,7 @@
     ],
     "cashflow": -199.9,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.105,
@@ -3964,7 +3964,7 @@
     3,
     57
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-006"
    ],
@@ -3977,7 +3977,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 79000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/08cb37d5-c415-41c2-a7fc-b21e10989240"
    ],
@@ -3993,7 +3993,7 @@
     ],
     "cashflow": -60.99,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.297,
@@ -4009,7 +4009,7 @@
     2,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4020,7 +4020,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 50000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.r-immobilierpro.com/vente/45-beziers/appartement/8447-appartement-t2-avec-terrasse-premier-etage-centre-ville-a-beziers"
    ],
@@ -4034,7 +4034,7 @@
     "badges": [],
     "cashflow": -197.52,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.138,
@@ -4050,7 +4050,7 @@
     3,
     74
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-002"
    ],
@@ -4063,7 +4063,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.agencedusoleil.com/annonce-immobiliere/vente/appartement/ref-38-11651-AGENCEDUSOLEIL/"
    ],
@@ -4079,7 +4079,7 @@
     ],
     "cashflow": -253.05,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 404,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.054,
@@ -4098,7 +4098,7 @@
     4,
     89
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4109,7 +4109,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.pap.fr/annonces/appartement-beziers-34500-r464300272"
    ],
@@ -4126,7 +4126,7 @@
     ],
     "cashflow": -322.68,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Bien loué mais loyer non indiqué : demander le bail."
@@ -4146,7 +4146,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "beziers-20261201-041",
     "beziers-20261201-047",
@@ -4164,9 +4164,589 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.lesiteimmo.com/acheter/appartement-2pieces/beziers-34500/34292036"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-001": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -260.09,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.052,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 494,
+    "note": 22.9,
+    "prix_max_cf0": 37947,
+    "raison": "Cash-flow -260 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0698
+   },
+   "cle": [
+    "34032",
+    3,
+    52
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-054",
+    "beziers-20261201-063"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 84900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 84900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.paruvendu.fr/immobilier/vente/appartement/1294191015A1KIVHAP000"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-002": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -232.14,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.037,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 506,
+    "note": 25.8,
+    "prix_max_cf0": 42991,
+    "raison": "Cash-flow -232 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0715
+   },
+   "cle": [
+    "34032",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-016",
+    "beziers-20261201-047",
+    "beziers-20261201-051",
+    "beziers-20261201-072"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 84900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 84900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.paruvendu.fr/immobilier/vente/appartement/1290894773A1KIVHAP000"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-003": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 368 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -138.08,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.304,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 368,
+    "note": 19.0,
+    "prix_max_cf0": 30399,
+    "raison": "Cash-flow -138 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0736
+   },
+   "cle": [
+    "34032",
+    1,
+    27
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 60000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 60000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-37m-beziers-34500-x12l8i7"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-004": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -257.25,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.112,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 688,
+    "note": 32.7,
+    "prix_max_cf0": 57561,
+    "raison": "Cash-flow -257 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0794
+   },
+   "cle": [
+    "34032",
+    3,
+    75
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-086"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 104000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 104000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-maison-75m-beziers-34500-x119i9q"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-005": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -129.8,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.135,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 602,
+    "note": 37.1,
+    "prix_max_cf0": 61565,
+    "raison": "Cash-flow -130 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0849
+   },
+   "cle": [
+    "34032",
+    3,
+    63
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 85000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 85000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/hektor-accordbeziers-7179"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-006": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -126.06,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.269,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 701,
+    "note": 34.0,
+    "prix_max_cf0": 57241,
+    "raison": "Cash-flow -126 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1051
+   },
+   "cle": [
+    "34032",
+    4,
+    82
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 80000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 80000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/adapt-immo-343502077"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-007": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (3 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "prix bas",
+     "à négocier",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -74.85,
+    "classement": "À surveiller",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 99 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": -0.321,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 802,
+    "note": 37.0,
+    "prix_max_cf0": 91486,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 91 486 € (-13% vs affiché) ; note 37/100 ; infos manquantes : taxe foncière.",
+    "rendement_brut": 0.0917
+   },
+   "cle": [
+    "34032",
+    3,
+    99
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 105000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 105000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/adapt-immo-343502125"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-008": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -200.16,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.134,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 608,
+    "note": 35.1,
+    "prix_max_cf0": 49866,
+    "raison": "Cash-flow -200 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0848
+   },
+   "cle": [
+    "34032",
+    3,
+    64
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-013",
+    "beziers-20261201-015",
+    "beziers-20261202-005"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 86000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 86000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/adapt-immo-341742883"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-009": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -460.11,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.519,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 475,
+    "note": 22.0,
+    "prix_max_cf0": 35959,
+    "raison": "Cash-flow -460 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0479
+   },
+   "cle": [
+    "34032",
+    3,
+    50
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-066"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 119000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 119000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-103820803.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-010": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -234.65,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.242,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 462,
+    "note": 21.0,
+    "prix_max_cf0": 34640,
+    "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.072
+   },
+   "cle": [
+    "34032",
+    1,
+    36
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-075"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 77000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 77000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110323531.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-011": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
+    "cashflow": -296.21,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.225,
+    "infos_manquantes": [],
+    "loyer_retenu": 439,
+    "note": 22.0,
+    "prix_max_cf0": 33528,
+    "raison": "Cash-flow -296 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0606
+   },
+   "cle": [
+    "34032",
+    2,
+    39
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-003",
+    "beziers-20261201-021",
+    "beziers-20261201-026",
+    "beziers-20261201-028",
+    "beziers-20261201-042",
+    "beziers-20261201-057"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 87000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 87000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.agence34immobilier.fr/fiches/3-33-28_61823401/appartement-beziers-2-piece-s-39-m2.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261202-012": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -131.79,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.207,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 446,
+    "note": 35.0,
+    "prix_max_cf0": 32884,
+    "raison": "Cash-flow -132 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0943
+   },
+   "cle": [
+    "34032",
+    3,
+    47
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "beziers-20261201-001"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 56680,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 56680,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.accordimmo34.com/vente/1-beziers/appartement/t3/7402-appartement-t2-a-renover-beziers-jean-jaures-46-86m/"
    ],
    "ville": "Béziers"
   },
@@ -4182,7 +4762,7 @@
     ],
     "cashflow": -343.88,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.231,
@@ -4201,7 +4781,7 @@
     1,
     33
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4212,7 +4792,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/4ee0c258-f33a-43f3-98e8-dcd8b126d4fe"
    ],
@@ -4229,7 +4809,7 @@
     ],
     "cashflow": -319.38,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.292,
@@ -4248,7 +4828,7 @@
     2,
     41
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4259,7 +4839,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 125000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/4a7468c1-ba29-4f39-8ef5-0833b9d47329"
    ],
@@ -4273,7 +4853,7 @@
     "badges": [],
     "cashflow": -333.69,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 613,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.055,
@@ -4289,7 +4869,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4300,7 +4880,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 121000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/lunel-34400/TAPP394-967603"
    ],
@@ -4320,7 +4900,7 @@
     ],
     "cashflow": -73.16,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 305,
     "drapeaux_rouges": [
      "surface 37 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
@@ -4340,7 +4920,7 @@
     3,
     37
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4351,9 +4931,57 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 59900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-maison-t3-lunel-34400-0ba11154-f1a1-45b4-9698-0b267823a7a3/"
+   ],
+   "ville": "Lunel"
+  },
+  "lunel-20261202-001": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -264.56,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 36 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": -0.032,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 423,
+    "note": 26.9,
+    "prix_max_cf0": 30138,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0652
+   },
+   "cle": [
+    "34145",
+    3,
+    36
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 77900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 77900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/ag343966-519544148"
    ],
    "ville": "Lunel"
   },
@@ -4371,7 +4999,7 @@
     ],
     "cashflow": -264.33,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1186,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.303,
@@ -4389,7 +5017,7 @@
     2,
     36
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4400,7 +5028,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.orpi.com/annonce-vente-appartement-t2-mauguio-34130-a2fa14c8-a32e-4bab-9eb9-495f38a1cc07/"
    ],
@@ -4416,7 +5044,7 @@
     ],
     "cashflow": -315.68,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.13,
@@ -4434,7 +5062,7 @@
     4,
     60
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4445,7 +5073,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/2d71e674-971e-47f5-97c4-a6877d3df68b"
    ],
@@ -4463,7 +5091,7 @@
     ],
     "cashflow": -262.15,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
@@ -4483,7 +5111,7 @@
     3,
     73
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-046",
     "nimes-20261201-096"
@@ -4497,7 +5125,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 116000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/3ca59a1a-d3d1-4858-ace8-5fa20a62d3c2"
    ],
@@ -4513,7 +5141,7 @@
     ],
     "cashflow": -472.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 925,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.431,
@@ -4531,7 +5159,7 @@
     2,
     37
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-009",
     "nimes-20261201-024"
@@ -4545,7 +5173,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 125000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/df802861-56e2-4943-983c-453d89b641d3"
    ],
@@ -4562,7 +5190,7 @@
     ],
     "cashflow": -403.84,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
@@ -4582,7 +5210,7 @@
     3,
     62
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-021",
     "nimes-20261201-025",
@@ -4598,7 +5226,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 122000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.best-home.fr/vente/1-nimes/appartement/4721-sous-promesse-par-nos-soins"
    ],
@@ -4614,7 +5242,7 @@
     ],
     "cashflow": -229.8,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.025,
@@ -4632,7 +5260,7 @@
     2,
     34
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-054"
    ],
@@ -4645,7 +5273,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 77000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.bienurbain-immobilier.com/vente/appartement-t2-2-pieces-nimes-30000,VA2246"
    ],
@@ -4662,7 +5290,7 @@
     ],
     "cashflow": -347.15,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1344,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.016,
@@ -4680,7 +5308,7 @@
     4,
     63
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4691,7 +5319,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 126000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2064065"
    ],
@@ -4710,7 +5338,7 @@
     ],
     "cashflow": -160.8,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 484,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.153,
@@ -4728,7 +5356,7 @@
     1,
     39
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-075"
    ],
@@ -4741,7 +5369,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1967066"
    ],
@@ -4758,7 +5386,7 @@
     ],
     "cashflow": -423.96,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1253,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.396,
@@ -4776,7 +5404,7 @@
     3,
     47
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -4787,7 +5415,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 127000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2150630"
    ],
@@ -4803,7 +5431,7 @@
     ],
     "cashflow": -488.45,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1267,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.61,
@@ -4821,7 +5449,7 @@
     2,
     38
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-003",
     "nimes-20261201-024"
@@ -4835,7 +5463,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 128000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2148025"
    ],
@@ -4851,7 +5479,7 @@
     ],
     "cashflow": -461.64,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1048,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.228,
@@ -4870,7 +5498,7 @@
     3,
     53
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-105"
    ],
@@ -4883,7 +5511,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 127000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2143520"
    ],
@@ -4899,7 +5527,7 @@
     ],
     "cashflow": -191.23,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1735,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.102,
@@ -4917,7 +5545,7 @@
     4,
     71
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-044"
    ],
@@ -4930,7 +5558,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1932773"
    ],
@@ -4946,7 +5574,7 @@
     ],
     "cashflow": -372.74,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 666,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.317,
@@ -4964,7 +5592,7 @@
     2,
     41
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-020",
     "nimes-20261201-032",
@@ -4981,7 +5609,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1969037"
    ],
@@ -4997,7 +5625,7 @@
     ],
     "cashflow": -273.4,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1239,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.006,
@@ -5015,7 +5643,7 @@
     2,
     43
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-101"
    ],
@@ -5028,7 +5656,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1874361"
    ],
@@ -5045,7 +5673,7 @@
     ],
     "cashflow": -170.06,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 640,
     "drapeaux_rouges": [
      "Honoraires : à la charge du vendeur selon iad, à la charge de l'acquéreur (4 000 € inclus) selon l'annonce Superimmo du même bien : à clarifier."
@@ -5065,7 +5693,7 @@
     2,
     39
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -5076,7 +5704,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 75000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2160927"
    ],
@@ -5093,7 +5721,7 @@
     ],
     "cashflow": -331.43,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 307,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.228,
@@ -5111,7 +5739,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-028",
     "nimes-20261201-078",
@@ -5126,7 +5754,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 120000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2142794"
    ],
@@ -5142,7 +5770,7 @@
     ],
     "cashflow": -254.49,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3711,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.051,
@@ -5160,7 +5788,7 @@
     4,
     74
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-045",
     "nimes-20261201-084"
@@ -5174,7 +5802,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 108000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2118883"
    ],
@@ -5192,7 +5820,7 @@
     ],
     "cashflow": -234.05,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2292,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.2,
@@ -5210,7 +5838,7 @@
     2,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-014"
    ],
@@ -5223,7 +5851,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2117378"
    ],
@@ -5240,7 +5868,7 @@
     ],
     "cashflow": -259.8,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1719,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.323,
@@ -5258,7 +5886,7 @@
     3,
     77
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-022"
    ],
@@ -5271,7 +5899,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2112254"
    ],
@@ -5287,7 +5915,7 @@
     ],
     "cashflow": -144.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2598,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.104,
@@ -5305,7 +5933,7 @@
     3,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-026",
     "nimes-20261201-061",
@@ -5320,7 +5948,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2092656"
    ],
@@ -5334,7 +5962,7 @@
     "badges": [],
     "cashflow": -381.86,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 413,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.234,
@@ -5350,7 +5978,7 @@
     2,
     42
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-012",
     "nimes-20261201-032",
@@ -5366,7 +5994,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 116000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/64b99d2a-9ecb-4457-b35a-0412553b336f"
    ],
@@ -5382,7 +6010,7 @@
     ],
     "cashflow": -241.81,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1228,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.095,
@@ -5400,7 +6028,7 @@
     3,
     63
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-004",
     "nimes-20261201-025",
@@ -5417,7 +6045,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2091245"
    ],
@@ -5434,7 +6062,7 @@
     ],
     "cashflow": -330.37,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1719,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.278,
@@ -5452,7 +6080,7 @@
     3,
     78
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-018"
    ],
@@ -5465,7 +6093,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2084502"
    ],
@@ -5481,7 +6109,7 @@
     ],
     "cashflow": -298.42,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1388,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.047,
@@ -5499,7 +6127,7 @@
     2,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-062"
    ],
@@ -5512,7 +6140,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 114500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2065685"
    ],
@@ -5528,7 +6156,7 @@
     ],
     "cashflow": -448.05,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 725,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.303,
@@ -5546,7 +6174,7 @@
     2,
     37
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-003",
     "nimes-20261201-009"
@@ -5560,7 +6188,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 114900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2048942"
    ],
@@ -5577,7 +6205,7 @@
     ],
     "cashflow": -249.79,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2589,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
@@ -5597,7 +6225,7 @@
     3,
     63
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-021",
     "nimes-20261201-055",
@@ -5613,7 +6241,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 105000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2113185"
    ],
@@ -5629,7 +6257,7 @@
     ],
     "cashflow": -176.63,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1588,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.441,
@@ -5645,7 +6273,7 @@
     3,
     69
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-019",
     "nimes-20261201-061",
@@ -5661,7 +6289,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 92000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://homki-immobilier.com/details-bien/23907"
    ],
@@ -5677,7 +6305,7 @@
     ],
     "cashflow": -263.5,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 570,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.086,
@@ -5695,7 +6323,7 @@
     2,
     49
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-048",
     "nimes-20261201-100"
@@ -5709,7 +6337,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2155391"
    ],
@@ -5725,7 +6353,7 @@
     ],
     "cashflow": -363.99,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 212,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.178,
@@ -5744,7 +6372,7 @@
     2,
     44
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-015",
     "nimes-20261201-029",
@@ -5760,7 +6388,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 112000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/79f6e632-1ca6-43b1-a4a1-72bfba15e3b9"
    ],
@@ -5776,7 +6404,7 @@
     ],
     "cashflow": -266.87,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1180,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.23,
@@ -5794,7 +6422,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-028",
     "nimes-20261201-033",
@@ -5813,7 +6441,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 100000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2139150"
    ],
@@ -5829,7 +6457,7 @@
     ],
     "cashflow": -289.76,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1479,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.125,
@@ -5847,7 +6475,7 @@
     4,
     65
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-034"
    ],
@@ -5860,7 +6488,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2094274"
    ],
@@ -5877,7 +6505,7 @@
     ],
     "cashflow": -270.25,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1209,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.17,
@@ -5895,7 +6523,7 @@
     4,
     67
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-060",
     "nimes-20261201-085",
@@ -5910,7 +6538,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 108000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2091109"
    ],
@@ -5926,7 +6554,7 @@
     ],
     "cashflow": -362.35,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3419,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.198,
@@ -5944,7 +6572,7 @@
     2,
     41
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-012",
     "nimes-20261201-020",
@@ -5961,7 +6589,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2081156"
    ],
@@ -5979,7 +6607,7 @@
     ],
     "cashflow": -179.54,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 440,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.061,
@@ -5997,7 +6625,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-029",
     "nimes-20261201-050",
@@ -6015,7 +6643,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 96000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2050296"
    ],
@@ -6031,7 +6659,7 @@
     ],
     "cashflow": -264.34,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1127,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.141,
@@ -6049,7 +6677,7 @@
     4,
     64
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-030"
    ],
@@ -6062,7 +6690,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2163205"
    ],
@@ -6078,7 +6706,7 @@
     ],
     "cashflow": -241.5,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1269,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.198,
@@ -6096,7 +6724,7 @@
     3,
     53
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-041",
     "nimes-20261201-071",
@@ -6111,7 +6739,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2148830"
    ],
@@ -6130,7 +6758,7 @@
     ],
     "cashflow": -33.28,
     "classement": "À surveiller",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1924,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé.",
@@ -6151,7 +6779,7 @@
     3,
     62
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6162,7 +6790,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 70000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2117772"
    ],
@@ -6179,7 +6807,7 @@
     ],
     "cashflow": -275.05,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 513,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.011,
@@ -6197,7 +6825,7 @@
     3,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6208,7 +6836,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2096393"
    ],
@@ -6224,7 +6852,7 @@
     ],
     "cashflow": -371.71,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1866,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.178,
@@ -6242,7 +6870,7 @@
     3,
     56
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6253,7 +6881,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2126152"
    ],
@@ -6269,7 +6897,7 @@
     ],
     "cashflow": -341.32,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 558,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.149,
@@ -6287,7 +6915,7 @@
     2,
     42
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-012",
     "nimes-20261201-020",
@@ -6303,7 +6931,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 108000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2094340"
    ],
@@ -6319,7 +6947,7 @@
     ],
     "cashflow": -364.44,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1060,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.004,
@@ -6337,7 +6965,7 @@
     3,
     50
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6348,7 +6976,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2089587"
    ],
@@ -6365,7 +6993,7 @@
     ],
     "cashflow": -225.71,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1853,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.231,
@@ -6383,7 +7011,7 @@
     3,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-035",
     "nimes-20261201-082",
@@ -6399,7 +7027,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 88000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r1979952"
    ],
@@ -6417,7 +7045,7 @@
     ],
     "cashflow": -295.37,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 628,
     "drapeaux_rouges": [
      "Annonce introuvable sur iadfrance.fr le 2026-12-01 (redirection vers la liste) : probablement retirée ou vendue."
@@ -6437,7 +7065,7 @@
     3,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6448,7 +7076,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 120000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2057717"
    ],
@@ -6465,7 +7093,7 @@
     ],
     "cashflow": -146.48,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1719,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
@@ -6485,7 +7113,7 @@
     4,
     94
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6496,7 +7124,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2051857"
    ],
@@ -6513,7 +7141,7 @@
     ],
     "cashflow": -252.7,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1568,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.163,
@@ -6531,7 +7159,7 @@
     4,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-011"
    ],
@@ -6544,7 +7172,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 102000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/30bfbf52-e82a-4e7b-a3d8-4da3b3db961b"
    ],
@@ -6560,7 +7188,7 @@
     ],
     "cashflow": -288.55,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3053,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.296,
@@ -6578,7 +7206,7 @@
     4,
     75
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-016"
    ],
@@ -6591,7 +7219,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 122000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2052372"
    ],
@@ -6607,7 +7235,7 @@
     ],
     "cashflow": -239.56,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2620,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.412,
@@ -6625,7 +7253,7 @@
     3,
     72
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-002",
     "nimes-20261201-096"
@@ -6639,7 +7267,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2047902"
    ],
@@ -6655,7 +7283,7 @@
     ],
     "cashflow": -354.51,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1950,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.129,
@@ -6673,7 +7301,7 @@
     3,
     61
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-004",
     "nimes-20261201-059"
@@ -6687,7 +7315,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 118000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/7e262917-5795-4b7b-9d55-e9f6ab1317a9"
    ],
@@ -6703,7 +7331,7 @@
     ],
     "cashflow": -267.29,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 240,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.009,
@@ -6721,7 +7349,7 @@
     2,
     48
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-027"
    ],
@@ -6734,7 +7362,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 108000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2157191"
    ],
@@ -6750,7 +7378,7 @@
     ],
     "cashflow": -172.32,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3717,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.376,
@@ -6768,7 +7396,7 @@
     3,
     59
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-063",
     "nimes-20261201-103"
@@ -6782,7 +7410,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2111009"
    ],
@@ -6798,7 +7426,7 @@
     ],
     "cashflow": -343.37,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1049,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.079,
@@ -6816,7 +7444,7 @@
     2,
     46
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-029",
     "nimes-20261201-033",
@@ -6835,7 +7463,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2103174"
    ],
@@ -6852,7 +7480,7 @@
     ],
     "cashflow": -291.14,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1279,
     "drapeaux_rouges": [
      "surface 33 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
@@ -6873,7 +7501,7 @@
     3,
     33
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6884,7 +7512,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 75000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2085263"
    ],
@@ -6902,7 +7530,7 @@
     ],
     "cashflow": -344.51,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 729,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.212,
@@ -6920,7 +7548,7 @@
     2,
     64
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6931,7 +7559,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 117000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2080634"
    ],
@@ -6947,7 +7575,7 @@
     ],
     "cashflow": -146.34,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2593,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.056,
@@ -6965,7 +7593,7 @@
     2,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -6976,7 +7604,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2077667"
    ],
@@ -6994,7 +7622,7 @@
     ],
     "cashflow": -139.79,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 440,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.022,
@@ -7012,7 +7640,7 @@
     2,
     33
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-005"
    ],
@@ -7025,7 +7653,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 76000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2050294"
    ],
@@ -7042,7 +7670,7 @@
     ],
     "cashflow": -180.56,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2282,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.261,
@@ -7060,7 +7688,7 @@
     3,
     63
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-021",
     "nimes-20261201-025",
@@ -7075,7 +7703,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 96400,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/06ab82e8-cefe-4a98-96be-9d4cb70b4a01"
    ],
@@ -7095,7 +7723,7 @@
     ],
     "cashflow": -51.65,
     "classement": "À surveiller",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
@@ -7115,7 +7743,7 @@
     3,
     72
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-079"
    ],
@@ -7128,7 +7756,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2098453"
    ],
@@ -7146,7 +7774,7 @@
     ],
     "cashflow": -9.31,
     "classement": "À surveiller",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3721,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.094,
@@ -7164,7 +7792,7 @@
     3,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -7175,7 +7803,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 51000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.iadfrance.fr/annonce/a/r2080438"
    ],
@@ -7191,7 +7819,7 @@
     ],
     "cashflow": -186.21,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.109,
@@ -7209,7 +7837,7 @@
     4,
     62
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -7220,7 +7848,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/94f762ed-2e5d-4416-b3c2-d12ef05a9b2a"
    ],
@@ -7236,7 +7864,7 @@
     ],
     "cashflow": -268.82,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.09,
@@ -7254,7 +7882,7 @@
     3,
     61
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-004",
     "nimes-20261201-047"
@@ -7268,7 +7896,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/9b4f652e-9683-4ff2-912a-cc837b30ae36"
    ],
@@ -7285,7 +7913,7 @@
     ],
     "cashflow": -188.13,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.074,
@@ -7303,7 +7931,7 @@
     4,
     66
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-030",
     "nimes-20261201-031",
@@ -7318,7 +7946,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/79bcbe13-b322-48c3-a6ea-fc9786aa8a81"
    ],
@@ -7334,7 +7962,7 @@
     ],
     "cashflow": -245.94,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.306,
@@ -7350,7 +7978,7 @@
     3,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-019",
     "nimes-20261201-026",
@@ -7365,7 +7993,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.ddm-immobilier.com/vente/439-nimes/appartement/1906-appartement-traversant-de-type-t3-70-m"
    ],
@@ -7382,7 +8010,7 @@
     ],
     "cashflow": -327.57,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (mention légale de l'annonce) : à identifier avant toute offre."
@@ -7402,7 +8030,7 @@
     2,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-023"
    ],
@@ -7415,7 +8043,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/0f8a0499-2c27-46ef-b7ae-f8023bf65bbf"
    ],
@@ -7433,7 +8061,7 @@
     ],
     "cashflow": -173.46,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.248,
@@ -7451,7 +8079,7 @@
     3,
     58
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-049",
     "nimes-20261201-102"
@@ -7465,7 +8093,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/ab46900b-6728-41fd-9927-06b7bf310e6a"
    ],
@@ -7481,7 +8109,7 @@
     ],
     "cashflow": -328.43,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.067,
@@ -7499,7 +8127,7 @@
     2,
     42
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-013",
     "nimes-20261201-032",
@@ -7514,7 +8142,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/c1ae04d6-9dc2-4e2f-a0fa-9e5554eaeb44"
    ],
@@ -7530,7 +8158,7 @@
     ],
     "cashflow": -275.73,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.191,
@@ -7548,7 +8176,7 @@
     2,
     30
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-081"
    ],
@@ -7561,7 +8189,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 79000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/2666be7a-7163-4405-9c3c-58ec4fba3b0b"
    ],
@@ -7578,7 +8206,7 @@
     ],
     "cashflow": -200.01,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.278,
@@ -7597,7 +8225,7 @@
     3,
     70
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-019",
     "nimes-20261201-026",
@@ -7612,7 +8240,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/53617c43-fae7-4470-958b-5903395613ac"
    ],
@@ -7628,7 +8256,7 @@
     ],
     "cashflow": -323.99,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.304,
@@ -7646,7 +8274,7 @@
     1,
     36
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -7657,7 +8285,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/3df0c725-7300-4525-881a-a2f3ddc3ac07"
    ],
@@ -7675,7 +8303,7 @@
     ],
     "cashflow": -55.86,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [
      "Vente interactive : le prix affiché est un prix de première offre, le prix final peut être plus élevé."
@@ -7695,7 +8323,7 @@
     2,
     41
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -7706,7 +8334,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 57000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/0e41b807-625d-47ca-ae30-7308e1ae015d"
    ],
@@ -7722,7 +8350,7 @@
     ],
     "cashflow": -440.63,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.383,
@@ -7740,7 +8368,7 @@
     2,
     40
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-012",
     "nimes-20261201-032"
@@ -7754,7 +8382,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 124000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/fc1ca948-2fb3-41ca-9f1e-5223edda7b2a"
    ],
@@ -7770,7 +8398,7 @@
     ],
     "cashflow": -186.14,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.045,
@@ -7789,7 +8417,7 @@
     1,
     31
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -7800,7 +8428,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 75000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/1b87b8ea-2966-4fa4-8ef7-28d94cc64749"
    ],
@@ -7816,7 +8444,7 @@
     ],
     "cashflow": -246.21,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.066,
@@ -7834,7 +8462,7 @@
     3,
     52
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-035",
     "nimes-20261201-073"
@@ -7848,7 +8476,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/3d8757f8-16ed-460f-83db-ea58143f14c6"
    ],
@@ -7865,7 +8493,7 @@
     ],
     "cashflow": -177.19,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.229,
@@ -7883,7 +8511,7 @@
     3,
     63
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-025",
     "nimes-20261201-055"
@@ -7897,7 +8525,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 95000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/2004bab5-936f-444f-a3b7-30e29578cb9d"
    ],
@@ -7914,7 +8542,7 @@
     ],
     "cashflow": -196.37,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.028,
@@ -7932,7 +8560,7 @@
     3,
     52
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-035",
     "nimes-20261201-071"
@@ -7946,7 +8574,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/0dbe575e-cdeb-4784-a764-3e21385d7f70"
    ],
@@ -7962,7 +8590,7 @@
     ],
     "cashflow": -258.89,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.098,
@@ -7980,7 +8608,7 @@
     2,
     57
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -7991,7 +8619,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/0d90d38b-51b9-4f6e-91de-7fecda909bc8"
    ],
@@ -8007,7 +8635,7 @@
     ],
     "cashflow": -206.81,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.065,
@@ -8026,7 +8654,7 @@
     1,
     39
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-007"
    ],
@@ -8039,7 +8667,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 84800,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.jinka.fr/ad/5a3f743e-917c-4bcd-a785-245bf23b23e1"
    ],
@@ -8053,7 +8681,7 @@
     "badges": [],
     "cashflow": -243.69,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1243,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.005,
@@ -8069,7 +8697,7 @@
     2,
     46
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-029",
     "nimes-20261201-033",
@@ -8088,7 +8716,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 93000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-46m-nimes-30000-x11vz9f"
    ],
@@ -8105,7 +8733,7 @@
     ],
     "cashflow": -303.13,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1406,
     "drapeaux_rouges": [
      "DPE F : location interdite en 2028"
@@ -8123,7 +8751,7 @@
     2,
     38
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-014"
    ],
@@ -8136,7 +8764,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-38m-nimes-30900-x12l5wz"
    ],
@@ -8153,7 +8781,7 @@
     ],
     "cashflow": -265.8,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 519,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.039,
@@ -8172,7 +8800,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-015",
     "nimes-20261201-028",
@@ -8191,7 +8819,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 106000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-45m-nimes-30000-x12d8i3"
    ],
@@ -8208,7 +8836,7 @@
     ],
     "cashflow": -273.48,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2142,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.268,
@@ -8224,7 +8852,7 @@
     3,
     71
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -8235,7 +8863,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 77000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-71m-nimes-30000-x11e27y"
    ],
@@ -8251,7 +8879,7 @@
     ],
     "cashflow": -305.32,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 3049,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.191,
@@ -8270,7 +8898,7 @@
     4,
     77
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -8281,7 +8909,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-77m-nimes-30000-x10bed4"
    ],
@@ -8297,7 +8925,7 @@
     ],
     "cashflow": -323.08,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 270,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.259,
@@ -8315,7 +8943,7 @@
     2,
     31
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-065",
     "nimes-20261201-095"
@@ -8329,7 +8957,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 90000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-32m-nimes-30000-x12eqaq"
    ],
@@ -8349,7 +8977,7 @@
     ],
     "cashflow": -137.03,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Plusieurs lots de la même petite copropriété en vente simultanément (même vendeur probable) : demander la raison."
@@ -8369,7 +8997,7 @@
     3,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-041",
     "nimes-20261201-083",
@@ -8385,7 +9013,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x12co4t"
    ],
@@ -8406,7 +9034,7 @@
     ],
     "cashflow": -106.04,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Plusieurs lots de la même petite copropriété en vente simultanément (même vendeur probable) : demander la raison."
@@ -8426,7 +9054,7 @@
     3,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-082",
     "nimes-20261201-089"
@@ -8440,7 +9068,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 76000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x127qnx"
    ],
@@ -8454,7 +9082,7 @@
     "badges": [],
     "cashflow": -314.79,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1518,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.0,
@@ -8470,7 +9098,7 @@
     4,
     73
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-016"
    ],
@@ -8483,7 +9111,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 109000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-73m-nimes-30000-x122has"
    ],
@@ -8499,7 +9127,7 @@
     ],
     "cashflow": -296.76,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1274,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.147,
@@ -8517,7 +9145,7 @@
     4,
     67
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-031",
     "nimes-20261201-060",
@@ -8532,7 +9160,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-66m-nimes-30000-x11avs0"
    ],
@@ -8546,7 +9174,7 @@
     "badges": [],
     "cashflow": -221.57,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1458,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.121,
@@ -8562,7 +9190,7 @@
     2,
     45
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-033",
     "nimes-20261201-076"
@@ -8576,7 +9204,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-45m-nimes-30000-x11vuo4"
    ],
@@ -8592,7 +9220,7 @@
     ],
     "cashflow": -234.91,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2241,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.259,
@@ -8610,7 +9238,7 @@
     4,
     56
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -8621,7 +9249,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 79800,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x12k51s"
    ],
@@ -8637,7 +9265,7 @@
     ],
     "cashflow": -206.69,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2585,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.505,
@@ -8655,7 +9283,7 @@
     3,
     55
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-041",
     "nimes-20261201-082",
@@ -8671,7 +9299,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 89000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-55m-nimes-30000-x12g5ik"
    ],
@@ -8692,7 +9320,7 @@
     ],
     "cashflow": -54.1,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
@@ -8712,7 +9340,7 @@
     3,
     56
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-082",
     "nimes-20261201-083",
@@ -8727,7 +9355,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 76000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-56m-nimes-30000-x128d6c"
    ],
@@ -8748,7 +9376,7 @@
     ],
     "cashflow": -12.76,
     "classement": "À surveiller",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "surface 54 m² incohérente avec 1 pièce(s) : vérifier la surface Carrez"
@@ -8768,7 +9396,7 @@
     1,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -8779,7 +9407,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 75000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-54m-nimes-30000-x127qnw"
    ],
@@ -8798,7 +9426,7 @@
     ],
     "cashflow": -72.77,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
@@ -8818,7 +9446,7 @@
     1,
     32
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -8829,7 +9457,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 60000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-32m-nimes-30000-x127qn5"
    ],
@@ -8850,7 +9478,7 @@
     ],
     "cashflow": -78.25,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1161,
     "drapeaux_rouges": [
      "Annonce marquée « sous offre » / « sous promesse » : probablement plus disponible."
@@ -8870,7 +9498,7 @@
     1,
     37
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -8881,7 +9509,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 59000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-37m-nimes-30000-x127qn8"
    ],
@@ -8897,7 +9525,7 @@
     ],
     "cashflow": -394.14,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1664,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.168,
@@ -8915,7 +9543,7 @@
     4,
     68
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-031",
     "nimes-20261201-085"
@@ -8929,7 +9557,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-68m-nimes-30000-x11zrnu"
    ],
@@ -8945,7 +9573,7 @@
     ],
     "cashflow": -351.21,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1571,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.031,
@@ -8963,7 +9591,7 @@
     3,
     64
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-021",
     "nimes-20261201-025"
@@ -8977,7 +9605,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 120000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-64m-nimes-30000-x10bfrd"
    ],
@@ -8993,7 +9621,7 @@
     ],
     "cashflow": -357.14,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1159,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.263,
@@ -9011,7 +9639,7 @@
     2,
     30
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-081"
    ],
@@ -9024,7 +9652,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 97000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-30m-nimes-30000-x1001cp"
    ],
@@ -9040,7 +9668,7 @@
     ],
     "cashflow": -234.49,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 2621,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.412,
@@ -9058,7 +9686,7 @@
     3,
     72
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-002",
     "nimes-20261201-046"
@@ -9072,7 +9700,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-72m-nimes-30000-x10iryt"
    ],
@@ -9089,7 +9717,7 @@
     ],
     "cashflow": -202.3,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.079,
@@ -9107,7 +9735,7 @@
     2,
     52
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-104"
    ],
@@ -9120,7 +9748,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 106900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-52m-nimes-30000-x12gdk9"
    ],
@@ -9136,7 +9764,7 @@
     ],
     "cashflow": -192.11,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.161,
@@ -9152,7 +9780,7 @@
     2,
     47
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-050",
     "nimes-20261201-076"
@@ -9166,7 +9794,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87500,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-47m-nimes-30000-x10nli9"
    ],
@@ -9180,7 +9808,7 @@
     "badges": [],
     "cashflow": -337.31,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.272,
@@ -9196,7 +9824,7 @@
     2,
     34
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9207,7 +9835,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 96300,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-34m-nimes-30900-x12djk1"
    ],
@@ -9223,7 +9851,7 @@
     ],
     "cashflow": -224.49,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.111,
@@ -9241,7 +9869,7 @@
     2,
     50
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-027"
    ],
@@ -9254,7 +9882,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-50m-nimes-30000-x128hgg"
    ],
@@ -9271,7 +9899,7 @@
     ],
     "cashflow": -256.28,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.11,
@@ -9290,7 +9918,7 @@
     2,
     43
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-013"
    ],
@@ -9303,7 +9931,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 84900,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4634064"
    ],
@@ -9321,7 +9949,7 @@
     ],
     "cashflow": -152.55,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.313,
@@ -9340,7 +9968,7 @@
     3,
     57
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-063",
     "nimes-20261201-089"
@@ -9354,7 +9982,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 76000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4631874"
    ],
@@ -9371,7 +9999,7 @@
     ],
     "cashflow": -183.07,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.273,
@@ -9390,7 +10018,7 @@
     3,
     60
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-049"
    ],
@@ -9403,7 +10031,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 85000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4631875"
    ],
@@ -9420,7 +10048,7 @@
     ],
     "cashflow": -251.65,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.008,
@@ -9438,7 +10066,7 @@
     2,
     51
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-097",
     "nimes-20261201-100"
@@ -9452,7 +10080,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 115000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4376256"
    ],
@@ -9468,7 +10096,7 @@
     ],
     "cashflow": -407.9,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.119,
@@ -9487,7 +10115,7 @@
     3,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-010"
    ],
@@ -9500,7 +10128,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 119000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4352475"
    ],
@@ -9516,7 +10144,7 @@
     ],
     "cashflow": -491.06,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.64,
@@ -9534,7 +10162,7 @@
     2,
     34
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9545,7 +10173,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 125000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4352472"
    ],
@@ -9561,7 +10189,7 @@
     ],
     "cashflow": -315.65,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.032,
@@ -9580,7 +10208,7 @@
     2,
     46
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-015",
     "nimes-20261201-029",
@@ -9598,7 +10226,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 106000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4617548"
    ],
@@ -9614,7 +10242,7 @@
     ],
     "cashflow": -311.09,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": 1263,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.098,
@@ -9632,7 +10260,7 @@
     3,
     47
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9643,7 +10271,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 99000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://gensdeconfiance.com/fr/annonce/coup-de-coeur-a-nimes-appartement-t3-en-duplex-refait-a-neuf-esprit-maison-de-ville-a-800-m-des-arenes-7131e5e"
    ],
@@ -9659,7 +10287,7 @@
     ],
     "cashflow": -300.11,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.213,
@@ -9675,7 +10303,7 @@
     3,
     68
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [
     "nimes-20261201-026"
    ],
@@ -9688,9 +10316,1410 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 105000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://gensdeconfiance.com/fr/annonce/t3-lumineux-montcalm-nimes-centre-limite-ecusson-a83eb56"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-001": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -405.02,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.103,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 564,
+    "note": 21.0,
+    "prix_max_cf0": 46443,
+    "raison": "Cash-flow -405 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0566
+   },
+   "cle": [
+    "30189",
+    3,
+    55
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-038",
+    "nimes-20261201-105"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 119500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 119500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.lesiteimmo.com/acheter/appartement-3pieces/nimes-30000/34161915"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-002": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
+    "cashflow": -286.34,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.067,
+    "infos_manquantes": [],
+    "loyer_retenu": 490,
+    "note": 24.0,
+    "prix_max_cf0": 43307,
+    "raison": "Cash-flow -286 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0619
+   },
+   "cle": [
+    "30189",
+    2,
+    40
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-017",
+    "nimes-20261201-032"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/51ccb414-55ba-4fc7-9e11-0457386d34a1"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-003": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -283.96,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.129,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 650,
+    "note": 33.7,
+    "prix_max_cf0": 57736,
+    "raison": "Cash-flow -284 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0715
+   },
+   "cle": [
+    "30189",
+    2,
+    56
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-074"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 109000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 109000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.paruvendu.fr/immobilier/vente/appartement/1297829088A1KIVHAP000"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-004": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -185.79,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.339,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 758,
+    "note": 36.0,
+    "prix_max_cf0": 67461,
+    "raison": "Cash-flow -186 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0901
+   },
+   "cle": [
+    "30189",
+    3,
+    78
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-018"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 101000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 101000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-78m-nimes-30900-x10a51d"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-005": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -247.98,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.072,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 380,
+    "note": 22.7,
+    "prix_max_cf0": 28536,
+    "raison": "Cash-flow -248 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0621
+   },
+   "cle": [
+    "30189",
+    2,
+    31
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-065"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 73300,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 73300,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.lamy-immobilier.fr/acheter/acheter-un-bien/annonces-de-biens-a-vendre/occitanie/gard-30/nimes-30000/appartement-nimes-30000-gb00239242"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-006": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
+    "cashflow": -275.34,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.098,
+    "infos_manquantes": [],
+    "loyer_retenu": 574,
+    "note": 31.9,
+    "prix_max_cf0": 49294,
+    "raison": "Cash-flow -275 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0696
+   },
+   "cle": [
+    "30189",
+    3,
+    56
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-082",
+    "nimes-20261201-088"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://fg-immo.fr/fr/propriete/vente+appartement+nimes+appartement-avec-pierres-poutres-et-charme-de-l-ancien-+86366638"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-007": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 559 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -268.07,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.046,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 559,
+    "note": 24.2,
+    "prix_max_cf0": 52432,
+    "raison": "Cash-flow -268 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0611
+   },
+   "cle": [
+    "30189",
+    2,
+    47
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-048",
+    "nimes-20261201-050",
+    "nimes-20261201-107"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 109900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 109900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.paruvendu.fr/immobilier/vente/appartement/1291890920A1KIVHAP000"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-008": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 576 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -235.0,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.063,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 576,
+    "note": 31.8,
+    "prix_max_cf0": 54121,
+    "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0661
+   },
+   "cle": [
+    "30189",
+    2,
+    50
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-027",
+    "nimes-20261201-100",
+    "nimes-20261201-104"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 104500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 104500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.paruvendu.fr/immobilier/vente/appartement/1291849951A1KIVHAP000"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-009": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -227.58,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.162,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 631,
+    "note": 36.0,
+    "prix_max_cf0": 57913,
+    "raison": "Cash-flow -228 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0765
+   },
+   "cle": [
+    "30189",
+    2,
+    53
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-097"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 99000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 99000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/century-21-202_3681_5586"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-010": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -467.22,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.537,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 416,
+    "note": 20.0,
+    "prix_max_cf0": 32655,
+    "raison": "Cash-flow -467 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0427
+   },
+   "cle": [
+    "30189",
+    2,
+    34
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-106"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 117000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 117000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/hektor-augusteimmobilier-61"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-011": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -56.7,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.462,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 594,
+    "note": 33.0,
+    "prix_max_cf0": 49759,
+    "raison": "Cash-flow -57 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1189
+   },
+   "cle": [
+    "30189",
+    3,
+    58
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 60000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 60000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.atrium-immo.com/vente/1-nimes/appartement/t3/2338-appartement-t3-de-58-m-a-renover-quartier-richelieu-nimes/"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-012": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -191.94,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 70 m² incohérente avec 2 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": -0.36,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 735,
+    "note": 35.0,
+    "prix_max_cf0": 65251,
+    "raison": "Cash-flow -192 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0883
+   },
+   "cle": [
+    "30189",
+    2,
+    70
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 99900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 99900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.lesiteimmo.com/acheter/appartement-2pieces/nimes-30900/34298622"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-013": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -182.18,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.152,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 466,
+    "note": 34.0,
+    "prix_max_cf0": 38111,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0787
+   },
+   "cle": [
+    "30189",
+    2,
+    38
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-014"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 71000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 71000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/ag301837-546053759"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-014": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 430 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [],
+    "cashflow": -288.77,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.123,
+    "infos_manquantes": [],
+    "loyer_retenu": 430,
+    "note": 33.4,
+    "prix_max_cf0": 23184,
+    "raison": "Cash-flow -289 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0649
+   },
+   "cle": [
+    "30189",
+    2,
+    41
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-017"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 79500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 79500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/laforet-immo-facile-52942963"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-015": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -293.55,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.03,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 539,
+    "note": 25.2,
+    "prix_max_cf0": 48009,
+    "raison": "Cash-flow -294 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.064
+   },
+   "cle": [
+    "30189",
+    2,
+    44
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-028",
+    "nimes-20261201-029",
+    "nimes-20261201-033",
+    "nimes-20261201-078"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 101000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 101000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.bienici.com/annonce/ag301837-554441081"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-016": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 585 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -301.83,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.127,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 585,
+    "note": 33.6,
+    "prix_max_cf0": 48460,
+    "raison": "Cash-flow -302 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.063
+   },
+   "cle": [
+    "30189",
+    3,
+    65
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-094"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 111500,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 111500,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-65m-nimes-30900-x11zic8"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-017": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -267.92,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.064,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 587,
+    "note": 30.8,
+    "prix_max_cf0": 51636,
+    "raison": "Cash-flow -268 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0704
+   },
+   "cle": [
+    "30189",
+    2,
+    48
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-027",
+    "nimes-20261201-048",
+    "nimes-20261201-098",
+    "nimes-20261202-007"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 100000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 100000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2524-nimes-grand-rue-p2-47-72-m-rdc-100-000.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-018": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -451.12,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.328,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 514,
+    "note": 14.0,
+    "prix_max_cf0": 43564,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0494
+   },
+   "cle": [
+    "30189",
+    2,
+    42
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-012",
+    "nimes-20261201-020",
+    "nimes-20261201-032",
+    "nimes-20261201-039"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 125000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 125000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2484-quartier-des-7-collines-p2-loue-de-42-m-environ-au-dernier-etage-d-une-residence-securisee-avec-terrasse-de.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-019": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 674 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -212.5,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.401,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 674,
+    "note": 30.0,
+    "prix_max_cf0": 49446,
+    "raison": "Cash-flow -213 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0851
+   },
+   "cle": [
+    "30189",
+    3,
+    81
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 95000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 95000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/412-est-de-nimes-dans-copropriete-securisee-p3-p4-en-tres-bon-etat-comme-neuf-de-81-m-expose-sud-ouest.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-020": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -221.07,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.117,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 544,
+    "note": 31.0,
+    "prix_max_cf0": 47092,
+    "raison": "Cash-flow -221 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.075
+   },
+   "cle": [
+    "30189",
+    2,
+    44
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-013",
+    "nimes-20261201-029",
+    "nimes-20261201-033",
+    "nimes-20261201-086",
+    "nimes-20261201-101"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 87000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 87000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2570-entre-carnot-et-l-esplanade-p2-44-4-m-en-cours-de-renovation.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-021": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -312.62,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.068,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 514,
+    "note": 21.9,
+    "prix_max_cf0": 43563,
+    "raison": "Cash-flow -313 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0617
+   },
+   "cle": [
+    "30189",
+    2,
+    42
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-012",
+    "nimes-20261201-013",
+    "nimes-20261201-032",
+    "nimes-20261201-039",
+    "nimes-20261201-064"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 100000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 100000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2517-proche-jean-jaures-p2-de-42-en-rdc-renove.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-022": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -182.11,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.012,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 512,
+    "note": 22.3,
+    "prix_max_cf0": 42119,
+    "raison": "Cash-flow -182 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0818
+   },
+   "cle": [
+    "30189",
+    1,
+    32
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-070"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 75000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 75000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2543-studio-avec-balcon-et-vue-degagee-quartier-arenes-place-montcalm.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-023": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -328.45,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.074,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 766,
+    "note": 23.4,
+    "prix_max_cf0": 65709,
+    "raison": "Cash-flow -328 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0735
+   },
+   "cle": [
+    "30189",
+    4,
+    83
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 125000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 125000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2466-appartement-esprit-maison-a-renover-ideal-investisseur-ou-primo-accedant.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-024": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas"
+    ],
+    "cashflow": -113.17,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.328,
+    "infos_manquantes": [],
+    "loyer_retenu": 676,
+    "note": 35.0,
+    "prix_max_cf0": 69570,
+    "raison": "Cash-flow -113 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0901
+   },
+   "cle": [
+    "30189",
+    2,
+    60
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 90000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 90000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.alogna-immobilier.com/2567-quatrieme-etage-au-halles.html"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-025": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 673 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Charges de copro anormalement basses (6 €/m²/an) : vérifier."
+    ],
+    "badges": [
+     "à négocier"
+    ],
+    "cashflow": -76.3,
+    "classement": "À surveiller",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.281,
+    "infos_manquantes": [],
+    "loyer_retenu": 673,
+    "note": 22.0,
+    "prix_max_cf0": 86125,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 86 125 € (-14% vs affiché) ; note 22/100.",
+    "rendement_brut": 0.0808
+   },
+   "cle": [
+    "30189",
+    2,
+    35
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-099"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 99900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 99900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.laforet.com/agence-immobiliere/nimes/acheter/nimes/appartement-2-pieces-53048224"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-026": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -280.38,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.021,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 701,
+    "note": 28.3,
+    "prix_max_cf0": 70281,
+    "raison": "Cash-flow -280 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0696
+   },
+   "cle": [
+    "30189",
+    4,
+    76
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-045",
+    "nimes-20261201-080"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 120900,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 120900,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/0bb26c2a-ddb1-4274-bd48-4f659483d9fd"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-027": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -279.35,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.031,
+    "infos_manquantes": [
+     "taxe foncière"
+    ],
+    "loyer_retenu": 713,
+    "note": 29.9,
+    "prix_max_cf0": 71273,
+    "raison": "Cash-flow -279 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0703
+   },
+   "cle": [
+    "30189",
+    4,
+    77
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-080",
+    "nimes-20261202-026"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 121700,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 121700,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.jinka.fr/ad/b359bb26-fcd9-4212-9d0d-416cf74b246f"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-028": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -272.72,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.163,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 813,
+    "note": 28.0,
+    "prix_max_cf0": 70566,
+    "raison": "Cash-flow -273 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0814
+   },
+   "cle": [
+    "30189",
+    4,
+    88
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 119800,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 119800,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-88m-nimes-30000-x10hoxq"
+   ],
+   "ville": "Nîmes"
+  },
+  "nimes-20261202-029": {
+   "analyse": {
+    "alertes": [
+     "Vendu loué : loyer réel 565 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -301.79,
+    "classement": "Poubelle",
+    "date": "2026-12-02",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.384,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 565,
+    "note": 15.0,
+    "prix_max_cf0": 52518,
+    "raison": "Cash-flow -302 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0634
+   },
+   "cle": [
+    "30189",
+    2,
+    35
+   ],
+   "derniere_vue": "2026-12-02",
+   "doublons_possibles": [
+    "nimes-20261201-099",
+    "nimes-20261202-010",
+    "nimes-20261202-025"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "prix": 107000,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-02",
+   "prix": 107000,
+   "statut": "nouvelle",
+   "urls": [
+    "https://www.superimmo.com/annonces/achat-appartement-34m-nimes-30000-x12it0y"
    ],
    "ville": "Nîmes"
   },
@@ -9706,7 +11735,7 @@
     ],
     "cashflow": -265.21,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": null,
@@ -9725,7 +11754,7 @@
     2,
     34
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9736,7 +11765,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 110000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.fnaim.fr/annonce-immobiliere/53165741/17-acheter-appartement-st-aunes-34130.htm"
    ],
@@ -9755,7 +11784,7 @@
     ],
     "cashflow": -32.28,
     "classement": "À surveiller",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": null,
@@ -9774,7 +11803,7 @@
     3,
     48
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9785,7 +11814,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 50000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.superimmo.com/annonces/achat-appartement-48m-saint-nazaire-30200-x10tcge"
    ],
@@ -9803,7 +11832,7 @@
     ],
     "cashflow": -255.45,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": null,
@@ -9821,7 +11850,7 @@
     2,
     31
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9832,7 +11861,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 93000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.paruvendu.fr/immobilier/vente/appartement/1287918671A1KIVHAP000"
    ],
@@ -9850,7 +11879,7 @@
     ],
     "cashflow": -173.88,
     "classement": "Poubelle",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": null,
@@ -9868,7 +11897,7 @@
     2,
     54
    ],
-   "derniere_vue": "2026-12-01",
+   "derniere_vue": "2026-12-02",
    "doublons_possibles": [],
    "evenements": [
     {
@@ -9879,7 +11908,7 @@
    ],
    "premiere_vue": "2026-12-01",
    "prix": 87000,
-   "statut": "nouvelle",
+   "statut": "vue",
    "urls": [
     "https://www.fnaim.fr/annonce-immobiliere/52418406/17-acheter-appartement-sete-34200.htm"
    ],

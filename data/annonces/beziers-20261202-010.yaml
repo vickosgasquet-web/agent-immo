@@ -1,0 +1,58 @@
+id: beziers-20261202-010
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110323531.html
+  site: lefigaro (immobilier)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/f0abbd37-3463-493f-b891-9106ec389e3b
+faits:
+  titre: Appartement 1 pièce 36 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 77000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 36
+  pieces: 1
+  etage: 2
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: aucun annoncé (« installation immédiate »)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Studio de 36 m² au 2e étage d'une résidence sécurisée avec ascenseur, entrée indépendante
+    fermée, à 10 min des plages ; annoncé sans travaux.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

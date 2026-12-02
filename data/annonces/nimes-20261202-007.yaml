@@ -1,0 +1,58 @@
+id: nimes-20261202-007
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1291890920A1KIVHAP000
+  site: paruvendu (Citya Péri)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/fdb3fa51-645b-4d0c-8678-1d2369f8d9d2
+faits:
+  titre: Appartement 2 pièces 47 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Courbessac
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 109900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1099
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 596 € charges comprises (dont 60 € de provisions sur charges)
+  description: T2 à Courbessac avec terrasse et place de parking sécurisée au rez-de-chaussée, cuisine
+    équipée. Vendu loué.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

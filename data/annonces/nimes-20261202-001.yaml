@@ -1,0 +1,58 @@
+id: nimes-20261202-001
+source:
+  url: https://www.lesiteimmo.com/acheter/appartement-3pieces/nimes-30000/34161915
+  site: lesiteimmo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/99613d5a-586b-4dd2-af96-004b5652739a
+faits:
+  titre: Appartement 3 pièces 55 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 119500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 55
+  pieces: 3
+  etage: 1
+  ascenseur: false
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 141
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon, loggia
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Résidence des années 1960 proche du centre-ville, 1er étage sans ascenseur, séjour sur
+    balcon, 2 chambres, cuisine sur loggia.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

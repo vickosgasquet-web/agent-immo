@@ -1,0 +1,57 @@
+id: nimes-20261202-027
+source:
+  url: https://www.jinka.fr/ad/b359bb26-fcd9-4212-9d0d-416cf74b246f
+  site: jinka (flux Opérateur National de Vente, pas d'URL publique)
+  date_vue: '2026-12-02'
+  autres_urls: []
+faits:
+  titre: Appartement 4 pièces 77.3 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 121700
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 77.3
+  pieces: 4
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: individuel gaz
+  charges_copro_annuelles: 1157
+  taxe_fonciere: null
+  nb_lots: 128
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T4 de 77,30 m² au 2e étage, résidence calme, rue Jean-Baptiste Chiariny. Copropriété de
+    128 lots sans procédure en cours, charges estimées 1 157 €/an. Aucun frais d'agence ; prix hors parking.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

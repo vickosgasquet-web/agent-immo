@@ -1,0 +1,59 @@
+id: nimes-20261202-004
+source:
+  url: https://www.superimmo.com/annonces/achat-appartement-78m-nimes-30900-x10a51d
+  site: superimmo (SAFTI)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/828c51c4-5bb0-43ed-8cf0-5afef0c78b17
+faits:
+  titre: Appartement 3 pièces 78 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Puech du Teil / Kennedy
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 101000
+  frais_agence_inclus: true
+  frais_agence: 5050
+  surface: 78
+  pieces: 3
+  etage: 4
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 2200
+  taxe_fonciere: null
+  nb_lots: 182
+  etat: à rénover
+  travaux_mentionnes: rénovation nécessaire (montant non précisé), intégrée dans le prix
+  exposition: null
+  exterieur: balcon + balconnet
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 de 78 m² vendu avec box fermé et cave, construit en 1976. Annonce : rénovation nécessaire,
+    déjà intégrée dans le prix. Copropriété de 182 lots (le bien compte 3 lots), charges courantes annuelles
+    moyennes 2 200 €. Honoraires 5 050 € à la charge du vendeur, inclus dans le prix.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,58 @@
+id: nimes-20261202-023
+source:
+  url: https://www.alogna-immobilier.com/2466-appartement-esprit-maison-a-renover-ideal-investisseur-ou-primo-accedant.html
+  site: alogna-immobilier
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/3ce29ef4-9c12-4072-9967-f1d16d2deb68
+faits:
+  titre: Maison 4 pièces 83 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Beaux-Arts
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 125000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 83
+  pieces: 4
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: à rénover (annonce)
+  travaux_mentionnes: à rénover (montant non précisé)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Appartement atypique « esprit maison » de 83 m² sur trois niveaux, calme, à deux pas des
+    Beaux-Arts, à rénover.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

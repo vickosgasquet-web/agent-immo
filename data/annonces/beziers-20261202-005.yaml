@@ -1,0 +1,58 @@
+id: beziers-20261202-005
+source:
+  url: https://www.bienici.com/annonce/hektor-accordbeziers-7179
+  site: bienici (Accord Immobilier)
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/62a1e85b-ce36-45ad-9ffe-79f3af6b9a46
+faits:
+  titre: Appartement 3 pièces 63.29 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: centre-ville, près de la gare
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 85000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 63.29
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 600
+  taxe_fonciere: null
+  nb_lots: 14
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Appartement traversant de 63,29 m² au 1er étage d'un immeuble bien entretenu, proche de
+    la gare. Charges annuelles 600 €, copropriété de 14 lots. DPE réalisé le 23/05/2025.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

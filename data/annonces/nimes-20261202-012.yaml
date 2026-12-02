@@ -1,0 +1,59 @@
+id: nimes-20261202-012
+source:
+  url: https://www.lesiteimmo.com/acheter/appartement-2pieces/nimes-30900/34298622
+  site: lesiteimmo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/e2ce1911-e193-4964-a514-3c30b3e9b0f3
+faits:
+  titre: Appartement 2 pièces 70 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: centre-ville, Palais des congrès
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 99900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 70
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 4
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de 70 m² en rez-de-chaussée d''un immeuble ancien de 4 lots, près du nouveau
+    Palais des congrès. DPE 189 kWh/m²/an. Annonce : honoraires à la charge de l''acquéreur (montant non
+    précisé ; inclusion dans le prix non confirmée).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

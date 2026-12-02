@@ -1,0 +1,58 @@
+id: nimes-20261202-008
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1291849951A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/313f118e-8fbb-4c67-af43-5354b09670a5
+faits:
+  titre: Appartement 2 pièces 50 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 104500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 50
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1126
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse près de 40 m²
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: 576 € par mois hors charges (+ 52 € de charges)
+  description: T2 en rez-de-chaussée avec terrasse de près de 40 m², salon spacieux, cuisine aménagée,
+    résidence sécurisée. Vendu loué.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

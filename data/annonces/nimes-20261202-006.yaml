@@ -1,0 +1,59 @@
+id: nimes-20261202-006
+source:
+  url: https://fg-immo.fr/fr/propriete/vente+appartement+nimes+appartement-avec-pierres-poutres-et-charme-de-l-ancien-+86366638
+  site: fg-immo
+  date_vue: '2026-12-02'
+  autres_urls:
+  - https://www.jinka.fr/ad/49f1de5d-8249-4c18-bd85-770f671b8cf9
+faits:
+  titre: Appartement 3 pièces 56 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: rue Villars, centre
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 99000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 56
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 1422
+  taxe_fonciere: 910
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: travaux de rafraîchissement à prévoir (montant non précisé)
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Duplex ancien (pierres apparentes, poutres) rue Villars ; l'annonce donne 60,24 m² dans
+    le texte, 56 m² dans les caractéristiques. Charges prévisionnelles 1 422,2 €/an, taxe foncière 910
+    €/an, pas de procédure en cours. Travaux de rafraîchissement à prévoir.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []
