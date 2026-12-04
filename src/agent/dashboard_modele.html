@@ -52,7 +52,9 @@ section h3 small{font:400 15px "Instrument Sans",sans-serif;color:var(--mute)}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
 .bdg{font-size:12px;font-weight:600;border-radius:4px;padding:2px 7px;background:var(--soft);color:var(--ink)}
 .bdg.n{background:var(--ok);color:#fff}
-.card .when{font-size:12px;color:var(--mute);margin-top:-4px}
+.card .when{font-size:13px;color:var(--mute);margin-top:-4px}
+.card .when b{color:var(--ink);font-weight:600}
+.card .when b.vieux{color:var(--acc)}
 .bdg.o{background:var(--acc);color:#fff}.bdg.r{border:1px solid var(--acc);background:transparent;color:var(--acc)}
 .raison{font-size:14px;margin:0}
 .links{display:flex;gap:16px;margin-top:auto;font-weight:600;font-size:15px}
@@ -91,6 +93,7 @@ foot,.foot{display:block;color:var(--mute);font-size:13px}
     <option value="rdt">Tri : rendement brut</option>
     <option value="prix">Tri : prix</option>
     <option value="recent">Tri : plus récentes</option>
+    <option value="ancien">Tri : en ligne depuis le plus longtemps</option>
   </select>
   <input id="q" type="search" placeholder="Quartier, mot du titre…" aria-label="Recherche">
 </div></div>
@@ -159,14 +162,21 @@ fig.addEventListener('click', e => {
 });
 
 const ts = d => d ? Date.parse(d) || 0 : 0;
-const keyTri = {recent: a => -(ts(a.vue) * 10 + (ts(a.publiee) / 1e5)),remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
+const debut = a => a.publiee || a.vue;
+const jours = a => debut(a) ? Math.max(0, Math.floor((Date.now() - Date.parse(debut(a))) / 864e5)) : null;
+const anciennete = a => { const j = jours(a); if (j == null) return '';
+  const txt = j === 0 ? "aujourd'hui" : j === 1 ? 'depuis 1 jour' : `depuis ${j} jours`;
+  return `<b class="${j >= 60 ? 'vieux' : ''}">En ligne ${a.publiee ? '' : 'au moins '}${txt}</b>` +
+    (a.publiee ? ` · publiée le ${fr(a.publiee)}` : ` · date de publication inconnue, vue le ${fr(a.vue)}`) +
+    (j >= 60 ? ' · traîne : levier de négociation' : ''); };
+const keyTri = {ancien: a => -(jours(a) ?? -1), recent: a => (jours(a) ?? 1e9),remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
 const carte = a => {
   const hot = a.badges.includes('à négocier') || opp(a);
   const bd = (a.nouvelle ? '<span class="bdg n">nouvelle</span>' : '') + a.badges.map(b => `<span class="bdg ${b === 'opportunité' || b === 'à négocier' ? 'o' : b === 'drapeau rouge' || b === 'loyer à vérifier' ? 'r' : ''}">${esc(b)}</span>`).join('');
   const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${eur(a.pmax)}</b>prix max CF ≥ 0</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div></div>`;
   return `<article class="card ${hot ? 'hot' : ''}" id="c-${esc(a.id)}">
     <div class="where">${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}</div>
-    <div class="when">${a.vue ? 'Vue le ' + fr(a.vue) : ''}${a.publiee ? ' · publiée le ' + fr(a.publiee) : ''}</div>
+    <div class="when">${anciennete(a)}</div>
     <div class="what">${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)}</div>
     ${nums}${bd ? `<div class="badges">${bd}</div>` : ''}
     <p class="raison">${esc(a.raison)}</p>
