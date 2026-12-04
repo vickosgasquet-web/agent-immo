@@ -115,3 +115,18 @@ def test_bail_charges_comprises_converti_en_hc():
 def test_loyer_bail_tres_eleve_signale():
     r = analyser_annonce(annonce(pieces=2, surface=35, prix=60_000, occupe=True, bail_connu="loué 900 € HC"), H)
     assert "loyer à vérifier" in r["badges"] and any("130 %" in x for x in r["note"].alertes)
+
+
+def test_a_renover_travaux_par_defaut_eleves():
+    r = analyser_annonce(annonce(prix=40_000, description="T2 à rénover, plateau"), H)
+    assert r["travaux"]["probable"] == 400 * 45 and r["travaux"]["confiance"] == "faible"
+
+
+def test_vendu_loue_sans_loyer_elimine():
+    r = analyser_annonce(annonce(occupe=True, bail_connu="vendu loué (loyer non indiqué)"), H)
+    assert r["note"].classement == "Poubelle" and "bail" in r["note"].raison
+
+
+def test_qpv_detecte_par_nom_de_quartier():
+    r = analyser_annonce(annonce(ville="Nîmes", code_insee="30189", quartier="Pissevin", lat=None, lon=None), H)
+    assert r["note"].details["Pénalités"] == -5 and any("QPV" in x for x in r["note"].alertes)

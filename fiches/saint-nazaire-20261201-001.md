@@ -64,7 +64,7 @@
 ## Hypothèses
 
 - Loyer meublé HC : bas 502 € / central 502 € / haut 502 € → **retenu 502 €** (loyer du bail en cours indiqué dans l'annonce (location nue, annoncé charges comprises : part récupérable estimée déduite)).
-- Travaux : bas 0 € / **probable 3 000 €** / haut 8 000 € — confiance faible (estimation par défaut : photos/descriptif non encore analysés).
+- Travaux : bas 3 840 € / **probable 7 200 €** / haut 14 400 € — confiance faible (estimation par défaut 150 €/m² : annonce « à rafraîchir »).
 - Copro retenue : 1 440 €/an (**hypothèse 30 €/m²**) ; taxe foncière retenue : 753 €/an (**hypothèse 1,5 mois de loyer**).
 
 ## Analyse financière
@@ -75,12 +75,12 @@
 |---|---|
 | Prix d'achat | 50 000 € |
 | Frais de notaire (8,00 %) | 4 000 € |
-| Travaux (probable) | 3 000 € |
+| Travaux (probable) | 7 200 € |
 | Mobilier | 0 € |
 | Frais de dossier | 1 000 € |
 | Garantie (1,20 % de l'emprunt) | 619 € |
-| **Coût total** | **58 619 €** |
-| Apport alloué | 7 000 € |
+| **Coût total** | **62 819 €** |
+| Apport alloué | 11 200 € |
 | **Emprunt** (25 ans, 3,90 %) | **51 619 €** |
 | Mensualité crédit | 269,62 € |
 | Assurance (0,30 %/an) | 12,90 € |
@@ -107,8 +107,8 @@
 | Impôt + PS année 1 | 1 090 € | 364 € |
 | Impôt + PS moyen (10 ans) | 1 090 € | 434 € |
 | **Cash-flow après impôt /mois** | **-86,96 €** | **-32,28 €** |
-| Rendement net (avant impôt / coût total) | 5,86 % | 5,86 % |
-| Rendement net-net | 4,00 % | 5,12 % |
+| Rendement net (avant impôt / coût total) | 5,47 % | 5,47 % |
+| Rendement net-net | 3,74 % | 4,78 % |
 
 Meilleur régime : **Foncier réel** → cash-flow après impôt **-32,28 €/mois**.
 
@@ -121,14 +121,14 @@ Meilleur régime : **Foncier réel** → cash-flow après impôt **-32,28 €/mo
 | Taux +1 pt | -50,07 € | ❌ |
 | Loyer -10 % | -63,67 € | ❌ |
 | Vacance 2 mois/an | -63,68 € | ❌ |
-| Travaux niveau haut | -55,60 € | ❌ |
+| Travaux niveau haut | -65,87 € | ❌ |
 
 #### Impact sur la capacité d'emprunt
 
 - Capacité pour ce bien (loyer pondéré à 70,00 %) : 147 167 € → emprunt ✅ dans la limite
 - Taux d'endettement après achat : **12,28 %** (max 35,00 %)
 - Capacité restante pour un 2ᵉ bien (hors loyer de ce 2ᵉ bien) : 95 547 €
-- Apport restant après achat (hors réserve de 10 000 €) : 18 000 €
+- Apport restant après achat (hors réserve de 10 000 €) : 13 800 €
 
 ## Points forts
 - (à compléter)

@@ -35,9 +35,10 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
-  bail_connu: deux locaux commerciaux + un studio loués, loyer total 1 015 €/mois ; rentabilité annoncée 10 % net
-  description: 'Lot d''investissement : deux locaux commerciaux et un studio, loyer mensuel total 1 015 €, rentabilité
-    annoncée 10 % net. Pas un simple appartement.'
+  bail_connu: deux locaux commerciaux + un studio loués, loyer total 1 015 €/mois
+    ; rentabilité annoncée 10 % net
+  description: 'Lot d''investissement : deux locaux commerciaux et un studio, loyer
+    mensuel total 1 015 €, rentabilité annoncée 10 % net. Pas un simple appartement.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null
@@ -52,7 +53,9 @@ evaluation:
   sante_copro_sur_1: null
   pv_ag_lus: false
   penalites: []
-  drapeaux_rouges: []
+  drapeaux_rouges:
+  - 'lot mixte (2 locaux commerciaux + 1 studio) : hors stratégie « appartement »,
+    baux commerciaux, fiscalité et vacance différentes — à étudier à part'
   eliminatoire: null
   points_forts: []
   avocat_du_diable: []

@@ -91,6 +91,23 @@ def bail_en_cours(f: dict) -> dict | None:
     return {"loyer": float(loyer), "meuble": bool(meuble), "charges_comprises": cc}
 
 
+def qpv_probable(f: dict, marche: dict | None) -> str | None:
+    """Nom du QPV de la fiche marché dont un mot distinctif apparaît dans le quartier/adresse de l'annonce."""
+    if not marche:
+        return None
+    lieu = " ".join(str(f.get(k) or "") for k in ("quartier", "adresse_approx")).lower()
+    if not lieu.strip():
+        return None
+    generiques = {"centre", "ville", "et", "de", "du", "la", "le", "les", "des", "périphérie", "peripherie", "d'argent"}
+    for entree in marche.get("qpv", {}).get("liste", []) if isinstance(marche.get("qpv"), dict) else marche.get("qpv", []):
+        nom = re.sub(r"\*|\(.*?\)|⚠️.*", "", str(entree)).strip()
+        for morceau in re.split(r"\s·\s", nom):
+            mots = [m for m in re.split(r"[\s\-–']+", morceau.lower()) if len(m) > 3 and m not in generiques]
+            if mots and any(re.search(r"\b" + re.escape(m) + r"\b", lieu) for m in mots):
+                return morceau.strip()
+    return None
+
+
 def loyer_hypothese(a: dict, marche: dict | None, h: Hypotheses) -> dict:
     f, hyp = a["faits"], (a.get("hypotheses") or {})
     bail = bail_en_cours(f)
@@ -130,7 +147,22 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
     alertes: list[str] = []
 
     loyer = loyer_hypothese(a, marche, h)
-    travaux = hyp.get("travaux") or TRAVAUX_DEFAUT
+    penalites = list(ev.get("penalites") or [])
+    qpv = qpv_probable(f, marche)
+    if qpv and "qpv" not in penalites:
+        penalites.append("qpv")
+        alertes.append(f"Quartier probablement en QPV « {qpv} » (d'après le nom du quartier) : vérifier l'adresse exacte sur sig.ville.gouv.fr.")
+    texte_bien = " ".join(str(f.get(k) or "") for k in ("etat", "travaux_mentionnes", "description", "titre")).lower()
+    a_renover = bool(re.search(r"à rénover|a renover|rénovation (complète|totale)|plateau|gros travaux|travaux à prévoir|à rafraîchir|rafraîchissement à prévoir", texte_bien))
+    if hyp.get("travaux"):
+        travaux = hyp["travaux"]
+    elif a_renover:  # règle anti-erreur n°3 : travaux en fourchette probable-haute tant que non chiffrés
+        lourd = bool(re.search(r"à rénover|a renover|plateau|rénovation (complète|totale)|gros travaux", texte_bien))
+        tm2 = (200, 400, 700) if lourd else (80, 150, 300)
+        travaux = {"bas": tm2[0] * f["surface"], "probable": tm2[1] * f["surface"], "haut": tm2[2] * f["surface"],
+                   "confiance": "faible", "postes": [f"estimation par défaut {tm2[1]} €/m² : annonce « {'à rénover' if lourd else 'à rafraîchir'} »"]}
+    else:
+        travaux = TRAVAUX_DEFAUT
     copro = f.get("charges_copro_annuelles")
     copro_ret = copro if copro is not None else 30 * f["surface"]
     tf = f.get("taxe_fonciere")
@@ -187,7 +219,7 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         "Copropriété": float(nt.score_copro(charges_m2, ev.get("travaux_votes"), ev.get("sante_copro_sur_1"),
                                             bool(ev.get("pv_ag_lus")))),
         "Liquidité": float(nt.score_liquidite(f["pieces"], f.get("etage"), f.get("ascenseur"), (ev.get("emplacement_sur_2") if ev.get("emplacement_sur_2") is not None else 1))),
-        "Pénalités": nt.penalite(ev.get("penalites") or []),
+        "Pénalités": nt.penalite(penalites),
     }
     total = round(sum(details.values()), 1)
 
@@ -212,7 +244,7 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         elim = ev["eliminatoire"]
     elif f.get("type_vente") in ("viager", "nue-propriété", "nue-propriete"):
         elim = f"Vente en {f['type_vente']} : hors stratégie."
-    elif f.get("occupe") and not f.get("bail_connu"):
+    elif f.get("occupe") and not bail_en_cours(f):
         elim = "Bien occupé sans information sur le bail."
     elif dpe == "G":
         travaux_e = hyp.get("travaux_pour_dpe_E_haut")
@@ -239,7 +271,7 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
     centre = (((marche or {}).get("dvf") or {}).get("par_distance_au_centre_2024_2025") or {}).get("centre")
     dist = (dvf.distance_m(centre[0], centre[1], f["lat"], f["lon"])
             if centre and f.get("lat") is not None and f.get("lon") is not None else None)
-    bien_place = dist is not None and dist <= 1500 and not set(ev.get("penalites") or []) & {"qpv", "nuisance"}
+    bien_place = dist is not None and dist <= 1500 and not set(penalites) & {"qpv", "nuisance"}
     if prix_bas and peu_travaux and bien_place:
         badges.append("opportunité")
         alertes.append(f"Opportunité : {-ecart:.0%} sous la médiane DVF, {dist / 1000:.1f} km du centre, peu de travaux "
