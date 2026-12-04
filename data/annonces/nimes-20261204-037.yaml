@@ -1,0 +1,57 @@
+id: nimes-20261204-037
+source:
+  url: https://www.bienici.com/annonce/ag300795-521471699
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/79acba31-c31a-4ddb-aee3-ddee33d41bde
+faits:
+  titre: Appartement 2 pièces 39 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Quartier administrations
+  adresse_approx: null
+  lat: 43.8322
+  lon: 4.35595
+  prix: 124000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 39
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'P2 : entrée, séjour, cuisine, salle de bains, chambre, terrasse et place de parking privative.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

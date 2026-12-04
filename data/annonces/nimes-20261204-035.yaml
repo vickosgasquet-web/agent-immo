@@ -1,0 +1,58 @@
+id: nimes-20261204-035
+source:
+  url: https://www.citya.com/annonces/vente/appartement/nimes-30189/TAPP925-238
+  site: citya
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/8d220285-aaa5-4461-b450-7d52921c0834
+faits:
+  titre: Appartement 2 pièces 41,2 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Pompidou / Jardin de la Fontaine
+  adresse_approx: null
+  lat: 43.8392
+  lon: 4.34845
+  prix: 78000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 41.2
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 816
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 bis de 41,20 m² en rez-de-chaussée d''une petite résidence en fond d''impasse, à 600 m des Jardins
+    de la Fontaine. Annonce d''origine (citya) : taxe foncière 816 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

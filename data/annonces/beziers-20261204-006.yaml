@@ -1,0 +1,57 @@
+id: beziers-20261204-006
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1296073890A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/138bfcb7-aacf-44d6-9153-bcf0eeb0d6df
+faits:
+  titre: Appartement 3 pièces 78 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Hyper centre
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 112000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 78
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 aux beaux volumes en hyper centre : séjour lumineux avec cuisine ouverte, 2 chambres avec rangements.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

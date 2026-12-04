@@ -1,0 +1,58 @@
+id: beziers-20261204-005
+source:
+  url: https://www.bienici.com/annonce/laforet-immo-facile-53012601
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/e34660f4-220e-4651-b919-359f1f00672c
+faits:
+  titre: Appartement 4 pièces 113 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Nord
+  adresse_approx: null
+  lat: 43.349
+  lon: 3.21039
+  prix: 117500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 113
+  pieces: 4
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: bon état général, rafraîchissement à prévoir
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T4 de 113 m² dans une petite copropriété, lumineux, en bon état général mais rafraîchissement à prévoir.
+    Parking.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

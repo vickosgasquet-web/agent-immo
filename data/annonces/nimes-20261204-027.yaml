@@ -1,0 +1,57 @@
+id: nimes-20261204-027
+source:
+  url: https://www.bienici.com/annonce/hektor-pioimmo-820
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/f08dd89e-70b0-41b8-81b3-80fefb189d63
+faits:
+  titre: Appartement 5 pièces 88 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route de Beaucaire
+  adresse_approx: null
+  lat: 43.8403
+  lon: 4.37763
+  prix: 122500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 88
+  pieces: 5
+  etage: 2
+  ascenseur: true
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 5 pièces de 88 m² au 2e étage, secteur route de Beaucaire.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

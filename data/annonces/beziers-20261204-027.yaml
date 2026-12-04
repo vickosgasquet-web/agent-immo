@@ -1,0 +1,58 @@
+id: beziers-20261204-027
+source:
+  url: https://www.century21-comminges-beziers.com/trouver_logement/detail/16941728124/
+  site: century21-comminges-beziers
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/c85588f0-614d-4ddb-a2fa-28d86641ce48
+faits:
+  titre: Appartement 4 pièces 71 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3474
+  lon: 3.21661
+  prix: 124000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 71
+  pieces: 4
+  etage: 0
+  ascenseur: false
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: jardin
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: en colocation (loyers non indiqués)
+  description: 'F4 de 71 m² en rez-de-chaussée, en colocation, habitable sans travaux : 3 chambres, salle d''eau
+    moderne, chauffage individuel.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

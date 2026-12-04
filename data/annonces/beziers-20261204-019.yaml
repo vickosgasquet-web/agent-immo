@@ -1,0 +1,58 @@
+id: beziers-20261204-019
+source:
+  url: https://www.latoile.immo/vente/1-beziers/appartement/3073-appartement-t2-de-55-m-renove
+  site: latoile
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/09f52257-3751-45fd-a5bf-8f3d6ea61f01
+faits:
+  titre: Appartement 2 pièces 55 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Résidence Le Bel'Air
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 55
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 1242
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 de 55 m² rénové (ancien T3 transformé) au 3e étage de la résidence Le Bel''Air. Annonce d''origine
+    (latoile) : taxe foncière 1 242 €/an ; « Charges 50 € » sans périodicité précisée.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

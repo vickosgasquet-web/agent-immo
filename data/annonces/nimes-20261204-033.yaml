@@ -1,0 +1,59 @@
+id: nimes-20261204-033
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1290437239A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/5b28c9c9-5071-4e8c-960d-d2f4b669df36
+faits:
+  titre: Appartement 2 pièces 40 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 80000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 1486
+  taxe_fonciere: null
+  nb_lots: 64
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: garage
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 lumineux climatisé avec balcon plein sud, garage et grande cave, quartier résidentiel. Annonce
+    d''origine (paruvendu) : 64 lots, charges 1 486 €/an (chauffage et eau compris) ; rentabilité annoncée 6,67
+    % brut.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

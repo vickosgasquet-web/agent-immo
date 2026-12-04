@@ -1,0 +1,57 @@
+id: beziers-20261204-029
+source:
+  url: https://www.jinka.fr/ad/0e092d48-50f2-44a8-b5d7-a0aa7ca75447
+  site: maisons & appartements
+  date_vue: '2026-12-04'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 59 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 108000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 59
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 24
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T3 dans une résidence sécurisée et bien entretenue, environnement calme. Copropriété de 24 lots,
+    pas de plan de sauvegarde.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

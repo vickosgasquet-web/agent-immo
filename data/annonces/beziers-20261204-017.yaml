@@ -1,0 +1,59 @@
+id: beziers-20261204-017
+source:
+  url: https://www.laborieimmobilier.com/vente/9-beziers/appartement/t2/15328-vend-bel-appartement-t2-de-41-54m2-a-beziers/
+  site: laborieimmobilier
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/d37af3c9-2b51-45ef-b6de-d557678e4c84
+faits:
+  titre: Appartement 2 pièces 41,54 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Les Halles
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 75000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 41.54
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 542
+  taxe_fonciere: 869
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 de 41,54 m² quartier des Halles, aucun travaux à prévoir, vendu avec meubles de qualité. Annonce
+    d''origine (laborieimmobilier) : taxe foncière 869 €/an (869 € dans le tableau, 859 € dans le texte) ; copropriété
+    542 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

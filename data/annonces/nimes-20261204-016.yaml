@@ -1,0 +1,59 @@
+id: nimes-20261204-016
+source:
+  url: https://www.lamy-immobilier.fr/acheter/acheter-un-bien/annonces-de-biens-a-vendre/occitanie/gard-30/nimes-30900/appartement-nimes-30900-gb00222044
+  site: lamy-immobilier
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/20838d42-ac02-4db7-8fb4-e41f27bf700b
+faits:
+  titre: Appartement 2 pièces 65 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Jean Jaurès
+  adresse_approx: null
+  lat: 43.8323
+  lon: 4.3528
+  prix: 98500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 65
+  pieces: 2
+  etage: 9
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 2592
+  taxe_fonciere: 1120
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '2 pièces au 9e étage avec ascenseur, résidence sécurisée quartier Jean Jaurès, grande entrée avec
+    placards. Annonce d''origine (lamy) : charges 2 592 €/an (chauffage, eau chaude et froide, ascenseur compris)
+    + 62 €/an garage ; taxe foncière 1 120 € (appartement) + 139 € (garage).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

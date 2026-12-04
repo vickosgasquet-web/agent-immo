@@ -1,0 +1,58 @@
+id: beziers-20261204-011
+source:
+  url: https://www.bienici.com/annonce/adapt-immo-341742210
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/d9df3fb3-c6e2-4657-a70e-752acc8a28ee
+faits:
+  titre: Appartement 4 pièces 85 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.3439
+  lon: 3.22093
+  prix: 81000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 85
+  pieces: 4
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Dans un petit immeuble de 3 copropriétaires ; description tronquée sur Jinka. Annonce d''origine
+    (bienici) : charges non communiquées.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

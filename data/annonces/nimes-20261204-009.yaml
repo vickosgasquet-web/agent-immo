@@ -1,0 +1,58 @@
+id: nimes-20261204-009
+source:
+  url: https://www.bienici.com/annonce/ag301837-546053810
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/f8193e89-aa47-4999-8aaf-3b72da04fd27
+faits:
+  titre: Appartement 2 pièces 30 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Jean Jaurès / Cirque romain
+  adresse_approx: null
+  lat: 43.8295
+  lon: 4.35577
+  prix: 66000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué 430 €/mois charges comprises
+  description: 'P2 d''environ 30 m² proche Jean Jaurès et Cirque romain, vendu loué. Annonce d''origine (bienici)
+    : loué 430 € CC.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

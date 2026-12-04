@@ -1,0 +1,59 @@
+id: beziers-20261204-023
+source:
+  url: https://www.bienici.com/annonce/adapt-immo-341742874
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/61630df5-3d28-43e2-813c-0a068e6e773f
+faits:
+  titre: Maison 2 pièces 37 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.349
+  lon: 3.22711
+  prix: 91000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 37
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: louée 500 €/mois
+  description: 'Appartement en rez-de-chaussée dans un quartier résidentiel : cuisine équipée, séjour, chambre,
+    terrasse (classé « maison » par Jinka). Annonce d''origine (bienici) : cellier, terrasse plein sud, louée 500
+    €/mois.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

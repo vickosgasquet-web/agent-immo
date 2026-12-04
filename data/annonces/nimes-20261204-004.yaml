@@ -1,0 +1,57 @@
+id: nimes-20261204-004
+source:
+  url: https://www.bienici.com/annonce/hektor-capitelles-immobilier-115
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/a7209502-9b4f-44c9-9fd1-3f644267432f
+faits:
+  titre: Appartement 2 pièces 54,24 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Administration / Esplanade-Feuchères
+  adresse_approx: null
+  lat: 43.8356
+  lon: 4.36233
+  prix: 115000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 54.24
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: E
+  ges: E
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T2 de 54,24 m² au 3e et dernier étage d'une petite copropriété, rue Roussy (Esplanade-Feuchères).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

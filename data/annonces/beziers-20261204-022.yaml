@@ -1,0 +1,58 @@
+id: beziers-20261204-022
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109911541.html
+  site: lefigaro
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/0e95750b-6be8-457d-a02b-32b4aaecbe62
+faits:
+  titre: Appartement 2 pièces 30 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60300
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de 30 m² en rez-de-chaussée : séjour 17 m², cuisine, chambre, salle d''eau. Syndic professionnel.
+    Annonce d''origine (lefigaro) consultée : ni charges ni taxe foncière indiquées.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

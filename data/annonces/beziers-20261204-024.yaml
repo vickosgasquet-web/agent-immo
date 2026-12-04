@@ -1,0 +1,59 @@
+id: beziers-20261204-024
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1296360901A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/46b5ccc0-332c-4456-be75-fc9ce186d456
+faits:
+  titre: Appartement 2 pièces 30,02 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.3432
+  lon: 3.22411
+  prix: 65000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30.02
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 685
+  nb_lots: 7
+  etat: null
+  travaux_mentionnes: à rénover
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 lumineux de 30,02 m² à rénover, proche commodités et transports. Annonce d''origine (paruvendu)
+    : taxe foncière 685 € (texte : environ 635 €) ; copropriété de 7 lots (6 appartements + 1 local) issue d''une
+    division ; chauffage électrique individuel.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

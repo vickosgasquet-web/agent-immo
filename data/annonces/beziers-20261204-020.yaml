@@ -1,0 +1,58 @@
+id: beziers-20261204-020
+source:
+  url: https://www.bienici.com/annonce/adapt-immo-345395595
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/6996de7f-b906-401a-ad51-c4ecd661b533
+faits:
+  titre: Appartement 3 pièces 67 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Iranget - cité technique
+  adresse_approx: null
+  lat: 43.351
+  lon: 3.23539
+  prix: 108000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 67
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 130
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'F3 rénové dans une résidence des années 1960 bien entretenue, vue dégagée sur espaces verts, cuisine
+    indépendante. Annonce d''origine (bienici) : charges 130 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

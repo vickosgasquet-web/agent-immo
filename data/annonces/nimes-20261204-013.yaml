@@ -1,0 +1,59 @@
+id: nimes-20261204-013
+source:
+  url: https://www.tourdiat-immobilier.com/2426-exclusivite-investisseur-nimes-vauban-mont-duplan-t1bis-avec-balcon-loue.html
+  site: tourdiat-immobilier
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/2c34a211-bce3-4dcb-85aa-30ab1e19c459
+faits:
+  titre: Appartement 1 pièce 35,9 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Vauban / Mont Duplan
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 86000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35.9
+  pieces: 1
+  etage: 1
+  ascenseur: null
+  dpe: E
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 1057
+  taxe_fonciere: null
+  nb_lots: 24
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: bail meublé du 07/05/2025, loyer 503 €
+  description: 'T1 bis de 35,90 m² Carrez avec balcon, 1er et dernier étage, à 500 m de la fac Vauban, vendu loué,
+    bon état. Annonce d''origine (tourdiat) : bail meublé du 07/05/2025, loyer 503 € ; 24 lots dont 14 appartements
+    ; charges 1 057 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

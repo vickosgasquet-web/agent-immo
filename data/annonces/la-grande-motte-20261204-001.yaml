@@ -1,0 +1,58 @@
+id: la-grande-motte-20261204-001
+source:
+  url: https://www.bienici.com/annonce/ag921903-555400085
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/2064e40c-5b42-4df9-9253-e40a45506c5a
+faits:
+  titre: Appartement 2 pièces 30 m² - La Grande-Motte
+  ville: La Grande-Motte
+  code_insee: '34344'
+  quartier: null
+  adresse_approx: null
+  lat: 43.5606
+  lon: 4.09771
+  prix: 95160
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: LMNP géré en résidence de tourisme, bail commercial, gestion déléguée ; rendement annoncé 6 % HT/HT
+  description: Investissement LMNP géré (tourisme), bien déjà loué en bail commercial, non disponible pour occupation
+    personnelle. Rendement annoncé 6 % HT/HT.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

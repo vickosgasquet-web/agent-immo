@@ -1,0 +1,58 @@
+id: nimes-20261204-026
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110731375.html
+  site: lefigaro
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/8918dadf-f4aa-4f78-8c50-896deb1e1060
+faits:
+  titre: Appartement 2 pièces 51 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Carré d'Art / Maison Carrée
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 107000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 51
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: jardin
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 en rez-de-chaussée d''un petit immeuble près du Carré d''Art et de la Maison Carrée. Annonce
+    d''origine (lefigaro) consultée : ni charges ni taxe foncière indiquées.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

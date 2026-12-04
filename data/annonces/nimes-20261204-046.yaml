@@ -1,0 +1,58 @@
+id: nimes-20261204-046
+source:
+  url: https://www.bienici.com/annonce/ag302191-477867452
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/2a340729-5ec2-4cce-bc9b-d70113faec30
+faits:
+  titre: Appartement 2 pièces 43 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Rue Notre-Dame
+  adresse_approx: null
+  lat: 43.8599
+  lon: 4.39243
+  prix: 75000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 43
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 625
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu occupé, loyer 466 €/mois hors charges
+  description: 'T2 de 43 m² en rez-de-chaussée en fond de cour d''une petite copropriété rue Notre-Dame, terrasse
+    ombragée d''environ 11 m². Annonce d''origine (bienici) : vendu occupé, 466 € HC ; charges 625 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

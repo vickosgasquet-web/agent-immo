@@ -1,0 +1,58 @@
+id: nimes-20261204-002
+source:
+  url: https://www.bienici.com/annonce/twimmo-2164139
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/9ec3f001-850b-41bc-bc35-c6ee4cf0940b
+faits:
+  titre: Appartement 2 pièces 40,29 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Écusson
+  adresse_approx: null
+  lat: 43.8399
+  lon: 4.36284
+  prix: 99000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40.29
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: F
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 592
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué 575 € + 35 € de charges, bail meublé à effet du 01/04/2026
+  description: 'T2 bis de 40,29 m² vendu loué en bail meublé, au cœur de l''Écusson près de la mairie (exclusivité
+    MCI). Annonce d''origine (bienici) : loué 575 € + 35 € ; charges 592 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

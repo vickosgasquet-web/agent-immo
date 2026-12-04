@@ -1,0 +1,59 @@
+id: beziers-20261204-004
+source:
+  url: https://www.bienici.com/annonce/ag341678-550760129
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/d7099dc5-f5ad-4bce-8728-ffd58d7f554b
+faits:
+  titre: Appartement 3 pièces 58,79 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Champ de Mars (Administrations - caserne)
+  adresse_approx: null
+  lat: 43.3471
+  lon: 3.22083
+  prix: 110000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 58.79
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 732
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 d''environ 58,79 m² au 1er étage d''un immeuble de 1970, quartier Champ de Mars : entrée, séjour
+    avec cuisine ouverte équipée, 2 chambres, balcon, cave, parking. (Jinka indique 2e étage, l''annonce 1er.) Annonce
+    d''origine (bienici) : charges 732 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

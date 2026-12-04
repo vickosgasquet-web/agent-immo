@@ -1,0 +1,57 @@
+id: beziers-20261204-014
+source:
+  url: https://www.century21-comminges-beziers-34500.com/trouver_logement/detail/17161575590/
+  site: century21-comminges-beziers-34500
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/fd9a7240-6a5a-4760-996c-6195eaa9b3fb
+faits:
+  titre: Appartement 2 pièces 44 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: La Courondelle
+  adresse_approx: null
+  lat: 43.3615
+  lon: 3.22458
+  prix: 120000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 44
+  pieces: 2
+  etage: 2
+  ascenseur: true
+  dpe: B
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: T2 avec terrasse de 20 m² et place de stationnement, résidence de 2012 à La Courondelle, vendu loué.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

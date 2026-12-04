@@ -1,0 +1,62 @@
+id: beziers-20261204-002
+source:
+  url: https://www.bienici.com/annonce/hektor-DOLET21-2636
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/f364a54e-8d85-4849-bebe-711b9958467c
+  - https://www.jinka.fr/ad/3600cb59-2a91-4343-99b7-48d97de29e1e
+  - https://www.doletimmobilier.com/2636-appartement-duplex-place-de-parking-couverte-cave.html
+faits:
+  titre: Appartement 4 pièces 65,7 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3408
+  lon: 3.21515
+  prix: 85000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 65.7
+  pieces: 4
+  etage: 2
+  ascenseur: false
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 1203
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: travaux de rénovation à prévoir
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Duplex d''environ 108 m² habitables dont 65,70 m² Carrez, travaux de rénovation à prévoir : séjour
+    avec cuisine américaine, 2 chambres, chambre mansardée en mezzanine (40,78 m²), salle de bain, WC, parking couvert,
+    cave. Même bien publié par Dolet Immobilier (annonce 2636). Annonce d''origine (bienici) : quote-part de charges
+    1 203 €/an ; DPE D (212 kWh/m²/an).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,58 @@
+id: nimes-20261204-023
+source:
+  url: https://www.bienici.com/annonce/ag302116-541661813
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/e34db4a0-4932-4456-b8b4-b661675ede47
+faits:
+  titre: Appartement 2 pièces 38 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Proche Écusson
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 50000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 38
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: 480
+  taxe_fonciere: null
+  nb_lots: 15
+  etat: null
+  travaux_mentionnes: plateau à rénover
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '2 pièces de 38 m² à rénover (plateau), 2e et dernier étage d''une petite copropriété proche de l''Écusson.
+    Annonce d''origine (bienici) : 15 lots, charges courantes 480 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

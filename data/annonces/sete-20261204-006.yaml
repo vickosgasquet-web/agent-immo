@@ -1,0 +1,58 @@
+id: sete-20261204-006
+source:
+  url: https://www.guy-hoquet.com/agence/sete/achat-vente/appartement-2-pieces-sete-34200-GT1126-548
+  site: guy-hoquet
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/94e12c4a-cadc-4781-a662-0a91c8b458d9
+faits:
+  titre: Appartement 2 pièces 34 m² - Sète
+  ville: Sète
+  code_insee: '34301'
+  quartier: Théâtre Molière / gare
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 125000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué meublé (loyer non indiqué)
+  description: T2 meublé d'environ 34 m² près du Théâtre Molière et de la gare, présenté comme investissement sans
+    attendre de locataire (vendu loué).
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+id: nimes-20261204-018
+source:
+  url: https://www.diaz-immobilier.com/vente/1-nimes/duplex/t3/292-appartement-maison-60m/
+  site: diaz-immobilier
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/e0589f23-d14e-4efc-8f74-a586485d3ccb
+faits:
+  titre: Appartement 3 pièces 60 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Saint-Baudile
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 65000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 60
+  pieces: 3
+  etage: null
+  ascenseur: false
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: à rénover
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement/maison en duplex de 60 m² à rénover près de l''Écusson et de l''église Saint-Baudile,
+    très peu de charges, possibilité de faire deux 30 m². Annonce d''origine (diaz-immobilier) : « 15 euros de charges
+    de copropriété » sans périodicité, aucun travaux de copropriété prévu.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

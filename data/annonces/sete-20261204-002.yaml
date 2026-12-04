@@ -1,0 +1,61 @@
+id: sete-20261204-002
+source:
+  url: https://www.pap.fr/annonces/appartement-sete-34200-r463201349
+  site: pap
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/0c398098-e3ae-400b-9f71-58a6dc645834
+  - https://www.jinka.fr/ad/7c036527-2690-4c75-b2b4-e683deddb105
+  - https://www.lesiteimmo.com/acheter/appartement-2pieces/sete-34200/34231082
+faits:
+  titre: Appartement 2 pièces 35 m² - Sète
+  ville: Sète
+  code_insee: '34301'
+  quartier: Quatre Ponts
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 124000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Vendeur particulier. T2 de particulier quartier des 4 Ponts, à deux pas des Halles, lumineux, orienté
+    sud-est, au calme, balcon et parking. Probable doublon : T2 rénové 35 m² à 124 000 € aux 4 Ponts publié par
+    Coté Sud Immobilier (lesiteimmo, DPE B).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

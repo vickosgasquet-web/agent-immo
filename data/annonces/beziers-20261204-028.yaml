@@ -1,0 +1,59 @@
+id: beziers-20261204-028
+source:
+  url: https://www.bienici.com/annonce/adapt-immo-342003081
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/6356c1d7-0523-4763-8534-0fb90049de95
+faits:
+  titre: Appartement 3 pièces 52 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Champ de Mars
+  adresse_approx: null
+  lat: 43.3471
+  lon: 3.22051
+  prix: 80000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 52
+  pieces: 3
+  etage: 3
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 699
+  taxe_fonciere: null
+  nb_lots: 20
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loyer mensuel hors charges 449 €
+  description: 'F3 de 52 m² avec balcon et cave, quartier Champ de Mars près des facultés et de l''IUT, copropriété
+    à faibles charges, actuellement loué. Annonce d''origine (bienici) : loué 449 € HC ; copropriété de 20 lots,
+    charges 699 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

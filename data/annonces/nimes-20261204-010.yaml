@@ -1,0 +1,58 @@
+id: nimes-20261204-010
+source:
+  url: https://www.lesiteimmo.com/acheter/appartement-2pieces/nimes-30000/34278195
+  site: lesiteimmo
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/5b2afdc6-8e91-4de4-bad7-d5839d5aa626
+faits:
+  titre: Appartement 2 pièces 42 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Bordure de l'Écusson
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 124000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 42
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: F
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 10
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 2 pièces au dernier étage d'une petite copropriété en bordure de l'Écusson, terrasse de 24 m² avec
+    vue sur les toits. Copropriété 10 lots.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

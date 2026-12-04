@@ -1,0 +1,59 @@
+id: beziers-20261204-025
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1295907013A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/7c96c000-17cd-4210-82d0-e0e9dc5d9c1e
+faits:
+  titre: Appartement 2 pièces 33 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.3432
+  lon: 3.22411
+  prix: 65000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 696
+  nb_lots: 7
+  etat: null
+  travaux_mentionnes: rafraîchissement à prévoir
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 à l''angle d''un immeuble de caractère, lumineux, cœur de ville, rafraîchissement à prévoir.
+    Annonce d''origine (paruvendu) : taxe foncière 696 € ; copropriété de 7 lots issue d''une division, autres lots
+    en vente dans l''immeuble ; chauffage électrique individuel.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

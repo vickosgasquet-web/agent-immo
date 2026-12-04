@@ -1,0 +1,58 @@
+id: nimes-20261204-024
+source:
+  url: https://www.bienici.com/annonce/apimo-82955393
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/8ab597a0-4460-4999-97ba-afb69ce17f44
+faits:
+  titre: Appartement 1 pièce 32,78 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Les 3 Ponts
+  adresse_approx: null
+  lat: 43.8556
+  lon: 4.37716
+  prix: 91500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 32.78
+  pieces: 1
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué depuis 2024, loyer actuel 470 € TTC
+  description: 'T1 de 32,78 m² avec terrasse, parking et piscine, résidence sécurisée. Annonce d''origine (bienici)
+    : vendu loué depuis 2024, 470 € TTC.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

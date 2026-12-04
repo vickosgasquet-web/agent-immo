@@ -1,0 +1,58 @@
+id: beziers-20261204-001
+source:
+  url: https://www.jinka.fr/ad/e7fd6f45-c244-49b3-aa8a-12457f61cf92
+  site: iad france
+  date_vue: '2026-12-04'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 66 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Boulevard de genève
+  adresse_approx: null
+  lat: 43.3391
+  lon: 3.2266
+  prix: 109000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 66
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 1225
+  taxe_fonciere: null
+  nb_lots: 92
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 de 67 m² au 2e étage d''une résidence sécurisée entre bd de Genève et Frédéric Mistral : séjour
+    23 m² avec balcon, cuisine indépendante avec loggia, 2 chambres, cave 5 m², climatisation réversible. Copropriété
+    92 lots, charges 1 225 €/an. Honoraires charge vendeur.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

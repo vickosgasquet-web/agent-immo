@@ -1,0 +1,59 @@
+id: nimes-20261204-038
+source:
+  url: https://www.bienici.com/annonce/ag300795-491730749
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/77cb2cbd-26a0-4d35-b089-1c81cec6a7fd
+faits:
+  titre: Appartement 2 pièces 42 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faubourg
+  adresse_approx: null
+  lat: 43.8377
+  lon: 4.3664
+  prix: 105000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 42
+  pieces: 2
+  etage: 2
+  ascenseur: true
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de 43 m² rénové au 2e étage avec ascenseur d''une petite résidence calme, séjour avec
+    cuisine ouverte équipée. Annonce d''origine (bienici) : vendu meublé ; loyer potentiel annoncé 700 € ; charges
+    non communiquées.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

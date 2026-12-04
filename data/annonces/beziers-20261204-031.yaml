@@ -1,0 +1,59 @@
+id: beziers-20261204-031
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111535541.html
+  site: lefigaro
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/7849c640-e46c-492a-a324-6b984cabf855
+faits:
+  titre: Appartement 4 pièces 80 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Carré d'Hort
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 108000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 80
+  pieces: 4
+  etage: null
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 1332
+  taxe_fonciere: 1303
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: travaux à prévoir
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T4 avec balcon dans une résidence calme avec ascenseur près du Carré d''Hort : séjour 29 m², cuisine
+    séparée, salle d''eau à rafraîchir, 3 chambres. Annonce d''origine (lefigaro) : taxe foncière 1 303 € ; charges
+    courantes 1 332 €/an ; « travaux à prévoir ».'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

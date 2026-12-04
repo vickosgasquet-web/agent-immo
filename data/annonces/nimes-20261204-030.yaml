@@ -1,0 +1,58 @@
+id: nimes-20261204-030
+source:
+  url: https://www.bienici.com/annonce/ag743447-549731132
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/50840c37-39b7-4f0d-b2bb-f8c0370bac5d
+faits:
+  titre: Appartement 1 pièce 33 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route d'Arles
+  adresse_approx: null
+  lat: 43.8311
+  lon: 4.36998
+  prix: 84900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1188
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T1 bis de 33 m² libre, sans travaux, résidence végétalisée et sécurisée avec ascenseur. Annonce
+    d''origine (bienici) : charges 1 188 €/an ; pas de travaux prévus.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

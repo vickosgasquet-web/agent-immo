@@ -1,0 +1,61 @@
+id: nimes-20261204-034
+source:
+  url: https://www.grivert.fr/fr/propriete/vente+appartement+nimes+exclusivite-nimes-jean-jaures-appartement-t3-en-duplex-de-54-m-au-sol-2-chambres-ideal-investissement-locatif+87672245
+  site: grivert
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/97db1af1-0592-4b2b-bdbe-ada9992279ea
+  - https://www.jinka.fr/ad/732c84c6-ad0c-4596-b9ea-c22640056310
+  - https://www.bienici.com/annonce/apimo-87672245
+faits:
+  titre: Appartement 3 pièces 40,49 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Jean Jaurès
+  adresse_approx: null
+  lat: 43.8338
+  lon: 4.3523
+  prix: 89000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40.49
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 300
+  taxe_fonciere: 736
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: quelques travaux de rafraîchissement
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-02'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 en duplex de 40,49 m² Carrez (54 m² au sol), 2 chambres, 1er étage d''une petite copropriété,
+    secteur Jean Jaurès. Annonce d''origine (grivert) : taxe foncière 736 €/an ; charges 300 €/an ; anciennement
+    loué 620 € CC ; rafraîchissement à prévoir.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,59 @@
+id: beziers-20261204-003
+source:
+  url: https://www.bienici.com/annonce/hektor-DOLET21-2629
+  site: bienici
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/4c3b6e6f-2da0-4a86-976a-189fe2c7530f
+faits:
+  titre: Appartement 3 pièces 65 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3421
+  lon: 3.21105
+  prix: 89000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 65
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 746
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-04'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué 650 € + 30 € de charges par mois (locataire en place)
+  description: 'T3 d''environ 65 m² au 2e étage d''un immeuble ancien rénové en 2015 : séjour 35 m² avec cuisine
+    américaine, 2 chambres (13 et 12 m²), salle de douche avec WC, double vitrage. Annonce d''origine (bienici)
+    : actuellement loué 650 € + 30 €/mois ; charges 746 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

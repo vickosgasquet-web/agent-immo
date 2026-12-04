@@ -1,0 +1,60 @@
+id: nimes-20261204-014
+source:
+  url: https://www.i2t.fr/vente/appartement-t2-3-3-pieces-nimes-30000,VA5326
+  site: i2t
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/486c7183-1387-43d3-a152-3aaa7d655186
+  - https://www.jinka.fr/ad/04aa4b16-0e77-40b1-a5de-9a831f0d0475
+  - https://www.bienici.com/annonce/netty-company40545mhv-appt-5326
+faits:
+  titre: Appartement 3 pièces 51 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Jean Jaurès / Jardin de la Fontaine
+  adresse_approx: null
+  lat: 43.8362
+  lon: 4.35214
+  prix: 117700
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 51
+  pieces: 3
+  etage: 1
+  ascenseur: false
+  dpe: F
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 516
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T2 avec bureau (T2/3) de 51 m² Carrez (61 m² au sol), 1er étage, près du Jean Jaurès et du Jardin
+    de la Fontaine.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

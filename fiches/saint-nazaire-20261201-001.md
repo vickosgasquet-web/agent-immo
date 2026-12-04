@@ -1,6 +1,6 @@
 # Appartement 3 pièces loué – Saint-Nazaire (30200) — Saint-Nazaire
 
-> **À surveiller** · Note **16/100** · Cash-flow après impôt **-32 €/mois** (foncier_reel) · Analyse du 2026-12-02
+> **À surveiller** · Note **16/100** · Cash-flow après impôt **-32 €/mois** (foncier_reel) · Analyse du 2026-12-04
 > Annonce : https://www.superimmo.com/annonces/achat-appartement-48m-saint-nazaire-30200-x10tcge · id `saint-nazaire-20261201-001`
 
 ## Résumé

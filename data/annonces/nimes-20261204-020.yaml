@@ -1,0 +1,59 @@
+id: nimes-20261204-020
+source:
+  url: https://www.courdil.immo/fiches/3-33-28_61834986/nimes-p2-35-68m2-vendu-loue.html
+  site: courdil
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/4f5609a2-d812-43e6-b90b-dd84039bdadf
+faits:
+  titre: Appartement 2 pièces 35,68 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Hoche
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 84500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35.68
+  pieces: 2
+  etage: 1
+  ascenseur: false
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 4
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: bail meublé à effet du 15/01/2025, loyer hors charges 534,62 €
+  description: 'P2 meublé de 35,68 m² vendu loué, 1er étage sans ascenseur, secteur Hoche : séjour avec cuisine,
+    chambre, salle d''eau-WC. Annonce d''origine (courdil) : loyer HC 534,62 €, bail du 15/01/2025 ; petite copropriété
+    de 4 lots ; DPE D selon l''agence (E selon Jinka).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

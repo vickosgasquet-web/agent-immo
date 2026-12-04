@@ -1,0 +1,58 @@
+id: beziers-20261204-037
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1295679047A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-04'
+  autres_urls:
+  - https://www.jinka.fr/ad/f5d8b9bc-33da-42dc-b146-f6134485ade9
+faits:
+  titre: Appartement 3 pièces 59 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 95000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 59
+  pieces: 3
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 10
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-03'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de 57 m² en rez-de-chaussée, 2 chambres et un bureau, climatisation réversible. Annonce
+    d''origine (paruvendu) : copropriété de 10 lots (rubrique « en copropriété : NON » contradictoire).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []
