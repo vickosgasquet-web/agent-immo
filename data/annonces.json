@@ -3,7 +3,8 @@
   "beziers-20261201-001": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante",
@@ -81,7 +82,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261201-086"
+    "beziers-20261201-086",
+    "beziers-20261214-016"
    ],
    "evenements": [
     {
@@ -135,7 +137,9 @@
     "beziers-20261201-042",
     "beziers-20261202-011",
     "beziers-20261204-007",
-    "beziers-20261204-023"
+    "beziers-20261204-023",
+    "beziers-20261214-033",
+    "beziers-20261214-034"
    ],
    "evenements": [
     {
@@ -185,7 +189,8 @@
    "doublons_possibles": [
     "beziers-20261201-053",
     "beziers-20261204-017",
-    "beziers-20261204-038"
+    "beziers-20261204-038",
+    "beziers-20261214-006"
    ],
    "evenements": [
     {
@@ -238,7 +243,8 @@
     "beziers-20261204-004",
     "beziers-20261204-026",
     "beziers-20261204-029",
-    "beziers-20261204-036"
+    "beziers-20261204-036",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -339,7 +345,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261201-049"
+    "beziers-20261201-049",
+    "beziers-20261214-039"
    ],
    "evenements": [
     {
@@ -435,7 +442,9 @@
     78
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-020"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -527,7 +536,9 @@
     75
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-045"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -622,7 +633,9 @@
     "beziers-20261201-015",
     "beziers-20261202-008",
     "beziers-20261204-001",
-    "beziers-20261204-003"
+    "beziers-20261204-003",
+    "beziers-20261214-035",
+    "beziers-20261214-039"
    ],
    "evenements": [
     {
@@ -671,7 +684,8 @@
    "doublons_possibles": [
     "beziers-20261201-016",
     "beziers-20261201-041",
-    "beziers-20261201-047"
+    "beziers-20261201-047",
+    "beziers-20261214-044"
    ],
    "evenements": [
     {
@@ -716,7 +730,8 @@
    "doublons_possibles": [
     "beziers-20261201-013",
     "beziers-20261202-008",
-    "beziers-20261204-003"
+    "beziers-20261204-003",
+    "beziers-20261214-035"
    ],
    "evenements": [
     {
@@ -766,7 +781,8 @@
     "beziers-20261201-014",
     "beziers-20261201-047",
     "beziers-20261201-051",
-    "beziers-20261202-002"
+    "beziers-20261202-002",
+    "beziers-20261214-044"
    ],
    "evenements": [
     {
@@ -880,7 +896,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (3 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (3 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -930,7 +947,8 @@
   "beziers-20261201-020": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -1007,7 +1025,10 @@
     "beziers-20261201-030",
     "beziers-20261202-011",
     "beziers-20261204-007",
-    "beziers-20261204-023"
+    "beziers-20261204-023",
+    "beziers-20261214-031",
+    "beziers-20261214-033",
+    "beziers-20261214-034"
    ],
    "evenements": [
     {
@@ -1077,7 +1098,8 @@
   "beziers-20261201-023": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -1196,7 +1218,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-019",
-    "beziers-20261201-069"
+    "beziers-20261201-069",
+    "beziers-20261214-003"
    ],
    "evenements": [
     {
@@ -1248,7 +1271,10 @@
     "beziers-20261201-028",
     "beziers-20261201-042",
     "beziers-20261201-057",
-    "beziers-20261202-011"
+    "beziers-20261202-011",
+    "beziers-20261214-021",
+    "beziers-20261214-033",
+    "beziers-20261214-034"
    ],
    "evenements": [
     {
@@ -1299,7 +1325,9 @@
     79
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-058"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -1349,7 +1377,10 @@
     "beziers-20261201-003",
     "beziers-20261201-026",
     "beziers-20261201-042",
-    "beziers-20261202-011"
+    "beziers-20261202-011",
+    "beziers-20261214-021",
+    "beziers-20261214-034",
+    "beziers-20261214-036"
    ],
    "evenements": [
     {
@@ -1369,7 +1400,8 @@
   "beziers-20261201-029": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -1402,7 +1434,8 @@
     "beziers-20261204-026",
     "beziers-20261204-029",
     "beziers-20261204-033",
-    "beziers-20261204-036"
+    "beziers-20261204-036",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -1452,7 +1485,9 @@
     "beziers-20261201-003",
     "beziers-20261201-021",
     "beziers-20261204-007",
-    "beziers-20261204-023"
+    "beziers-20261204-023",
+    "beziers-20261214-033",
+    "beziers-20261214-060"
    ],
    "evenements": [
     {
@@ -1473,7 +1508,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 53 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante",
@@ -1575,6 +1611,7 @@
     "alertes": [
      "Vendu loué : loyer réel 500 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 16% sous la médiane DVF, 0.3 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -1622,7 +1659,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -1650,7 +1688,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-012",
-    "beziers-20261201-080"
+    "beziers-20261201-080",
+    "beziers-20261214-057"
    ],
    "evenements": [
     {
@@ -1893,7 +1932,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-018"
+    "beziers-20261204-018",
+    "beziers-20261214-036"
    ],
    "evenements": [
     {
@@ -1913,7 +1953,8 @@
   "beziers-20261201-040": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -1939,7 +1980,9 @@
     87
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-009"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -1988,7 +2031,9 @@
     "beziers-20261201-014",
     "beziers-20261201-061",
     "beziers-20261201-088",
-    "beziers-20261204-014"
+    "beziers-20261204-014",
+    "beziers-20261214-044",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -2040,7 +2085,10 @@
     "beziers-20261201-026",
     "beziers-20261201-028",
     "beziers-20261201-057",
-    "beziers-20261202-011"
+    "beziers-20261202-011",
+    "beziers-20261214-021",
+    "beziers-20261214-034",
+    "beziers-20261214-036"
    ],
    "evenements": [
     {
@@ -2296,7 +2344,9 @@
     "beziers-20261201-072",
     "beziers-20261201-088",
     "beziers-20261202-002",
-    "beziers-20261204-012"
+    "beziers-20261204-012",
+    "beziers-20261214-044",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -2390,7 +2440,9 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-007",
-    "beziers-20261201-013"
+    "beziers-20261201-013",
+    "beziers-20261214-035",
+    "beziers-20261214-039"
    ],
    "evenements": [
     {
@@ -2493,7 +2545,9 @@
     "beziers-20261201-047",
     "beziers-20261201-072",
     "beziers-20261202-002",
-    "beziers-20261204-012"
+    "beziers-20261204-012",
+    "beziers-20261214-015",
+    "beziers-20261214-044"
    ],
    "evenements": [
     {
@@ -2544,7 +2598,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-009"
+    "beziers-20261204-009",
+    "beziers-20261214-041"
    ],
    "evenements": [
     {
@@ -2692,7 +2747,9 @@
     31
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-040"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -2739,7 +2796,10 @@
     47
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-004",
+    "beziers-20261214-023"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -2787,7 +2847,11 @@
    "doublons_possibles": [
     "beziers-20261201-026",
     "beziers-20261201-053",
-    "beziers-20261202-011"
+    "beziers-20261202-011",
+    "beziers-20261214-006",
+    "beziers-20261214-021",
+    "beziers-20261214-031",
+    "beziers-20261214-034"
    ],
    "evenements": [
     {
@@ -2807,7 +2871,8 @@
   "beziers-20261201-058": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -2921,7 +2986,10 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261201-083"
+    "beziers-20261201-083",
+    "beziers-20261214-007",
+    "beziers-20261214-023",
+    "beziers-20261214-050"
    ],
    "evenements": [
     {
@@ -2973,7 +3041,10 @@
     "beziers-20261201-070",
     "beziers-20261201-072",
     "beziers-20261201-088",
-    "beziers-20261204-014"
+    "beziers-20261204-014",
+    "beziers-20261214-019",
+    "beziers-20261214-044",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -3015,7 +3086,9 @@
     70
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-032"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -3065,7 +3138,8 @@
     "beziers-20261201-054",
     "beziers-20261202-001",
     "beziers-20261204-028",
-    "beziers-20261204-034"
+    "beziers-20261204-034",
+    "beziers-20261214-014"
    ],
    "evenements": [
     {
@@ -3086,6 +3160,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 36% sous la médiane DVF, 0.8 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -3133,7 +3208,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 18 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -566.05,
@@ -3201,7 +3277,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261202-009"
+    "beziers-20261202-009",
+    "beziers-20261214-008"
    ],
    "evenements": [
     {
@@ -3221,7 +3298,8 @@
   "beziers-20261201-067": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -342.34,
@@ -3244,7 +3322,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-010"
+    "beziers-20261204-010",
+    "beziers-20261214-054"
    ],
    "evenements": [
     {
@@ -3264,7 +3343,8 @@
   "beziers-20261201-068": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -3291,7 +3371,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-023"
+    "beziers-20261204-023",
+    "beziers-20261214-060"
    ],
    "evenements": [
     {
@@ -3311,7 +3392,8 @@
   "beziers-20261201-069": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -3340,7 +3422,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-025",
-    "beziers-20261204-032"
+    "beziers-20261204-032",
+    "beziers-20261214-003"
    ],
    "evenements": [
     {
@@ -3361,7 +3444,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 485 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -296.77,
@@ -3388,7 +3472,9 @@
     "beziers-20261201-061",
     "beziers-20261201-072",
     "beziers-20261201-088",
-    "beziers-20261204-038"
+    "beziers-20261204-038",
+    "beziers-20261214-019",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -3487,7 +3573,10 @@
     "beziers-20261201-061",
     "beziers-20261201-070",
     "beziers-20261201-088",
-    "beziers-20261202-002"
+    "beziers-20261202-002",
+    "beziers-20261214-019",
+    "beziers-20261214-044",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -3507,7 +3596,8 @@
   "beziers-20261201-073": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -3533,7 +3623,9 @@
     36
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-042"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -3581,7 +3673,8 @@
     "beziers-20261204-004",
     "beziers-20261204-026",
     "beziers-20261204-029",
-    "beziers-20261204-036"
+    "beziers-20261204-036",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -3667,7 +3760,10 @@
     35
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-047",
+    "beziers-20261214-060"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -3714,7 +3810,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261201-053"
+    "beziers-20261201-053",
+    "beziers-20261214-031"
    ],
    "evenements": [
     {
@@ -3827,7 +3924,8 @@
   "beziers-20261201-080": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -3856,7 +3954,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-012",
-    "beziers-20261201-034"
+    "beziers-20261201-034",
+    "beziers-20261214-057"
    ],
    "evenements": [
     {
@@ -3996,7 +4095,11 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-060",
-    "beziers-20261204-035"
+    "beziers-20261204-035",
+    "beziers-20261214-007",
+    "beziers-20261214-023",
+    "beziers-20261214-027",
+    "beziers-20261214-050"
    ],
    "evenements": [
     {
@@ -4131,7 +4234,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-002",
-    "beziers-20261202-004"
+    "beziers-20261202-004",
+    "beziers-20261214-016"
    ],
    "evenements": [
     {
@@ -4151,7 +4255,8 @@
   "beziers-20261201-087": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -4233,7 +4338,10 @@
     "beziers-20261201-061",
     "beziers-20261201-070",
     "beziers-20261201-072",
-    "beziers-20261202-002"
+    "beziers-20261202-002",
+    "beziers-20261214-019",
+    "beziers-20261214-044",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -4334,7 +4442,9 @@
     "beziers-20261201-047",
     "beziers-20261201-051",
     "beziers-20261201-072",
-    "beziers-20261204-012"
+    "beziers-20261204-012",
+    "beziers-20261214-015",
+    "beziers-20261214-044"
    ],
    "evenements": [
     {
@@ -4429,7 +4539,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261201-086"
+    "beziers-20261201-086",
+    "beziers-20261214-016"
    ],
    "evenements": [
     {
@@ -4476,7 +4587,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261202-008"
+    "beziers-20261202-008",
+    "beziers-20261214-052"
    ],
    "evenements": [
     {
@@ -4769,7 +4881,11 @@
     "beziers-20261201-026",
     "beziers-20261201-028",
     "beziers-20261201-042",
-    "beziers-20261201-057"
+    "beziers-20261201-057",
+    "beziers-20261214-021",
+    "beziers-20261214-031",
+    "beziers-20261214-033",
+    "beziers-20261214-034"
    ],
    "evenements": [
     {
@@ -4865,7 +4981,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-013",
-    "beziers-20261204-020"
+    "beziers-20261204-020",
+    "beziers-20261214-046"
    ],
    "evenements": [
     {
@@ -4885,24 +5002,25 @@
   "beziers-20261204-002": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -191.46,
+    "cashflow": -206.17,
     "classement": "Poubelle",
     "date": "2026-12-14",
     "distance_centre_m": 79,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.063,
+    "ecart_dvf": 0.145,
     "infos_manquantes": [
      "taxe foncière"
     ],
     "loyer_retenu": 562,
-    "note": 24.2,
+    "note": 22.0,
     "prix_max_cf0": 50434,
-    "raison": "Cash-flow -191 €/mois après impôt (< −50 €/mois).",
+    "raison": "Cash-flow -206 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0793
    },
    "cle": [
@@ -4931,7 +5049,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 650 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -4960,7 +5079,8 @@
    "doublons_possibles": [
     "beziers-20261201-013",
     "beziers-20261201-015",
-    "beziers-20261202-008"
+    "beziers-20261202-008",
+    "beziers-20261214-035"
    ],
    "evenements": [
     {
@@ -4980,7 +5100,8 @@
   "beziers-20261204-004": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -5014,7 +5135,8 @@
     "beziers-20261204-026",
     "beziers-20261204-029",
     "beziers-20261204-036",
-    "beziers-20261204-037"
+    "beziers-20261204-037",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -5109,7 +5231,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261204-009",
-    "beziers-20261204-010"
+    "beziers-20261204-010",
+    "beziers-20261214-041"
    ],
    "evenements": [
     {
@@ -5159,7 +5282,9 @@
     "beziers-20261201-003",
     "beziers-20261201-021",
     "beziers-20261201-030",
-    "beziers-20261204-023"
+    "beziers-20261204-023",
+    "beziers-20261214-033",
+    "beziers-20261214-056"
    ],
    "evenements": [
     {
@@ -5254,7 +5379,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-052",
-    "beziers-20261204-006"
+    "beziers-20261204-006",
+    "beziers-20261214-041"
    ],
    "evenements": [
     {
@@ -5303,7 +5429,9 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-067",
-    "beziers-20261204-006"
+    "beziers-20261204-006",
+    "beziers-20261214-041",
+    "beziers-20261214-054"
    ],
    "evenements": [
     {
@@ -5324,6 +5452,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 28% sous la médiane DVF, 0.5 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -5352,7 +5481,9 @@
     85
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-002"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -5400,7 +5531,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-051",
-    "beziers-20261202-002"
+    "beziers-20261202-002",
+    "beziers-20261214-015"
    ],
    "evenements": [
     {
@@ -5420,7 +5552,8 @@
   "beziers-20261204-013": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -5447,7 +5580,9 @@
     85
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-055"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -5544,7 +5679,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "beziers-20261201-017",
-    "beziers-20261201-078"
+    "beziers-20261201-078",
+    "beziers-20261214-010"
    ],
    "evenements": [
     {
@@ -5689,7 +5825,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261201-039"
+    "beziers-20261201-039",
+    "beziers-20261214-036"
    ],
    "evenements": [
     {
@@ -5786,7 +5923,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-001"
+    "beziers-20261204-001",
+    "beziers-20261214-046"
    ],
    "evenements": [
     {
@@ -5832,7 +5970,9 @@
     38
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-056"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -5931,7 +6071,9 @@
     "beziers-20261201-003",
     "beziers-20261201-021",
     "beziers-20261201-030",
-    "beziers-20261204-007"
+    "beziers-20261204-007",
+    "beziers-20261214-033",
+    "beziers-20261214-060"
    ],
    "evenements": [
     {
@@ -5951,7 +6093,8 @@
   "beziers-20261204-024": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -5978,7 +6121,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-022"
+    "beziers-20261204-022",
+    "beziers-20261214-040"
    ],
    "evenements": [
     {
@@ -5998,7 +6142,8 @@
   "beziers-20261204-025": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -6078,7 +6223,8 @@
     "beziers-20261201-074",
     "beziers-20261204-004",
     "beziers-20261204-029",
-    "beziers-20261204-036"
+    "beziers-20261204-036",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -6098,7 +6244,8 @@
   "beziers-20261204-027": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -6145,7 +6292,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 449 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -6230,7 +6378,8 @@
     "beziers-20261204-004",
     "beziers-20261204-026",
     "beziers-20261204-036",
-    "beziers-20261204-037"
+    "beziers-20261204-037",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -6250,7 +6399,8 @@
   "beziers-20261204-030": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -6318,7 +6468,11 @@
     80
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-011",
+    "beziers-20261214-025",
+    "beziers-20261214-030"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -6414,7 +6568,9 @@
     61
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-005"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -6482,7 +6638,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 23 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -544.03,
@@ -6504,7 +6661,11 @@
     50
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-007",
+    "beziers-20261214-027",
+    "beziers-20261214-050"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -6557,7 +6718,8 @@
     "beziers-20261204-004",
     "beziers-20261204-026",
     "beziers-20261204-029",
-    "beziers-20261204-037"
+    "beziers-20261204-037",
+    "beziers-20261214-013"
    ],
    "evenements": [
     {
@@ -6656,7 +6818,9 @@
    "doublons_possibles": [
     "beziers-20261201-004",
     "beziers-20261201-053",
-    "beziers-20261201-070"
+    "beziers-20261201-070",
+    "beziers-20261214-006",
+    "beziers-20261214-019"
    ],
    "evenements": [
     {
@@ -6703,7 +6867,9 @@
     68
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-018"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -6820,7 +6986,8 @@
   "beziers-20261214-004": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -6944,7 +7111,8 @@
     "beziers-20261201-004",
     "beziers-20261201-053",
     "beziers-20261201-057",
-    "beziers-20261204-038"
+    "beziers-20261204-038",
+    "beziers-20261214-021"
    ],
    "evenements": [
     {
@@ -6994,7 +7162,10 @@
    "doublons_possibles": [
     "beziers-20261201-060",
     "beziers-20261201-083",
-    "beziers-20261204-035"
+    "beziers-20261204-035",
+    "beziers-20261214-023",
+    "beziers-20261214-027",
+    "beziers-20261214-050"
    ],
    "evenements": [
     {
@@ -7014,7 +7185,8 @@
   "beziers-20261214-008": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7111,7 +7283,8 @@
   "beziers-20261214-010": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7187,7 +7360,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "beziers-20261204-031"
+    "beziers-20261204-031",
+    "beziers-20261214-030"
    ],
    "evenements": [
     {
@@ -7234,7 +7408,9 @@
     83
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-029"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -7307,7 +7483,8 @@
   "beziers-20261214-014": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7407,7 +7584,8 @@
   "beziers-20261214-016": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7484,7 +7662,9 @@
     30
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261214-024"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -7584,7 +7764,9 @@
     "beziers-20261201-070",
     "beziers-20261201-072",
     "beziers-20261201-088",
-    "beziers-20261204-038"
+    "beziers-20261204-038",
+    "beziers-20261214-059",
+    "beziers-20261214-061"
    ],
    "evenements": [
     {
@@ -7685,7 +7867,8 @@
     "beziers-20261201-042",
     "beziers-20261201-057",
     "beziers-20261202-011",
-    "beziers-20261214-006"
+    "beziers-20261214-006",
+    "beziers-20261214-034"
    ],
    "evenements": [
     {
@@ -7706,6 +7889,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 27% sous la médiane DVF, 0.0 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -7754,7 +7938,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 470 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7785,7 +7970,8 @@
     "beziers-20261201-056",
     "beziers-20261201-060",
     "beziers-20261201-083",
-    "beziers-20261214-007"
+    "beziers-20261214-007",
+    "beziers-20261214-050"
    ],
    "evenements": [
     {
@@ -7853,7 +8039,8 @@
   "beziers-20261214-025": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7945,7 +8132,8 @@
   "beziers-20261214-027": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7975,7 +8163,8 @@
    "doublons_possibles": [
     "beziers-20261201-083",
     "beziers-20261204-035",
-    "beziers-20261214-007"
+    "beziers-20261214-007",
+    "beziers-20261214-050"
    ],
    "evenements": [
     {
@@ -8166,7 +8355,9 @@
     "beziers-20261201-021",
     "beziers-20261201-057",
     "beziers-20261201-077",
-    "beziers-20261204-021"
+    "beziers-20261204-021",
+    "beziers-20261214-033",
+    "beziers-20261214-056"
    ],
    "evenements": [
     {
@@ -8262,7 +8453,9 @@
     "beziers-20261201-030",
     "beziers-20261202-011",
     "beziers-20261204-007",
-    "beziers-20261214-031"
+    "beziers-20261214-031",
+    "beziers-20261214-034",
+    "beziers-20261214-056"
    ],
    "evenements": [
     {
@@ -8370,7 +8563,8 @@
     "beziers-20261201-015",
     "beziers-20261202-005",
     "beziers-20261202-008",
-    "beziers-20261204-003"
+    "beziers-20261204-003",
+    "beziers-20261214-039"
    ],
    "evenements": [
     {
@@ -8584,7 +8778,8 @@
   "beziers-20261214-040": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -8633,7 +8828,8 @@
   "beziers-20261214-041": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -348.56,
@@ -8800,7 +8996,8 @@
     "beziers-20261201-061",
     "beziers-20261201-072",
     "beziers-20261201-088",
-    "beziers-20261202-002"
+    "beziers-20261202-002",
+    "beziers-20261214-059"
    ],
    "evenements": [
     {
@@ -9159,7 +9356,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 528 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -9399,7 +9597,8 @@
   "beziers-20261214-057": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -9449,6 +9648,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 31% sous la médiane DVF, 0.5 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -9792,7 +9992,8 @@
   "lunel-20261201-002": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -333.69,
@@ -9837,7 +10038,8 @@
     "alertes": [
      "Vendu loué : loyer réel 410 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (0 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (0 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "prix bas",
@@ -9981,7 +10183,8 @@
   "lunel-20261204-002": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -10029,7 +10232,8 @@
   "lunel-20261214-001": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "prix bas",
@@ -10351,7 +10555,9 @@
    "doublons_possibles": [
     "nimes-20261201-009",
     "nimes-20261201-024",
-    "nimes-20261204-015"
+    "nimes-20261204-015",
+    "nimes-20261214-031",
+    "nimes-20261214-059"
    ],
    "evenements": [
     {
@@ -10404,7 +10610,9 @@
     "nimes-20261201-021",
     "nimes-20261201-025",
     "nimes-20261201-047",
-    "nimes-20261201-059"
+    "nimes-20261201-059",
+    "nimes-20261214-001",
+    "nimes-20261214-004"
    ],
    "evenements": [
     {
@@ -10452,7 +10660,10 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-054",
-    "nimes-20261204-036"
+    "nimes-20261204-036",
+    "nimes-20261214-018",
+    "nimes-20261214-038",
+    "nimes-20261214-054"
    ],
    "evenements": [
     {
@@ -10499,7 +10710,9 @@
     63
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-042"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -10520,6 +10733,7 @@
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
      "Charges de copro anormalement basses (8 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 15% sous la médiane DVF, 0.5 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -10644,7 +10858,9 @@
     "nimes-20261201-003",
     "nimes-20261201-024",
     "nimes-20261204-037",
-    "nimes-20261204-042"
+    "nimes-20261204-042",
+    "nimes-20261214-011",
+    "nimes-20261214-031"
    ],
    "evenements": [
     {
@@ -10692,7 +10908,9 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-105"
+    "nimes-20261201-105",
+    "nimes-20261214-019",
+    "nimes-20261214-044"
    ],
    "evenements": [
     {
@@ -10740,7 +10958,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-044"
+    "nimes-20261201-044",
+    "nimes-20261214-056"
    ],
    "evenements": [
     {
@@ -10760,7 +10979,8 @@
   "nimes-20261201-012": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -10802,7 +11022,9 @@
     "nimes-20261204-038",
     "nimes-20261204-040",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-012",
+    "nimes-20261214-014"
    ],
    "evenements": [
     {
@@ -10851,7 +11073,8 @@
    "doublons_possibles": [
     "nimes-20261201-101",
     "nimes-20261202-020",
-    "nimes-20261204-046"
+    "nimes-20261204-046",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -10871,7 +11094,8 @@
   "nimes-20261201-014": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante",
@@ -10903,7 +11127,9 @@
    "doublons_possibles": [
     "nimes-20261202-013",
     "nimes-20261204-021",
-    "nimes-20261204-033"
+    "nimes-20261204-033",
+    "nimes-20261214-006",
+    "nimes-20261214-024"
    ],
    "evenements": [
     {
@@ -10924,7 +11150,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (1 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -10954,7 +11181,9 @@
     "nimes-20261201-028",
     "nimes-20261201-078",
     "nimes-20261201-107",
-    "nimes-20261204-011"
+    "nimes-20261204-011",
+    "nimes-20261214-016",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -11002,7 +11231,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-045",
-    "nimes-20261201-084"
+    "nimes-20261201-084",
+    "nimes-20261214-041"
    ],
    "evenements": [
     {
@@ -11060,7 +11290,11 @@
     "nimes-20261204-029",
     "nimes-20261204-033",
     "nimes-20261204-035",
-    "nimes-20261204-044"
+    "nimes-20261204-044",
+    "nimes-20261214-003",
+    "nimes-20261214-006",
+    "nimes-20261214-040",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -11179,7 +11413,8 @@
   "nimes-20261201-020": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -381.86,
@@ -11262,7 +11497,10 @@
     "nimes-20261201-025",
     "nimes-20261201-055",
     "nimes-20261201-072",
-    "nimes-20261201-094"
+    "nimes-20261201-094",
+    "nimes-20261214-001",
+    "nimes-20261214-004",
+    "nimes-20261214-072"
    ],
    "evenements": [
     {
@@ -11380,7 +11618,8 @@
   "nimes-20261201-024": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -11410,7 +11649,11 @@
     "nimes-20261201-003",
     "nimes-20261201-009",
     "nimes-20261204-015",
-    "nimes-20261204-048"
+    "nimes-20261204-048",
+    "nimes-20261214-031",
+    "nimes-20261214-059",
+    "nimes-20261214-066",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -11463,7 +11706,10 @@
     "nimes-20261201-021",
     "nimes-20261201-055",
     "nimes-20261201-072",
-    "nimes-20261201-094"
+    "nimes-20261201-094",
+    "nimes-20261214-001",
+    "nimes-20261214-004",
+    "nimes-20261214-072"
    ],
    "evenements": [
     {
@@ -11531,7 +11777,8 @@
   "nimes-20261201-027": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -11562,7 +11809,9 @@
     "nimes-20261201-100",
     "nimes-20261202-008",
     "nimes-20261202-017",
-    "nimes-20261204-006"
+    "nimes-20261204-006",
+    "nimes-20261214-037",
+    "nimes-20261214-047"
    ],
    "evenements": [
     {
@@ -11582,7 +11831,8 @@
   "nimes-20261201-028": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -11615,7 +11865,10 @@
     "nimes-20261201-033",
     "nimes-20261201-078",
     "nimes-20261202-015",
-    "nimes-20261204-011"
+    "nimes-20261204-011",
+    "nimes-20261214-016",
+    "nimes-20261214-034",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -11670,7 +11923,10 @@
     "nimes-20261201-086",
     "nimes-20261201-107",
     "nimes-20261202-015",
-    "nimes-20261202-020"
+    "nimes-20261202-020",
+    "nimes-20261214-016",
+    "nimes-20261214-052",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -11717,7 +11973,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-034"
+    "nimes-20261201-034",
+    "nimes-20261214-058"
    ],
    "evenements": [
     {
@@ -11829,7 +12086,9 @@
     "nimes-20261204-038",
     "nimes-20261204-040",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-012",
+    "nimes-20261214-014"
    ],
    "evenements": [
     {
@@ -11851,7 +12110,8 @@
     "alertes": [
      "Vendu loué : loyer réel 529 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (1 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -11885,7 +12145,9 @@
     "nimes-20261201-086",
     "nimes-20261201-107",
     "nimes-20261202-015",
-    "nimes-20261202-020"
+    "nimes-20261202-020",
+    "nimes-20261214-016",
+    "nimes-20261214-052"
    ],
    "evenements": [
     {
@@ -11932,7 +12194,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-030"
+    "nimes-20261201-030",
+    "nimes-20261214-058"
    ],
    "evenements": [
     {
@@ -11982,7 +12245,11 @@
    "doublons_possibles": [
     "nimes-20261201-041",
     "nimes-20261201-071",
-    "nimes-20261201-073"
+    "nimes-20261201-073",
+    "nimes-20261214-008",
+    "nimes-20261214-020",
+    "nimes-20261214-043",
+    "nimes-20261214-063"
    ],
    "evenements": [
     {
@@ -12035,7 +12302,9 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261204-007"
+    "nimes-20261204-007",
+    "nimes-20261214-021",
+    "nimes-20261214-030"
    ],
    "evenements": [
     {
@@ -12056,7 +12325,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (7 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (7 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -12082,7 +12352,9 @@
     45
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-053"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -12150,7 +12422,8 @@
   "nimes-20261201-039": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -12185,7 +12458,9 @@
     "nimes-20261204-010",
     "nimes-20261204-029",
     "nimes-20261204-038",
-    "nimes-20261204-040"
+    "nimes-20261204-040",
+    "nimes-20261214-012",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -12283,7 +12558,10 @@
     "nimes-20261201-035",
     "nimes-20261201-082",
     "nimes-20261201-083",
-    "nimes-20261201-088"
+    "nimes-20261201-088",
+    "nimes-20261214-009",
+    "nimes-20261214-043",
+    "nimes-20261214-051"
    ],
    "evenements": [
     {
@@ -12303,7 +12581,8 @@
   "nimes-20261201-042": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "prix bas",
@@ -12428,7 +12707,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-011"
+    "nimes-20261201-011",
+    "nimes-20261214-015"
    ],
    "evenements": [
     {
@@ -12574,7 +12854,9 @@
    "doublons_possibles": [
     "nimes-20261201-004",
     "nimes-20261201-059",
-    "nimes-20261204-022"
+    "nimes-20261204-022",
+    "nimes-20261214-001",
+    "nimes-20261214-004"
    ],
    "evenements": [
     {
@@ -12594,7 +12876,8 @@
   "nimes-20261201-048": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -12624,7 +12907,8 @@
     "nimes-20261201-027",
     "nimes-20261202-007",
     "nimes-20261202-017",
-    "nimes-20261204-006"
+    "nimes-20261204-006",
+    "nimes-20261214-049"
    ],
    "evenements": [
     {
@@ -12726,7 +13010,9 @@
     "nimes-20261201-086",
     "nimes-20261201-098",
     "nimes-20261201-107",
-    "nimes-20261202-007"
+    "nimes-20261202-007",
+    "nimes-20261214-052",
+    "nimes-20261214-055"
    ],
    "evenements": [
     {
@@ -12796,6 +13082,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 21% sous la médiane DVF, 0.7 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -12823,7 +13110,10 @@
     64
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-045",
+    "nimes-20261214-070"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -12890,7 +13180,8 @@
     "alertes": [
      "Vendu loué : loyer réel 429 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (1 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (1 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -12968,7 +13259,8 @@
    "doublons_possibles": [
     "nimes-20261201-021",
     "nimes-20261201-025",
-    "nimes-20261201-072"
+    "nimes-20261201-072",
+    "nimes-20261214-072"
    ],
    "evenements": [
     {
@@ -13162,7 +13454,9 @@
    "doublons_possibles": [
     "nimes-20261201-004",
     "nimes-20261201-047",
-    "nimes-20261204-022"
+    "nimes-20261204-022",
+    "nimes-20261214-001",
+    "nimes-20261214-004"
    ],
    "evenements": [
     {
@@ -13412,7 +13706,9 @@
     "nimes-20261201-039",
     "nimes-20261202-021",
     "nimes-20261204-029",
-    "nimes-20261204-038"
+    "nimes-20261204-038",
+    "nimes-20261214-012",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -13460,7 +13756,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-081",
-    "nimes-20261202-005"
+    "nimes-20261202-005",
+    "nimes-20261214-069"
    ],
    "evenements": [
     {
@@ -13608,7 +13905,9 @@
     41
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-057"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -13661,7 +13960,9 @@
     "nimes-20261204-032",
     "nimes-20261204-037",
     "nimes-20261204-040",
-    "nimes-20261204-042"
+    "nimes-20261204-042",
+    "nimes-20261214-011",
+    "nimes-20261214-014"
    ],
    "evenements": [
     {
@@ -13709,7 +14010,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261202-022"
+    "nimes-20261202-022",
+    "nimes-20261214-027"
    ],
    "evenements": [
     {
@@ -13757,7 +14059,10 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-035",
-    "nimes-20261201-073"
+    "nimes-20261201-073",
+    "nimes-20261214-008",
+    "nimes-20261214-020",
+    "nimes-20261214-063"
    ],
    "evenements": [
     {
@@ -13806,7 +14111,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-025",
-    "nimes-20261201-055"
+    "nimes-20261201-055",
+    "nimes-20261214-072"
    ],
    "evenements": [
     {
@@ -13856,7 +14162,10 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-035",
-    "nimes-20261201-071"
+    "nimes-20261201-071",
+    "nimes-20261214-008",
+    "nimes-20261214-020",
+    "nimes-20261214-063"
    ],
    "evenements": [
     {
@@ -13903,7 +14212,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261202-003"
+    "nimes-20261202-003",
+    "nimes-20261214-074"
    ],
    "evenements": [
     {
@@ -14000,7 +14310,9 @@
     "nimes-20261201-078",
     "nimes-20261201-086",
     "nimes-20261201-098",
-    "nimes-20261201-107"
+    "nimes-20261201-107",
+    "nimes-20261214-052",
+    "nimes-20261214-055"
    ],
    "evenements": [
     {
@@ -14050,7 +14362,11 @@
    "doublons_possibles": [
     "nimes-20261201-014",
     "nimes-20261204-012",
-    "nimes-20261204-021"
+    "nimes-20261204-021",
+    "nimes-20261214-006",
+    "nimes-20261214-025",
+    "nimes-20261214-068",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -14071,7 +14387,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 550 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -14107,7 +14424,9 @@
     "nimes-20261201-076",
     "nimes-20261201-107",
     "nimes-20261202-015",
-    "nimes-20261204-011"
+    "nimes-20261204-011",
+    "nimes-20261214-016",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -14221,7 +14540,8 @@
   "nimes-20261201-081": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -14250,7 +14570,8 @@
    "doublons_possibles": [
     "nimes-20261201-065",
     "nimes-20261201-095",
-    "nimes-20261204-041"
+    "nimes-20261204-041",
+    "nimes-20261214-069"
    ],
    "evenements": [
     {
@@ -14306,7 +14627,8 @@
     "nimes-20261201-041",
     "nimes-20261201-083",
     "nimes-20261201-088",
-    "nimes-20261201-089"
+    "nimes-20261201-089",
+    "nimes-20261214-009"
    ],
    "evenements": [
     {
@@ -14361,7 +14683,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-082",
-    "nimes-20261201-089"
+    "nimes-20261201-089",
+    "nimes-20261214-033"
    ],
    "evenements": [
     {
@@ -14405,7 +14728,9 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-016"
+    "nimes-20261201-016",
+    "nimes-20261214-041",
+    "nimes-20261214-056"
    ],
    "evenements": [
     {
@@ -14482,10 +14807,10 @@
     "date": "2026-12-14",
     "distance_centre_m": 1458,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.121,
+    "ecart_dvf": -0.083,
     "infos_manquantes": [],
     "loyer_retenu": 552,
-    "note": 35.3,
+    "note": 33.0,
     "prix_max_cf0": 45000,
     "raison": "Cash-flow -222 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0779
@@ -14499,7 +14824,10 @@
    "doublons_possibles": [
     "nimes-20261201-033",
     "nimes-20261201-076",
-    "nimes-20261202-020"
+    "nimes-20261202-020",
+    "nimes-20261214-017",
+    "nimes-20261214-052",
+    "nimes-20261214-061"
    ],
    "evenements": [
     {
@@ -14597,7 +14925,10 @@
     "nimes-20261201-082",
     "nimes-20261201-083",
     "nimes-20261201-089",
-    "nimes-20261202-006"
+    "nimes-20261202-006",
+    "nimes-20261214-009",
+    "nimes-20261214-043",
+    "nimes-20261214-051"
    ],
    "evenements": [
     {
@@ -14653,7 +14984,8 @@
    "doublons_possibles": [
     "nimes-20261201-082",
     "nimes-20261201-083",
-    "nimes-20261201-102"
+    "nimes-20261201-102",
+    "nimes-20261214-033"
    ],
    "evenements": [
     {
@@ -14757,7 +15089,9 @@
     32
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-035"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -15101,7 +15435,10 @@
    "doublons_possibles": [
     "nimes-20261201-050",
     "nimes-20261201-076",
-    "nimes-20261202-017"
+    "nimes-20261202-017",
+    "nimes-20261214-017",
+    "nimes-20261214-055",
+    "nimes-20261214-060"
    ],
    "evenements": [
     {
@@ -15146,7 +15483,9 @@
    "doublons_possibles": [
     "nimes-20261202-025",
     "nimes-20261202-029",
-    "nimes-20261204-045"
+    "nimes-20261204-045",
+    "nimes-20261214-007",
+    "nimes-20261214-054"
    ],
    "evenements": [
     {
@@ -15196,7 +15535,9 @@
     "nimes-20261201-027",
     "nimes-20261202-008",
     "nimes-20261204-006",
-    "nimes-20261204-026"
+    "nimes-20261204-026",
+    "nimes-20261214-002",
+    "nimes-20261214-037"
    ],
    "evenements": [
     {
@@ -15248,7 +15589,8 @@
    "doublons_possibles": [
     "nimes-20261201-013",
     "nimes-20261202-020",
-    "nimes-20261204-046"
+    "nimes-20261204-046",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -15348,7 +15690,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-049"
+    "nimes-20261201-049",
+    "nimes-20261214-021"
    ],
    "evenements": [
     {
@@ -15399,7 +15742,9 @@
     "nimes-20261201-097",
     "nimes-20261201-100",
     "nimes-20261202-008",
-    "nimes-20261204-026"
+    "nimes-20261204-026",
+    "nimes-20261214-037",
+    "nimes-20261214-047"
    ],
    "evenements": [
     {
@@ -15449,7 +15794,9 @@
    "doublons_possibles": [
     "nimes-20261201-010",
     "nimes-20261202-001",
-    "nimes-20261204-005"
+    "nimes-20261204-005",
+    "nimes-20261214-019",
+    "nimes-20261214-044"
    ],
    "evenements": [
     {
@@ -15551,7 +15898,9 @@
     "nimes-20261201-050",
     "nimes-20261201-076",
     "nimes-20261201-078",
-    "nimes-20261202-007"
+    "nimes-20261202-007",
+    "nimes-20261214-049",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -15641,7 +15990,9 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-026"
+    "nimes-20261201-026",
+    "nimes-20261214-013",
+    "nimes-20261214-050"
    ],
    "evenements": [
     {
@@ -15740,7 +16091,9 @@
     "nimes-20261204-021",
     "nimes-20261204-029",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-040",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -15788,7 +16141,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-074"
+    "nimes-20261201-074",
+    "nimes-20261214-074"
    ],
    "evenements": [
     {
@@ -15886,7 +16240,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-065",
-    "nimes-20261204-009"
+    "nimes-20261204-009",
+    "nimes-20261214-069"
    ],
    "evenements": [
     {
@@ -15931,7 +16286,9 @@
    "doublons_possibles": [
     "nimes-20261201-082",
     "nimes-20261201-088",
-    "nimes-20261204-005"
+    "nimes-20261204-005",
+    "nimes-20261214-009",
+    "nimes-20261214-051"
    ],
    "evenements": [
     {
@@ -15982,7 +16339,8 @@
     "nimes-20261201-048",
     "nimes-20261201-050",
     "nimes-20261201-107",
-    "nimes-20261202-017"
+    "nimes-20261202-017",
+    "nimes-20261214-049"
    ],
    "evenements": [
     {
@@ -16034,7 +16392,10 @@
     "nimes-20261201-100",
     "nimes-20261201-104",
     "nimes-20261204-006",
-    "nimes-20261204-026"
+    "nimes-20261204-026",
+    "nimes-20261214-002",
+    "nimes-20261214-037",
+    "nimes-20261214-047"
    ],
    "evenements": [
     {
@@ -16280,7 +16641,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-014"
+    "nimes-20261201-014",
+    "nimes-20261214-006"
    ],
    "evenements": [
     {
@@ -16326,7 +16688,10 @@
    "doublons_possibles": [
     "nimes-20261201-017",
     "nimes-20261204-033",
-    "nimes-20261204-035"
+    "nimes-20261204-035",
+    "nimes-20261214-003",
+    "nimes-20261214-024",
+    "nimes-20261214-040"
    ],
    "evenements": [
     {
@@ -16377,7 +16742,11 @@
     "nimes-20261201-029",
     "nimes-20261201-033",
     "nimes-20261201-078",
-    "nimes-20261202-020"
+    "nimes-20261202-020",
+    "nimes-20261214-016",
+    "nimes-20261214-034",
+    "nimes-20261214-052",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -16478,7 +16847,8 @@
     "nimes-20261201-048",
     "nimes-20261201-098",
     "nimes-20261202-007",
-    "nimes-20261204-006"
+    "nimes-20261204-006",
+    "nimes-20261214-055"
    ],
    "evenements": [
     {
@@ -16632,7 +17002,10 @@
     "nimes-20261201-033",
     "nimes-20261201-086",
     "nimes-20261201-101",
-    "nimes-20261204-046"
+    "nimes-20261204-046",
+    "nimes-20261214-034",
+    "nimes-20261214-052",
+    "nimes-20261214-061"
    ],
    "evenements": [
     {
@@ -16687,7 +17060,9 @@
     "nimes-20261201-064",
     "nimes-20261204-029",
     "nimes-20261204-038",
-    "nimes-20261204-040"
+    "nimes-20261204-040",
+    "nimes-20261214-012",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -16737,7 +17112,9 @@
    "doublons_possibles": [
     "nimes-20261201-070",
     "nimes-20261204-017",
-    "nimes-20261204-030"
+    "nimes-20261204-030",
+    "nimes-20261214-005",
+    "nimes-20261214-035"
    ],
    "evenements": [
     {
@@ -16785,7 +17162,9 @@
     83
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-026"
+   ],
    "evenements": [
     {
      "date": "2026-12-02",
@@ -16879,7 +17258,9 @@
     "nimes-20261201-099",
     "nimes-20261202-029",
     "nimes-20261204-045",
-    "nimes-20261204-048"
+    "nimes-20261204-048",
+    "nimes-20261214-032",
+    "nimes-20261214-054"
    ],
    "evenements": [
     {
@@ -17079,7 +17460,8 @@
     "nimes-20261202-025",
     "nimes-20261204-015",
     "nimes-20261204-045",
-    "nimes-20261204-048"
+    "nimes-20261204-048",
+    "nimes-20261214-032"
    ],
    "evenements": [
     {
@@ -17150,7 +17532,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 575 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante",
@@ -17185,7 +17568,11 @@
     "nimes-20261202-002",
     "nimes-20261204-029",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-011",
+    "nimes-20261214-014",
+    "nimes-20261214-040",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -17252,7 +17639,8 @@
   "nimes-20261204-004": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -17333,7 +17721,10 @@
     "nimes-20261201-038",
     "nimes-20261201-105",
     "nimes-20261202-001",
-    "nimes-20261202-006"
+    "nimes-20261202-006",
+    "nimes-20261214-009",
+    "nimes-20261214-043",
+    "nimes-20261214-051"
    ],
    "evenements": [
     {
@@ -17385,7 +17776,9 @@
     "nimes-20261201-048",
     "nimes-20261201-100",
     "nimes-20261202-008",
-    "nimes-20261202-017"
+    "nimes-20261202-017",
+    "nimes-20261214-002",
+    "nimes-20261214-037"
    ],
    "evenements": [
     {
@@ -17437,7 +17830,9 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-036"
+    "nimes-20261201-036",
+    "nimes-20261214-021",
+    "nimes-20261214-030"
    ],
    "evenements": [
     {
@@ -17491,7 +17886,9 @@
     "nimes-20261204-032",
     "nimes-20261204-037",
     "nimes-20261204-040",
-    "nimes-20261204-042"
+    "nimes-20261204-042",
+    "nimes-20261214-011",
+    "nimes-20261214-014"
    ],
    "evenements": [
     {
@@ -17647,7 +18044,9 @@
     "nimes-20261201-015",
     "nimes-20261201-028",
     "nimes-20261201-078",
-    "nimes-20261202-015"
+    "nimes-20261202-015",
+    "nimes-20261214-016",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -17697,7 +18096,10 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-077",
-    "nimes-20261204-021"
+    "nimes-20261204-021",
+    "nimes-20261214-025",
+    "nimes-20261214-068",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -17765,7 +18167,8 @@
   "nimes-20261204-014": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante",
@@ -17845,7 +18248,8 @@
    "doublons_possibles": [
     "nimes-20261201-003",
     "nimes-20261201-024",
-    "nimes-20261202-029"
+    "nimes-20261202-029",
+    "nimes-20261214-031"
    ],
    "evenements": [
     {
@@ -17866,6 +18270,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 34% sous la médiane DVF, 0.7 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -17890,7 +18295,10 @@
     65
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-045",
+    "nimes-20261214-070"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -17937,7 +18345,9 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261202-022",
-    "nimes-20261204-030"
+    "nimes-20261204-030",
+    "nimes-20261214-005",
+    "nimes-20261214-010"
    ],
    "evenements": [
     {
@@ -18079,7 +18489,12 @@
     36
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-018",
+    "nimes-20261214-032",
+    "nimes-20261214-038",
+    "nimes-20261214-062"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -18130,7 +18545,11 @@
     "nimes-20261201-077",
     "nimes-20261202-002",
     "nimes-20261204-012",
-    "nimes-20261204-033"
+    "nimes-20261204-033",
+    "nimes-20261214-006",
+    "nimes-20261214-025",
+    "nimes-20261214-040",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -18150,7 +18569,8 @@
   "nimes-20261204-022": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -18276,7 +18696,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261204-017",
-    "nimes-20261204-030"
+    "nimes-20261204-030",
+    "nimes-20261214-005"
    ],
    "evenements": [
     {
@@ -18373,7 +18794,9 @@
     "nimes-20261201-097",
     "nimes-20261201-100",
     "nimes-20261201-104",
-    "nimes-20261202-008"
+    "nimes-20261202-008",
+    "nimes-20261214-037",
+    "nimes-20261214-047"
    ],
    "evenements": [
     {
@@ -18487,7 +18910,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 452 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -279.1,
@@ -18519,7 +18943,10 @@
     "nimes-20261204-002",
     "nimes-20261204-038",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-012",
+    "nimes-20261214-014",
+    "nimes-20261214-040"
    ],
    "evenements": [
     {
@@ -18569,7 +18996,8 @@
    "doublons_possibles": [
     "nimes-20261202-022",
     "nimes-20261204-017",
-    "nimes-20261204-024"
+    "nimes-20261204-024",
+    "nimes-20261214-005"
    ],
    "evenements": [
     {
@@ -18670,7 +19098,9 @@
     "nimes-20261204-008",
     "nimes-20261204-037",
     "nimes-20261204-040",
-    "nimes-20261204-042"
+    "nimes-20261204-042",
+    "nimes-20261214-011",
+    "nimes-20261214-014"
    ],
    "evenements": [
     {
@@ -18721,7 +19151,12 @@
     "nimes-20261201-017",
     "nimes-20261202-014",
     "nimes-20261204-021",
-    "nimes-20261204-035"
+    "nimes-20261204-035",
+    "nimes-20261214-003",
+    "nimes-20261214-006",
+    "nimes-20261214-024",
+    "nimes-20261214-040",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -18742,7 +19177,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (7 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (7 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -288.53,
@@ -18784,6 +19220,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 24% sous la médiane DVF, 0.6 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -18814,7 +19251,9 @@
    "doublons_possibles": [
     "nimes-20261201-017",
     "nimes-20261202-014",
-    "nimes-20261204-033"
+    "nimes-20261204-033",
+    "nimes-20261214-003",
+    "nimes-20261214-024"
    ],
    "evenements": [
     {
@@ -18862,7 +19301,11 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-005",
-    "nimes-20261201-054"
+    "nimes-20261201-054",
+    "nimes-20261214-007",
+    "nimes-20261214-018",
+    "nimes-20261214-038",
+    "nimes-20261214-054"
    ],
    "evenements": [
     {
@@ -18882,7 +19325,8 @@
   "nimes-20261204-037": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -18914,7 +19358,10 @@
     "nimes-20261201-069",
     "nimes-20261204-008",
     "nimes-20261204-032",
-    "nimes-20261204-042"
+    "nimes-20261204-042",
+    "nimes-20261214-011",
+    "nimes-20261214-014",
+    "nimes-20261214-059"
    ],
    "evenements": [
     {
@@ -18969,7 +19416,9 @@
     "nimes-20261201-064",
     "nimes-20261202-021",
     "nimes-20261204-029",
-    "nimes-20261204-040"
+    "nimes-20261204-040",
+    "nimes-20261214-012",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -18989,7 +19438,8 @@
   "nimes-20261204-039": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -19078,7 +19528,9 @@
     "nimes-20261204-032",
     "nimes-20261204-038",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-012",
+    "nimes-20261214-014"
    ],
    "evenements": [
     {
@@ -19099,7 +19551,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (3 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (3 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -19127,7 +19580,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-054",
-    "nimes-20261201-081"
+    "nimes-20261201-081",
+    "nimes-20261214-007"
    ],
    "evenements": [
     {
@@ -19183,7 +19637,12 @@
     "nimes-20261204-032",
     "nimes-20261204-037",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-011",
+    "nimes-20261214-014",
+    "nimes-20261214-059",
+    "nimes-20261214-066",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -19203,7 +19662,8 @@
   "nimes-20261204-043": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -19284,7 +19744,10 @@
     "nimes-20261204-002",
     "nimes-20261204-021",
     "nimes-20261204-029",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-014",
+    "nimes-20261214-040",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -19333,7 +19796,10 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-099",
-    "nimes-20261202-025"
+    "nimes-20261202-025",
+    "nimes-20261214-007",
+    "nimes-20261214-018",
+    "nimes-20261214-054"
    ],
    "evenements": [
     {
@@ -19437,7 +19903,10 @@
     "nimes-20261204-029",
     "nimes-20261204-040",
     "nimes-20261204-042",
-    "nimes-20261204-044"
+    "nimes-20261204-044",
+    "nimes-20261214-011",
+    "nimes-20261214-014",
+    "nimes-20261214-040"
    ],
    "evenements": [
     {
@@ -19457,7 +19926,8 @@
   "nimes-20261204-048": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -19486,7 +19956,8 @@
    "doublons_possibles": [
     "nimes-20261202-025",
     "nimes-20261202-029",
-    "nimes-20261204-020"
+    "nimes-20261204-020",
+    "nimes-20261214-032"
    ],
    "evenements": [
     {
@@ -19539,7 +20010,9 @@
     "nimes-20261201-025",
     "nimes-20261201-047",
     "nimes-20261201-055",
-    "nimes-20261201-059"
+    "nimes-20261201-059",
+    "nimes-20261214-004",
+    "nimes-20261214-072"
    ],
    "evenements": [
     {
@@ -19635,7 +20108,8 @@
     "nimes-20261202-014",
     "nimes-20261204-001",
     "nimes-20261204-033",
-    "nimes-20261204-035"
+    "nimes-20261204-035",
+    "nimes-20261214-024"
    ],
    "evenements": [
     {
@@ -19794,7 +20268,8 @@
     "nimes-20261201-077",
     "nimes-20261202-013",
     "nimes-20261204-021",
-    "nimes-20261204-033"
+    "nimes-20261204-033",
+    "nimes-20261214-024"
    ],
    "evenements": [
     {
@@ -19814,7 +20289,8 @@
   "nimes-20261214-007": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -19847,7 +20323,8 @@
     "nimes-20261201-099",
     "nimes-20261204-036",
     "nimes-20261204-041",
-    "nimes-20261204-045"
+    "nimes-20261204-045",
+    "nimes-20261214-054"
    ],
    "evenements": [
     {
@@ -19868,7 +20345,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 600 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -19898,7 +20376,9 @@
    "doublons_possibles": [
     "nimes-20261201-035",
     "nimes-20261201-071",
-    "nimes-20261201-073"
+    "nimes-20261201-073",
+    "nimes-20261214-020",
+    "nimes-20261214-063"
    ],
    "evenements": [
     {
@@ -19949,7 +20429,9 @@
     "nimes-20261201-041",
     "nimes-20261201-082",
     "nimes-20261201-088",
-    "nimes-20261202-006"
+    "nimes-20261202-006",
+    "nimes-20261214-043",
+    "nimes-20261214-051"
    ],
    "evenements": [
     {
@@ -19996,7 +20478,10 @@
     34
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-035",
+    "nimes-20261214-065"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -20051,7 +20536,11 @@
     "nimes-20261204-037",
     "nimes-20261204-042",
     "nimes-20261204-044",
-    "nimes-20261204-047"
+    "nimes-20261204-047",
+    "nimes-20261214-014",
+    "nimes-20261214-059",
+    "nimes-20261214-066",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -20109,7 +20598,8 @@
     "nimes-20261201-101",
     "nimes-20261202-021",
     "nimes-20261204-029",
-    "nimes-20261204-038"
+    "nimes-20261204-038",
+    "nimes-20261214-034"
    ],
    "evenements": [
     {
@@ -20130,6 +20620,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 16% sous la médiane DVF, 0.8 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -20159,7 +20650,8 @@
    ],
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
-    "nimes-20261201-109"
+    "nimes-20261201-109",
+    "nimes-20261214-050"
    ],
    "evenements": [
     {
@@ -20179,7 +20671,8 @@
   "nimes-20261214-014": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -20321,7 +20814,9 @@
     "nimes-20261201-033",
     "nimes-20261201-078",
     "nimes-20261202-015",
-    "nimes-20261204-011"
+    "nimes-20261204-011",
+    "nimes-20261214-034",
+    "nimes-20261214-064"
    ],
    "evenements": [
     {
@@ -20371,7 +20866,11 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-086",
-    "nimes-20261201-098"
+    "nimes-20261201-098",
+    "nimes-20261214-052",
+    "nimes-20261214-055",
+    "nimes-20261214-060",
+    "nimes-20261214-061"
    ],
    "evenements": [
     {
@@ -20392,7 +20891,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 548 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [],
     "cashflow": -118.16,
@@ -20417,7 +20917,10 @@
    "doublons_possibles": [
     "nimes-20261201-005",
     "nimes-20261204-020",
-    "nimes-20261204-036"
+    "nimes-20261204-036",
+    "nimes-20261214-038",
+    "nimes-20261214-054",
+    "nimes-20261214-062"
    ],
    "evenements": [
     {
@@ -20466,7 +20969,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-010",
-    "nimes-20261201-105"
+    "nimes-20261201-105",
+    "nimes-20261214-044"
    ],
    "evenements": [
     {
@@ -20517,7 +21021,8 @@
     "nimes-20261201-035",
     "nimes-20261201-071",
     "nimes-20261201-073",
-    "nimes-20261214-008"
+    "nimes-20261214-008",
+    "nimes-20261214-063"
    ],
    "evenements": [
     {
@@ -20568,7 +21073,8 @@
    "doublons_possibles": [
     "nimes-20261201-036",
     "nimes-20261201-103",
-    "nimes-20261204-007"
+    "nimes-20261204-007",
+    "nimes-20261214-030"
    ],
    "evenements": [
     {
@@ -20615,7 +21121,9 @@
     47
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-039"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -20713,7 +21221,8 @@
     "nimes-20261204-033",
     "nimes-20261204-035",
     "nimes-20261214-003",
-    "nimes-20261214-006"
+    "nimes-20261214-006",
+    "nimes-20261214-057"
    ],
    "evenements": [
     {
@@ -20762,7 +21271,11 @@
    "doublons_possibles": [
     "nimes-20261201-077",
     "nimes-20261204-012",
-    "nimes-20261204-021"
+    "nimes-20261204-021",
+    "nimes-20261214-059",
+    "nimes-20261214-066",
+    "nimes-20261214-068",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -20948,7 +21461,9 @@
     65
    ],
    "derniere_vue": "2026-12-14",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "nimes-20261214-058"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -21048,7 +21563,10 @@
     "nimes-20261201-009",
     "nimes-20261201-024",
     "nimes-20261204-015",
-    "nimes-20261204-048"
+    "nimes-20261204-048",
+    "nimes-20261214-059",
+    "nimes-20261214-066",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -21069,7 +21587,8 @@
    "analyse": {
     "alertes": [
      "Vendu loué : loyer réel 74 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante",
@@ -21228,6 +21747,7 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
      "Opportunité : 24% sous la médiane DVF, 0.7 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
     ],
     "badges": [
@@ -21257,7 +21777,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-091",
-    "nimes-20261214-010"
+    "nimes-20261214-010",
+    "nimes-20261214-065"
    ],
    "evenements": [
     {
@@ -21357,7 +21878,8 @@
     "nimes-20261201-104",
     "nimes-20261202-008",
     "nimes-20261204-006",
-    "nimes-20261204-026"
+    "nimes-20261204-026",
+    "nimes-20261214-047"
    ],
    "evenements": [
     {
@@ -21407,7 +21929,8 @@
    "doublons_possibles": [
     "nimes-20261201-005",
     "nimes-20261204-036",
-    "nimes-20261214-018"
+    "nimes-20261214-018",
+    "nimes-20261214-062"
    ],
    "evenements": [
     {
@@ -21476,7 +21999,8 @@
   "nimes-20261214-040": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -21512,7 +22036,8 @@
     "nimes-20261204-029",
     "nimes-20261204-033",
     "nimes-20261204-035",
-    "nimes-20261204-044"
+    "nimes-20261204-044",
+    "nimes-20261214-068"
    ],
    "evenements": [
     {
@@ -21663,7 +22188,8 @@
     "nimes-20261201-082",
     "nimes-20261201-088",
     "nimes-20261204-005",
-    "nimes-20261214-009"
+    "nimes-20261214-009",
+    "nimes-20261214-051"
    ],
    "evenements": [
     {
@@ -21768,7 +22294,8 @@
    "derniere_vue": "2026-12-14",
    "doublons_possibles": [
     "nimes-20261201-052",
-    "nimes-20261204-016"
+    "nimes-20261204-016",
+    "nimes-20261214-070"
    ],
    "evenements": [
     {
@@ -22093,7 +22620,8 @@
   "nimes-20261214-052": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -22125,7 +22653,8 @@
     "nimes-20261201-076",
     "nimes-20261201-086",
     "nimes-20261202-020",
-    "nimes-20261214-017"
+    "nimes-20261214-017",
+    "nimes-20261214-061"
    ],
    "evenements": [
     {
@@ -22280,7 +22809,8 @@
     "nimes-20261201-076",
     "nimes-20261201-098",
     "nimes-20261202-017",
-    "nimes-20261214-017"
+    "nimes-20261214-017",
+    "nimes-20261214-060"
    ],
    "evenements": [
     {
@@ -22301,27 +22831,25 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (4 €/m²/an) : vérifier.",
-     "Opportunité : 30% sous la médiane DVF, 1.2 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+     "Charges de copro anormalement basses (4 €/m²/an) : vérifier."
     ],
     "badges": [
-     "opportunité",
      "info manquante"
     ],
-    "cashflow": -117.37,
+    "cashflow": -241.02,
     "classement": "Poubelle",
     "date": "2026-12-14",
     "distance_centre_m": 1154,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.295,
+    "ecart_dvf": -0.108,
     "infos_manquantes": [
      "DPE",
      "taxe foncière"
     ],
     "loyer_retenu": 664,
-    "note": 31.0,
-    "prix_max_cf0": 72810,
-    "raison": "Cash-flow -117 €/mois après impôt (< −50 €/mois).",
+    "note": 28.5,
+    "prix_max_cf0": 53716,
+    "raison": "Cash-flow -241 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0848
    },
    "cle": [
@@ -22484,7 +23012,9 @@
     "nimes-20261204-042",
     "nimes-20261214-011",
     "nimes-20261214-025",
-    "nimes-20261214-031"
+    "nimes-20261214-031",
+    "nimes-20261214-066",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -22846,7 +23376,8 @@
     "nimes-20261214-011",
     "nimes-20261214-025",
     "nimes-20261214-031",
-    "nimes-20261214-059"
+    "nimes-20261214-059",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {
@@ -22916,7 +23447,8 @@
   "nimes-20261214-068": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -22954,7 +23486,8 @@
     "nimes-20261204-044",
     "nimes-20261214-006",
     "nimes-20261214-025",
-    "nimes-20261214-040"
+    "nimes-20261214-040",
+    "nimes-20261214-073"
    ],
    "evenements": [
     {

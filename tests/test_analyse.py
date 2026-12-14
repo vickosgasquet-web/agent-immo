@@ -130,3 +130,9 @@ def test_vendu_loue_sans_loyer_elimine():
 def test_qpv_detecte_par_nom_de_quartier():
     r = analyser_annonce(annonce(ville="Nîmes", code_insee="30189", quartier="Pissevin", lat=None, lon=None), H)
     assert r["note"].details["Pénalités"] == -5 and any("QPV" in x for x in r["note"].alertes)
+
+
+def test_projet_renovation_et_alerte_qpv_centre():
+    r = analyser_annonce(annonce(prix=40_000, description="Projet de rénovation"), H)
+    assert r["travaux"]["probable"] == 400 * 45
+    assert any("QPV « Centre Ville »" in x for x in r["note"].alertes)  # Béziers, coordonnées du centre

@@ -153,11 +153,11 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         penalites.append("qpv")
         alertes.append(f"Quartier probablement en QPV « {qpv} » (d'après le nom du quartier) : vérifier l'adresse exacte sur sig.ville.gouv.fr.")
     texte_bien = " ".join(str(f.get(k) or "") for k in ("etat", "travaux_mentionnes", "description", "titre")).lower()
-    a_renover = bool(re.search(r"à rénover|a renover|rénovation (complète|totale)|plateau|gros travaux|travaux à prévoir|à rafraîchir|rafraîchissement à prévoir", texte_bien))
+    a_renover = bool(re.search(r"à rénover|a renover|rénovation (complète|totale|à prévoir)|projet de rénovation|plateau|gros travaux|travaux à prévoir|à rafraîchir|rafraîchissement à prévoir", texte_bien))
     if hyp.get("travaux"):
         travaux = hyp["travaux"]
     elif a_renover:  # règle anti-erreur n°3 : travaux en fourchette probable-haute tant que non chiffrés
-        lourd = bool(re.search(r"à rénover|a renover|plateau|rénovation (complète|totale)|gros travaux", texte_bien))
+        lourd = bool(re.search(r"à rénover|a renover|plateau|rénovation (complète|totale)|projet de rénovation|gros travaux", texte_bien))
         tm2 = (200, 400, 700) if lourd else (80, 150, 300)
         travaux = {"bas": tm2[0] * f["surface"], "probable": tm2[1] * f["surface"], "haut": tm2[2] * f["surface"],
                    "confiance": "faible", "postes": [f"estimation par défaut {tm2[1]} €/m² : annonce « {'à rénover' if lourd else 'à rafraîchir'} »"]}
@@ -271,6 +271,10 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
     centre = (((marche or {}).get("dvf") or {}).get("par_distance_au_centre_2024_2025") or {}).get("centre")
     dist = (dvf.distance_m(centre[0], centre[1], f["lat"], f["lon"])
             if centre and f.get("lat") is not None and f.get("lon") is not None else None)
+    _q = (marche or {}).get("qpv") or []
+    qpv_centre = [q for q in (_q.get("liste", []) if isinstance(_q, dict) else _q) if "centre" in str(q).lower()]
+    if qpv_centre and "qpv" not in penalites and dist is not None and dist <= 800:
+        alertes.append("Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).")
     bien_place = dist is not None and dist <= 1500 and not set(penalites) & {"qpv", "nuisance"}
     if prix_bas and peu_travaux and bien_place:
         badges.append("opportunité")
