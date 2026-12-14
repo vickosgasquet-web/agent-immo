@@ -1,0 +1,61 @@
+id: nimes-20261214-063
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1294905290A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/a6e87c1d-1ef8-45bf-9c65-a3f6b1ec2eca
+  - https://www.bienici.com/annonce/century-21-202_3681_5378
+  - https://www.bienici.com/annonce/citya-1-394-TAPP396-967628
+  - https://www.jinka.fr/ad/1582fb29-fc16-4b59-ad7c-8b08eb67faa4
+  - https://www.jinka.fr/ad/b0cdf158-cfa0-4ab5-97d1-df3b640010fa
+faits:
+  titre: Appartement 3 pièces 52 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 52
+  pieces: 3
+  etage: 4
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon, terrasse
+  parking: null
+  date_publication: '2026-12-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T3 lumineux en résidence sécurisée avec balcon loggia Cave.
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

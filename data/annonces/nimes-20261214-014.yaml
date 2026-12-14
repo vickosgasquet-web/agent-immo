@@ -1,0 +1,58 @@
+id: nimes-20261214-014
+source:
+  url: https://www.bienici.com/annonce/ag302353-551665982
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/d1cd7bf0-5dc2-4be3-a0e8-69bb62040c56
+faits:
+  titre: Appartement 2 pièces 40 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Faubourg
+  adresse_approx: null
+  lat: 43.8435
+  lon: 4.36061
+  prix: 110000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: E
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 735
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-07'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Maison de ville de 40,30 m² avec garage, près des Halles Annonce d''origine (bienici) : taxe foncière
+    735 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

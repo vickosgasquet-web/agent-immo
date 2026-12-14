@@ -1,0 +1,57 @@
+id: beziers-20261214-036
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111943147.html
+  site: lefigaro
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/48f3587d-56ba-4033-a27b-3190fb29bd46
+faits:
+  titre: Appartement 2 pièces 39 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 110000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 39
+  pieces: 2
+  etage: null
+  ascenseur: true
+  dpe: A
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 800
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Résidence sécurisée proche du centre Annonce d''origine (lefigaro) : taxe foncière 800 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

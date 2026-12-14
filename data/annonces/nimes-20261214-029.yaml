@@ -1,0 +1,60 @@
+id: nimes-20261214-029
+source:
+  url: https://www.bienici.com/annonce/ladresse-1-adresse-14684411
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/9a3c8d8e-d1e6-41e0-820a-22ead9f26d1e
+  - https://www.paruvendu.fr/immobilier/vente/appartement/1297094565A1KIVHAP000
+  - https://www.jinka.fr/ad/e26d391f-7c53-4b05-a5f9-437907099bf1
+faits:
+  titre: Appartement 4 pièces 65 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route d'arles
+  adresse_approx: null
+  lat: 43.8282
+  lon: 4.37168
+  prix: 79920
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 65
+  pieces: 4
+  etage: 6
+  ascenseur: true
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 2723
+  taxe_fonciere: null
+  nb_lots: 270
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Triangle de la gare, résidence, exclusivité Cave. Annonce d''origine (bienici) : 270 lots, charges
+    annuelles 2 723 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

@@ -1,0 +1,60 @@
+id: nimes-20261214-033
+source:
+  url: https://www.1894-immo.com/fr/immobilier/vente/appartement/nimes/nimes-appartement-de-55-m2-avec-balcon-et-cave/126365
+  site: 1894-immo.com
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/7f9e51ac-c7ec-49fd-b81a-e08b11e0f9c0
+  - https://www.bienici.com/annonce/ag302353-557609828
+  - https://www.jinka.fr/ad/b3ec6d83-2ff8-4a8c-ab88-192ac6041edb
+faits:
+  titre: Appartement 3 pièces 55 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route de beaucaire
+  adresse_approx: null
+  lat: 43.8415
+  lon: 4.38824
+  prix: 70000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 55
+  pieces: 3
+  etage: null
+  ascenseur: true
+  dpe: E
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 1112
+  taxe_fonciere: null
+  nb_lots: 114
+  etat: null
+  travaux_mentionnes: rafraîchissement
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-10'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'P3 au 8e et dernier étage avec ascenseur, rue de Brunswick Cave. Annonce d''origine (1894-immo)
+    : charges annuelles de copropriété 1 112 € (1 100 € ailleurs), 114 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

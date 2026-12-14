@@ -1,0 +1,58 @@
+id: nimes-20261214-022
+source:
+  url: https://www.bienici.com/annonce/apimo-87562462
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/2b9350b4-a1a2-42de-98e8-f17054dbdabd
+faits:
+  titre: Appartement 3 pièces 47 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Pissevin
+  adresse_approx: null
+  lat: 43.825
+  lon: 4.33791
+  prix: 63000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47
+  pieces: 3
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 1560
+  taxe_fonciere: null
+  nb_lots: 94
+  etat: null
+  travaux_mentionnes: travaux à prévoir
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 de 46,53 m² entièrement refait à neuf Cave. Annonce d''origine (bienici) : 94 lots, charges annuelles
+    1 560 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

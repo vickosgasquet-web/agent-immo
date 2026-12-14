@@ -1,0 +1,57 @@
+id: sete-20261214-005
+source:
+  url: https://www.bienici.com/annonce/hektor-accordbeziers-6934
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/1b5f7809-0fb9-4c8b-b2c8-2547337f7498
+faits:
+  titre: Appartement 2 pièces 32 m² - Sète
+  ville: Sète
+  code_insee: '34301'
+  quartier: Centre ville
+  adresse_approx: null
+  lat: 43.4034
+  lon: 3.69135
+  prix: 99000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 32
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: T2 de 32 m² au 1er étage, côté arrière
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

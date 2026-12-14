@@ -1,0 +1,57 @@
+id: beziers-20261214-033
+source:
+  url: https://www.bienici.com/annonce/twimmo-2218050
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/804c040e-f6f2-426c-afc2-a0090c5e15c9
+faits:
+  titre: Appartement 2 pièces 38 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Est
+  adresse_approx: null
+  lat: 43.3445
+  lon: 3.24621
+  prix: 79000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 38
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1192
+  taxe_fonciere: null
+  nb_lots: 41
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-11'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Écrin de verdure en centre-ville Annonce d''origine (bienici) : charges annuelles 1 192 €, 41 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

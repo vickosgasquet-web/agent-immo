@@ -1,0 +1,56 @@
+id: sete-20261214-016
+source:
+  url: https://www.jinka.fr/ad/e3302c4b-1d5b-4e87-86aa-397a73ef1016
+  site: jinka
+  date_vue: '2026-12-14'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 62 m² - Sète
+  ville: Sète
+  code_insee: '34301'
+  quartier: Centre ville
+  adresse_approx: null
+  lat: 43.4017
+  lon: 3.69661
+  prix: 128000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 62
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-14'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Annonce partenaire sans texte (risques sur Géorisques)
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

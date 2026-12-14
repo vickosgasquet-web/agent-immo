@@ -1,0 +1,57 @@
+id: mauguio-20261214-002
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t2-mauguio-34130-e864cd3f-a29b-42c2-b4ab-430e01cbc91a/
+  site: orpi.com
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/41ebe8ac-878d-4569-b572-a817e3eae5fb
+faits:
+  titre: Appartement 2 pièces 47 m² - Mauguio
+  ville: Mauguio
+  code_insee: '34154'
+  quartier: Commune de mauguio
+  adresse_approx: null
+  lat: 43.6197
+  lon: 3.9973
+  prix: 125000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 216
+  taxe_fonciere: null
+  nb_lots: 22
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-10'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Mauguio, investissement locatif
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

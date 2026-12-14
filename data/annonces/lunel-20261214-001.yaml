@@ -1,0 +1,57 @@
+id: lunel-20261214-001
+source:
+  url: https://www.bienici.com/annonce/hektor-homevision-556
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/50dee5e8-0eba-43dc-ad6d-830eacace30d
+faits:
+  titre: Appartement 2 pièces 37 m² - Lunel
+  ville: Lunel
+  code_insee: '34145'
+  quartier: Commune de lunel
+  adresse_approx: null
+  lat: 43.6787
+  lon: 4.12734
+  prix: 71000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 37
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 780
+  taxe_fonciere: null
+  nb_lots: 31
+  etat: null
+  travaux_mentionnes: travaux à prévoir (mention de l'annonce d'origine)
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-11'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: locataire déjà en place (loyer non indiqué)
+  description: 'T2 de 37 m² à deux pas de la gare Annonce d''origine (bienici) : charges annuelles 780 €, 31 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

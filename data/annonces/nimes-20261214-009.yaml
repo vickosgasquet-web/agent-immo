@@ -1,0 +1,60 @@
+id: nimes-20261214-009
+source:
+  url: https://www.bienici.com/annonce/citya-1-394-TAPP396-967632
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/6d869878-9cd8-4526-b8f1-0c3406d70d42
+  - https://www.bienici.com/annonce/citya-1-394-TAPP396-967631
+  - https://www.jinka.fr/ad/f2d4905b-1295-47a7-b1fc-81406691f951
+faits:
+  titre: Appartement 3 pièces 55 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route de beaucaire
+  adresse_approx: null
+  lat: 43.8419
+  lon: 4.38681
+  prix: 94000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 55
+  pieces: 3
+  etage: 0
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 448
+  taxe_fonciere: null
+  nb_lots: 217
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-07'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loué, locataire en place (loyer non indiqué)
+  description: 'Appartement de 55 m² en rez-de-jardin, copropriété bien entretenue Annonce d''origine (bienici)
+    : 217 lots, charges annuelles 448 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

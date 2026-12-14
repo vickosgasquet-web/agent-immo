@@ -1,0 +1,58 @@
+id: beziers-20261214-048
+source:
+  url: https://www.beziers-immobilier.eu/fiches/3-33-29_59661994/appartement-beziers-2-pieces-76-2-m2.html
+  site: beziers-immobilier.eu
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/7d9c4d6d-21a8-4ea4-b16c-15e5c92acd08
+faits:
+  titre: Appartement 2 pièces 76 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 99000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 76
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 476
+  taxe_fonciere: 1294
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de 76 m² dans un immeuble bourgeois en pierre Annonce d''origine (beziers-immobilier.eu)
+    : charges annuelles 476 €, taxe foncière 1294 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

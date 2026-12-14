@@ -1,0 +1,57 @@
+id: nimes-20261214-027
+source:
+  url: https://www.bienici.com/annonce/ag302116-551867426
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/84bc2d1b-8ff6-4a13-847a-14f769add96d
+faits:
+  titre: Appartement 1 pièces 30 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 86000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 576
+  taxe_fonciere: null
+  nb_lots: 19
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement au dernier étage Annonce d''origine (bienici) : charges courantes 576 €, 19 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

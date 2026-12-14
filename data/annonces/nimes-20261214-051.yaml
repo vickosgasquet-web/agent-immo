@@ -1,0 +1,58 @@
+id: nimes-20261214-051
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t3-nimes-30000-c3ad5592-0671-4d2a-8d10-2af162fd92ae/
+  site: orpi.com
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/f55d64d5-28c0-4904-bb25-47e76769e9c4
+faits:
+  titre: Appartement 3 pièces 55 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Route d'arles
+  adresse_approx: null
+  lat: 43.8291
+  lon: 4.36281
+  prix: 99500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 55
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 720
+  taxe_fonciere: null
+  nb_lots: 141
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'P3 avec balcon, loggia et cave, résidence des années 1960 Cave. Annonce d''origine (orpi) : 141
+    lots, charges annuelles 720 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

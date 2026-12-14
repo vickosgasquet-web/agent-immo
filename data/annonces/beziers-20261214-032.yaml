@@ -1,0 +1,58 @@
+id: beziers-20261214-032
+source:
+  url: https://www.bienici.com/annonce/ag341678-552693203
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/402a63a0-0314-46ef-bf79-5c33be9dd884
+faits:
+  titre: Appartement 3 pièces 70 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Boulevard de genève
+  adresse_approx: null
+  lat: 43.3369
+  lon: 3.23483
+  prix: 110000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 70
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 595
+  taxe_fonciere: 1412
+  nb_lots: 76
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-11'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '1er étage d''un immeuble de trois étages, ravalement fait Annonce d''origine (bienici) : charges
+    de copropriété 595 €/an, taxe foncière 1 412 €, 76 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

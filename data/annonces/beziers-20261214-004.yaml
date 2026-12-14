@@ -1,0 +1,57 @@
+id: beziers-20261214-004
+source:
+  url: https://www.bienici.com/annonce/century-21-202_3256_6841
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/d8d6ce8c-9f91-48b4-8643-fea0a11b1a48
+faits:
+  titre: Appartement 2 pièces 46 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Centre historique
+  adresse_approx: null
+  lat: 43.3407
+  lon: 3.21685
+  prix: 66000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 46
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-05'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Spécial investisseur, appartement de 46 m² lumineux
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

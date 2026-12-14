@@ -1,0 +1,58 @@
+id: beziers-20261214-035
+source:
+  url: https://www.immojoy.com/vente/2230-beziers/appartement/t3/8521-appartement-t3-centre-historique-de-beziers/
+  site: immojoy.com
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/1d42263e-2def-4c59-a8e4-10ca80bf91ed
+faits:
+  titre: Appartement 3 pièces 64 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 99900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 64
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 491
+  taxe_fonciere: null
+  nb_lots: 9
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 au coeur du centre historique Annonce d''origine (immojoy) : charges de copropriété 40,92 €/mois,
+    9 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

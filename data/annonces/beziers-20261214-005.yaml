@@ -1,0 +1,58 @@
+id: beziers-20261214-005
+source:
+  url: https://www.bienici.com/annonce/netty-mgigestion-appt-2296
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/45af6d54-4a2e-4abb-9427-99bae294a769
+faits:
+  titre: Appartement 3 pièces 61 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Nord
+  adresse_approx: null
+  lat: 43.349
+  lon: 3.21523
+  prix: 94000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 61
+  pieces: 3
+  etage: 3
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1166
+  taxe_fonciere: null
+  nb_lots: 87
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-06'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 avenue du Maréchal Foch avec parking privatif Annonce d''origine (bienici) : charges annuelles
+    1 166 €, 87 lots ; loyer mensuel mentionné 604 € HC (occupation non précisée).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

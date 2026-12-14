@@ -1,0 +1,56 @@
+id: sete-20261214-013
+source:
+  url: https://www.jinka.fr/ad/1bdeb888-5229-4568-bae4-573d3249e594
+  site: jinka
+  date_vue: '2026-12-14'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 46 m² - Sète
+  ville: Sète
+  code_insee: '34301'
+  quartier: Centre ville
+  adresse_approx: null
+  lat: 43.4017
+  lon: 3.69661
+  prix: 119000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 46
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-14'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Annonce partenaire sans texte (risques sur Géorisques)
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

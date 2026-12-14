@@ -1,0 +1,58 @@
+id: beziers-20261214-007
+source:
+  url: https://www.bienici.com/annonce/apimo-86844313
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/ebb3eb37-5af2-45c9-ab53-79fc02141c05
+faits:
+  titre: Appartement 2 pièces 49 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Iranget - cité technique
+  adresse_approx: null
+  lat: 43.3498
+  lon: 3.23304
+  prix: 86000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 49
+  pieces: 2
+  etage: 0
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 828
+  taxe_fonciere: null
+  nb_lots: 128
+  etat: null
+  travaux_mentionnes: travaux à prévoir (mention de l'annonce d'origine)
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-12-06'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Résidence moderne et sécurisée, Champs de Mars Annonce d''origine (bienici) : charges annuelles
+    828 €, 128 lots ; loyer mentionné 509,98 € HC + 51 € de provisions (occupation non précisée).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

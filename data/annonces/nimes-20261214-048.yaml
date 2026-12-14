@@ -1,0 +1,60 @@
+id: nimes-20261214-048
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1298563712A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/9c5d0bb9-b926-4bac-8882-9caa3717ff25
+  - https://www.bienici.com/annonce/ag743447-566693048
+  - https://www.jinka.fr/ad/86759996-276b-48d0-bbde-2d40cfa0eecb
+faits:
+  titre: Appartement 3 pièces 69 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 67000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 69
+  pieces: 3
+  etage: 4
+  ascenseur: null
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 2316
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loyer actuel 545 € hors charges, locataire depuis plus de dix ans
+  description: 'T3 de 69 m² au 4e étage, résidence sécurisée, 2 chambres Cave. Annonce d''origine (paruvendu) :
+    charges annuelles 2 316 € ; revenus locatifs annoncés 6 540 €/an.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

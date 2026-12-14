@@ -1,0 +1,58 @@
+id: nimes-20261214-018
+source:
+  url: https://www.bienici.com/annonce/ag302353-553909796
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/a75480d1-1463-4a67-b25c-7a19619a839c
+faits:
+  titre: Appartement 2 pièces 35 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Quartier administrations
+  adresse_approx: null
+  lat: 43.8358
+  lon: 4.36439
+  prix: 79500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35
+  pieces: 2
+  etage: 1
+  ascenseur: true
+  dpe: E
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 750
+  taxe_fonciere: 806
+  nb_lots: 86
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-08'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: loyer mensuel actuel 548 €
+  description: 'Deux-pièces d''environ 35 m² proche centre Annonce d''origine (bienici) : charges de copropriété
+    750 €/an, taxe foncière 806 €, 86 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

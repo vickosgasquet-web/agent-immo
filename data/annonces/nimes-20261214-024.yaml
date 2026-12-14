@@ -1,0 +1,58 @@
+id: nimes-20261214-024
+source:
+  url: https://www.cabinetagir.com/vente/30-gard/1-nimes/nimes-grezan-appartement-de-type-2-en-exclusivite/671-appartement
+  site: cabinetagir.com
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/49a0de1a-8eed-41d2-b05a-016e5a8c45c0
+faits:
+  titre: Appartement 2 pièces 40 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 70000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: B
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 900
+  taxe_fonciere: null
+  nb_lots: 26
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de type 2 à Grézan, exclusivité Annonce d''origine (cabinetagir) : 26 lots, charges
+    900 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

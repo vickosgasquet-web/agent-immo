@@ -1,0 +1,58 @@
+id: beziers-20261214-025
+source:
+  url: https://www.bienici.com/annonce/hektor-1349_EXPERTIMO22-320080
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/d104e64d-ba2b-45c0-b088-170c430adf75
+faits:
+  titre: Appartement 4 pièces 81 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Boulevard de genève
+  adresse_approx: null
+  lat: 43.3404
+  lon: 3.22239
+  prix: 93000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 81
+  pieces: 4
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: 1200
+  taxe_fonciere: null
+  nb_lots: 10
+  etat: null
+  travaux_mentionnes: travaux à prévoir (mention de l'annonce d'origine)
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T4 traversant de 81 m² dans une rue calme Cave. Annonce d''origine (bienici) : charges de copropriété
+    1 200 €/an, 10 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

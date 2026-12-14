@@ -1,0 +1,60 @@
+id: beziers-20261214-044
+source:
+  url: https://www.beziers-immobilier.eu/fiches/3-33-28_61764006/appartement-beziers-2-pieces-45-37-m2.html
+  site: beziers-immobilier.eu
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/2871eaf3-8c2a-418d-96e8-de12fc7cd4d4
+  - https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-6d84a653-42f3-44d5-a4b3-2d4b47e289ff/
+  - https://www.jinka.fr/ad/4e256f44-0008-40bc-826f-3782792fa2a4
+faits:
+  titre: Appartement 2 pièces 45 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 97000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 45
+  pieces: 2
+  etage: 0
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 600
+  taxe_fonciere: 700
+  nb_lots: 25
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: terrasse
+  parking: null
+  date_publication: '2026-12-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Type 2 d''environ 45 m² en RDC Annonce d''origine (beziers-immobilier.eu) : charges annuelles 600
+    €, taxe foncière 700 €, 25 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

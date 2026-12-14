@@ -1,0 +1,58 @@
+id: beziers-20261214-060
+source:
+  url: https://www.bienici.com/annonce/hektor-34584-3254
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/7cc54393-1adf-48b2-b9e4-064cb166e10f
+faits:
+  titre: Appartement 2 pièces 36 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Est
+  adresse_approx: null
+  lat: 43.3362
+  lon: 3.27474
+  prix: 99900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 36
+  pieces: 2
+  etage: 1
+  ascenseur: true
+  dpe: C
+  ges: C
+  chauffage: null
+  charges_copro_annuelles: 548
+  taxe_fonciere: null
+  nb_lots: 89
+  etat: null
+  travaux_mentionnes: travaux à prévoir (mention de l'annonce d'origine)
+  exposition: null
+  exterieur: terrasse
+  parking: parking
+  date_publication: '2026-12-14'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: locataire en place, loyer 401,83 € hors charges par mois
+  description: 'Résidence Les Bastides, 1er étage avec ascenseur Annonce d''origine (bienici) : charges annuelles
+    548 €, 89 lots, loyer 401,83 € HC.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

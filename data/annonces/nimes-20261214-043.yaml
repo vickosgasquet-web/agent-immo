@@ -1,0 +1,58 @@
+id: nimes-20261214-043
+source:
+  url: https://www.laforet.com/agence-immobiliere/nimes/acheter/nimes/appartement-3-pieces-52940825
+  site: laforet
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/b2c5d2bf-4cd2-443d-91d7-dd189a6ace66
+faits:
+  titre: Appartement 3 pièces 54 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Costières
+  adresse_approx: null
+  lat: 43.8225
+  lon: 4.36336
+  prix: 99900
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 54
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: null
+  date_publication: '2026-12-11'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'P3 au 1er étage près de la gare, quartier Hôtel de Police Cave. Annonce d''origine (laforet) : «
+    montant moyen des charges annuelles 32 € » (anormalement bas, périodicité douteuse, laissé null).'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

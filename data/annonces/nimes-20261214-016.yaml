@@ -1,0 +1,58 @@
+id: nimes-20261214-016
+source:
+  url: https://www.bienici.com/annonce/ag343450-551166332
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/37c6c3dd-571f-4afa-918e-7660fd4e7274
+faits:
+  titre: Appartement 2 pièces 44 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Kennedy
+  adresse_approx: null
+  lat: 43.8311
+  lon: 4.34585
+  prix: 110000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 44
+  pieces: 2
+  etage: null
+  ascenseur: true
+  dpe: D
+  ges: D
+  chauffage: null
+  charges_copro_annuelles: 2400
+  taxe_fonciere: null
+  nb_lots: 54
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-08'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T2 d''environ 45 m² au 2e étage avec ascenseur Cave. Annonce d''origine (bienici) : 54 lots, charges
+    annuelles 2 400 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

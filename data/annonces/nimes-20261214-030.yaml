@@ -1,0 +1,58 @@
+id: nimes-20261214-030
+source:
+  url: https://www.laforet.com/agence-immobiliere/nimes-jaures/acheter/nimes/appartement-3-pieces-53059910
+  site: laforet
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/9bb104f1-09c2-4133-acac-fbc71d069438
+faits:
+  titre: Appartement 3 pièces 62 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Les 3 ponts
+  adresse_approx: null
+  lat: 43.8505
+  lon: 4.38454
+  prix: 79000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 62
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: E
+  chauffage: null
+  charges_copro_annuelles: 895
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'T3 de 63 m², 2 chambres, garage et cave, Nîmes Est Cave. Annonce d''origine (laforet) : charges
+    annuelles 895 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

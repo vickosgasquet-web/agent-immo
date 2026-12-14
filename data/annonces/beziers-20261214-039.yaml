@@ -1,0 +1,60 @@
+id: beziers-20261214-039
+source:
+  url: https://www.paruvendu.fr/immobilier/vente/appartement/1295480556A1KIVHAP000
+  site: paruvendu
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/8794ca05-7c00-43c2-ad2f-7cac742340ee
+  - https://www.paruvendu.fr/immobilier/vente/appartement/1296127825A1KIVHAP000
+  - https://www.jinka.fr/ad/07d160a4-08b9-45d2-8269-d4cf4145a58d
+faits:
+  titre: Appartement 3 pièces 64 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 107000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 64
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: B
+  chauffage: null
+  charges_copro_annuelles: 222
+  taxe_fonciere: 760
+  nb_lots: 9
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: parking
+  date_publication: '2026-12-12'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement au cachet historique en plein coeur de Béziers Meublé. Annonce d''origine (paruvendu)
+    : taxe foncière 760 €/an, charges annuelles 222 €, 9 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

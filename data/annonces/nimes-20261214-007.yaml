@@ -1,0 +1,58 @@
+id: nimes-20261214-007
+source:
+  url: https://www.bienici.com/annonce/century-21-202_3681_5374
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/0738d98a-c6e3-4577-a81f-70af3ec13f16
+faits:
+  titre: Appartement 2 pièces 33 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Centre ville
+  adresse_approx: null
+  lat: 43.8383
+  lon: 4.36075
+  prix: 89000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: 1500
+  taxe_fonciere: null
+  nb_lots: 15
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-06'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Murs d''un commerce/local à usage à préciser (Century 21 Nîmes et Horeca 30) Cave. Annonce d''origine
+    (bienici) : 15 lots, charges annuelles 1 500 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

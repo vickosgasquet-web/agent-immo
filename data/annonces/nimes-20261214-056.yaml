@@ -1,0 +1,58 @@
+id: nimes-20261214-056
+source:
+  url: https://www.bienici.com/annonce/century-21-202_3681_5235
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/367c35a0-29a3-40a1-ae4a-74b50c2b9e96
+faits:
+  titre: Appartement 4 pièces 72 m² - Nîmes
+  ville: Nîmes
+  code_insee: '30189'
+  quartier: Cadereau
+  adresse_approx: null
+  lat: 43.8281
+  lon: 4.35429
+  prix: 94000
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 72
+  pieces: 4
+  etage: 1
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: 310
+  taxe_fonciere: null
+  nb_lots: 8
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: '2026-12-13'
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Projet de rénovation (72 à 102 m²), quartier Dhuoda Annonce d''origine (bienici) : 8 lots, charges
+    annuelles 310 €.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []

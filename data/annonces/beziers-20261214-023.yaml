@@ -1,0 +1,58 @@
+id: beziers-20261214-023
+source:
+  url: https://www.bienici.com/annonce/hektor-reseaufcpi-9182
+  site: bienici
+  date_vue: '2026-12-14'
+  autres_urls:
+  - https://www.jinka.fr/ad/b9044481-bebe-4bda-8201-394551076efb
+faits:
+  titre: Appartement 2 pièces 48 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: Administrations - caserne
+  adresse_approx: null
+  lat: 43.3435
+  lon: 3.22116
+  prix: 87500
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 48
+  pieces: 2
+  etage: 1
+  ascenseur: true
+  dpe: C
+  ges: A
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 80
+  etat: null
+  travaux_mentionnes: travaux à prévoir (mention de l'annonce d'origine)
+  exposition: null
+  exterieur: balcon
+  parking: parking
+  date_publication: '2026-12-09'
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: locataire en place, loyer 470 € hors charges + 67 € de provisions pour charges
+  description: 'Investissement locatif, bien vendu loué Annonce d''origine (bienici) : vendu loué, loyer 470 € HC
+    + 67 € de provisions, 80 lots.'
+hypotheses:
+  loyer: null
+  loyer_reference_majore_mensuel: null
+  travaux: null
+  travaux_pour_dpe_E_haut: null
+  vacance_mois: null
+evaluation:
+  demande_quartier_sur_5: null
+  typologie_sur_4: null
+  emplacement_sur_2: null
+  travaux_votes: null
+  sante_copro_sur_1: null
+  pv_ag_lus: false
+  penalites: []
+  drapeaux_rouges: []
+  eliminatoire: null
+  points_forts: []
+  avocat_du_diable: []
