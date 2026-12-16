@@ -1,0 +1,51 @@
+id: beziers-20261216-orpi-07
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t3-beziers-34500-0db7e033-34d0-4f1d-8a1e-c83c9426e679/
+  site: orpi (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 64.28 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 78000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 64.28
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 8
+  etat: À rafraîchir
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Petite copropriété - Parking sécurisé. Un appartement de centre-ville
+    avec un peu plus que ce que l’on imagine au premier regard… Situé au 2ᵉ étage
+    d’un immeuble composé de seulement deux copropriétaires, cet appartement profite
+    d’une adresse en plein cœur de Béziers, avec toute la vie du centre accessible
+    à pied. À l’intérieur, la distribution est simple et fonctionnelle : une entrée
+    dessert le salon, une cuisine indépendante, une chambre, un bureau ainsi qu’une
+    salle d’eau avec WC. L’ensemble nécessite un rafraîchissement, mais c’est aussi
+    ce qui fait son intérêt : les espaces peuvent être repensés, modernisés et aménagés
+    selon votre façon de vivre, tout en conservant le caractère de l’ancien. Et l’appartement
+    cache un espace supplémentaire plutôt intéressant. Au 3ᵉ étage, une pièce indépendante
+    avec point d’eau vient compléter le bien. Chambre d’appoint, véritable bureau
+    à l’écart de '
+hypotheses: {}
+evaluation: {}

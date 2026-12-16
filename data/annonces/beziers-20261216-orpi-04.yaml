@@ -1,0 +1,46 @@
+id: beziers-20261216-orpi-04
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-0ebed5aa-fc8f-4bc6-bcb9-2495cbeb6830/
+  site: orpi (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 39 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 47000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 39.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Appartement T2 39 m2 en RDC. EXCLUSIVITÉ BEZIERS, à 200 mètres des
+    Allées PAUL RIQUET et du Théatre. Au calme d'une impasse et au coeur des rues
+    commerçantes, dans un environnement historique et agréable, ORPI vous propose
+    cet appartement de type 2 en rez de chaussée. Il se compose d'une pièce à vivre
+    avec cuisine ouverte, salle de bain et cellier, l'ensemble est à rafraichir mais
+    conviendrais parfaitement pour une première acquisition, un investissement locatif
+    ou un pied à terre. Classe énergie D.
+hypotheses: {}
+evaluation: {}

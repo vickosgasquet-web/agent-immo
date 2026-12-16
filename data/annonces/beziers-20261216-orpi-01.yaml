@@ -1,0 +1,47 @@
+id: beziers-20261216-orpi-01
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-e6a8b0c7-3c38-4317-8ee3-3a28f4075f78/
+  site: orpi (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 38.29 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 38.29
+  pieces: 2
+  etage: 3
+  ascenseur: false
+  dpe: F
+  ges: null
+  chauffage: individuel électrique
+  charges_copro_annuelles: 700.0
+  taxe_fonciere: null
+  nb_lots: 6
+  etat: À rafraîchir
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '[Orpi : prix revisité] APPARTEMENT T2 CENTRE VILLE. BEZIERS-Avenue
+    Foch-Idéalement situé à quelques pas des Allées Paul Riquet, ORPI vous invite
+    à découvrir un appartement T2 situé au 3ième et dernier étage d''un immeuble sans
+    ascenseur. Ses points forts : un appartement lumineux et une pièce de vie agréable.
+    Vendu avec un grenier. Idéal investissement locatif grâce à son emplacement recherché
+    à proximité des commerces. Une opportunité dans le centre-ville de Béziers, parfaite
+    pour un premier achat ou un projet locatif. Quelques travaux sont à prévoir pour
+    révéler son potentiel. Classe énergie F.'
+hypotheses: {}
+evaluation: {}

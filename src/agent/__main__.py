@@ -4,6 +4,7 @@ Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
   rapport    docs/rapport-selection-<date>.pdf (méthode + meilleures annonces ; nécessite node + playwright)
+  veille-orpi  lit les annonces Orpi Béziers (≤ 130 k€) et crée les YAML des nouvelles
   retraits   <fichier> : marque retirées les annonces Jinka absentes de la liste active
   opportunites docs/opportunites-dvf.md : où se vendent les biens qui s'autofinanceraient (DVF)
   partage    docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans lien GitHub)
@@ -76,6 +77,11 @@ def main(argv: list[str]) -> int:
         h, pdf = gen_rapport()
         subprocess.run(["node", str(RACINE / "scripts" / "html_vers_pdf.js"), str(h), str(pdf)], check=True)
         print(f"Rapport : {pdf.relative_to(RACINE)}")
+        return 0
+    if cmd == "veille-orpi":
+        from agent.veille.orpi import importer
+        ids = importer(RACINE)
+        print(f"{len(ids)} nouvelles annonces Orpi importées : " + ", ".join(ids))
         return 0
     if cmd == "retraits":
         from agent.retraits import ids_jinka, marquer

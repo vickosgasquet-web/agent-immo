@@ -1,0 +1,49 @@
+id: beziers-20261216-orpi-02
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-18db34d2-6014-48f1-80d4-74e136236b75/
+  site: orpi (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 40.04 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 90000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 40.04
+  pieces: 2
+  etage: 4
+  ascenseur: true
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: 1260.0
+  taxe_fonciere: null
+  nb_lots: 157
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: APPARTEMENT T2 TERRASSE. BEZIERS- EXCLUSIVITÉ ORPI - Quartier calme
+    proche des commerces et de l’École d'infirmières- Venez découvrir un appartement
+    de type 2 avec petite terrasse de 5 m2 avec une agréable vue dégagée, situé au
+    4ième et dernier étage avec ascenseur. Appartement climatisé en bon état, prêt
+    à être loué ou habité. Il comprend une cuisine ouverte sur le séjour, une chambre
+    avec placard, une salle d'eau moderne et un wc séparé. Pour votre confort, les
+    menuiseries sont en double vitrage avec volets roulants électriques et store banne.
+    Chauffage central gaz individuel. La résidence est parfaitement entretenue avec
+    professions médicales et libérales en rez-de-chaussée. A visiter sans tarder.
+    Classe énergie D.
+hypotheses: {}
+evaluation: {}

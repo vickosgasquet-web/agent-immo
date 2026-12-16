@@ -1,0 +1,50 @@
+id: beziers-20261216-orpi-12
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t1-beziers-34500-779b0d58-fb30-4cee-8a86-2ef8cb3f8433/
+  site: orpi (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 18 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 35000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 18.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: individuel électrique
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 5
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: '[Orpi : prix revisité] Studio loué - Idéal investisseur. À proximité
+    du centre-ville de Béziers et de ses commerces, découvrez ce studio d''environ
+    18 m² situé en rez-de-chaussée d''une petite copropriété bien entretenue. Vendu
+    loué, cet appartement représente une belle opportunité pour un investisseur souhaitant
+    bénéficier de revenus locatifs dès l''acquisition, sans avoir à rechercher de
+    locataire. Le bien est actuellement loué 350 € CC par mois, avec un locataire
+    sérieux et des loyers à jour. La copropriété, gérée par un syndic professionnel,
+    présente des charges annuelles maîtrisées d''environ 380 €. Un investissement
+    accessible, avec une location déjà en place et une gestion facilitée par sa petite
+    copropriété. Une opportunité à découvrir pour compléter votre patrimoine immobilier
+    et percevoir des revenus locatifs immédiats !'
+hypotheses: {}
+evaluation: {}

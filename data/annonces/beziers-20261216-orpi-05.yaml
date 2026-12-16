@@ -1,0 +1,45 @@
+id: beziers-20261216-orpi-05
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t3-beziers-34500-a089d3a5-7e65-438e-bb23-07fe033927c0/
+  site: orpi (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 27 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 35000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 27.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: G
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Investissement à Béziers : Chambres de bonne idéalement situées !.
+    Investissez à Béziers : Opportunité Rare ! Découvrez ce lot de 3 chambres de bonne,
+    parfaitement situées à deux pas du centre-ville. Malgré quelques travaux à prévoir,
+    ce bien vous offre une occasion en or pour un pied à terre à Béziers. Profitez
+    d’un environnement calme avec une vue imprenable sur la basilique Saint Aphrodise.
+    Ne manquez pas cette opportunité exceptionnelle, à visiter sans tarder !'
+hypotheses: {}
+evaluation: {}
