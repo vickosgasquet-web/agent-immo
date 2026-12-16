@@ -12,7 +12,20 @@ from agent.config import RACINE
 DEPOT_FICHES = "https://github.com/vickosgasquet-web/agent-immo/blob/claude/optimistic-noether-qay5n6/fiches/"
 
 
-def donnees(racine: Path = RACINE) -> list[dict]:
+def details_partage(racine: Path, ids: list[str]) -> dict[str, str]:
+    """Fiche d'analyse HTML intégrée (version à partager, sans lien GitHub)."""
+    from agent.analyse import analyser_annonce, charger_annonce
+    from agent.config import charger
+    from agent.rapport_pdf import fiche_bien
+    h = charger(racine)
+    out = {}
+    for i in ids:
+        r = analyser_annonce(charger_annonce(racine / "data" / "annonces" / f"{i}.yaml"), h, racine)
+        out[i] = fiche_bien(r, 0, lien_fiche=False)
+    return out
+
+
+def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
     hist = json.loads((racine / "data" / "annonces.json").read_text(encoding="utf-8"))["annonces"]
     derniere = max((e.get("premiere_vue") or "") for e in hist.values()) if hist else ""
     out = []
@@ -35,16 +48,30 @@ def donnees(racine: Path = RACINE) -> list[dict]:
                 ["baisse de prix"] if e.get("statut") == "baisse de prix" and "baisse de prix" not in (an or {}).get("badges", []) else []),
             "vue": e.get("premiere_vue"), "publiee": str(fa["date_publication"]) if fa.get("date_publication") else None,
             "nouvelle": bool(derniere) and e.get("premiere_vue") == derniere,
-            "fiche": DEPOT_FICHES + a["id"] + ".md" if an else None,
+            "fiche": DEPOT_FICHES + a["id"] + ".md" if an and not partage else None,
         })
+    if partage:
+        ids = [d["id"] for d in out if d["classement"] not in ("Poubelle", "Non analysée") or "opportunité" in d["badges"]]
+        det = details_partage(racine, ids)
+        for d in out:
+            d["detail"] = det.get(d["id"])
     return out
 
 
-def generer(racine: Path = RACINE) -> Path:
-    d = donnees(racine)
+def generer(racine: Path = RACINE, partage: bool = False) -> Path:
+    d = donnees(racine, partage)
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = (Path(__file__).with_name("dashboard_modele.html").read_text(encoding="utf-8")
             .replace("__DONNEES__", blob).replace("__DATE__", date.today().strftime("%d/%m/%Y")))
+    if partage:
+        css = (Path(__file__).with_name("rapport_pdf.css")).read_text(encoding="utf-8")
+        css = "\n".join(l for l in css.splitlines() if not l.startswith(("@page", "body", "*", "h1", "h2", "p{", "a{", "table", "footer")))
+        html = html.replace("</style>", ".detail " + css.replace("\n", "\n.detail ") + "\n.detail{margin-top:6px;font-size:14px}.detail table{border-collapse:collapse;width:100%}.detail td{border-bottom:1px solid var(--line);padding:3px 4px}@media(max-width:600px){.detail .cols{grid-template-columns:1fr;gap:4px}}</style>", 1)
+        html = html.replace("Mis à jour le ", "Version à partager — mise à jour le ", 1)
+        out = racine / "docs" / "partage" / f"annonces-{date.today().isoformat()}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html, encoding="utf-8")
+        return out
     out = racine / "dashboard" / "index.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding="utf-8")

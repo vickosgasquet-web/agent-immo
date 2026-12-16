@@ -60,6 +60,7 @@ section h3 small{font:400 15px "Instrument Sans",sans-serif;color:var(--mute)}
 .links{display:flex;gap:16px;margin-top:auto;font-weight:600;font-size:15px}
 .links a{color:var(--acc);text-decoration:none}
 .links a:hover{text-decoration:underline}
+details.detail summary{cursor:pointer;font-weight:600;color:var(--acc)}
 .links .na{color:var(--mute);font-weight:400}
 .more{margin-top:12px}
 .empty{color:var(--mute);font-size:15px;padding:12px 0}
@@ -181,6 +182,7 @@ const carte = a => {
     ${nums}${bd ? `<div class="badges">${bd}</div>` : ''}
     <p class="raison">${esc(a.raison)}</p>
     <div class="links">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">Voir l'annonce ↗</a>` : '<span class="na">lien absent</span>'}${a.fiche ? `<a href="${esc(a.fiche)}" target="_blank" rel="noopener">Fiche d'analyse</a>` : ''}</div>
+    ${a.detail ? `<details class="detail"><summary>Fiche d'analyse détaillée</summary>${a.detail}</details>` : ''}
   </article>`;
 };
 const render = () => {

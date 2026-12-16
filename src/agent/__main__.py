@@ -4,6 +4,7 @@ Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
   rapport    docs/rapport-selection-<date>.pdf (méthode + meilleures annonces ; nécessite node + playwright)
+  partage    docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans lien GitHub)
   dashboard  régénère dashboard/index.html depuis data/annonces.json
   run        analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé (dashboard : étape 6)
 """
@@ -72,6 +73,10 @@ def main(argv: list[str]) -> int:
         h, pdf = gen_rapport()
         subprocess.run(["node", str(RACINE / "scripts" / "html_vers_pdf.js"), str(h), str(pdf)], check=True)
         print(f"Rapport : {pdf.relative_to(RACINE)}")
+        return 0
+    if cmd == "partage":
+        from agent.dashboard import generer as gen_dash
+        print(f"Version à partager : {gen_dash(partage=True).relative_to(RACINE)}")
         return 0
     if cmd in ("run", "dashboard"):
         from agent.dashboard import generer

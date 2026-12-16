@@ -37,7 +37,7 @@ def selection(racine: Path, n: int = 8) -> list[str]:
     return [k for k, _ in cands[:n]]
 
 
-def fiche_bien(r: dict, rang: int) -> str:
+def fiche_bien(r: dict, rang: int, lien_fiche: bool = True) -> str:
     a, f, n = r["annonce"], r["annonce"]["faits"], r["note"]
     an, fin, m = r["analyse"], r["analyse"].financement, r["analyse"].meilleur
     src = a.get("source") or {}
@@ -77,7 +77,7 @@ def fiche_bien(r: dict, rang: int) -> str:
   </div>
   {('<h4>Points forts</h4><ul>' + ''.join(f'<li>{e(p)}</li>' for p in ev['points_forts']) + '</ul>') if ev.get('points_forts') else ''}
   <p class="liens">{f'<a href="{e(lien)}">Voir l’annonce ↗</a> <span class="url">{e(lien)}</span>' if lien else 'Lien d’origine absent'}
-  · <a href="{DEPOT_FICHES}{e(a['id'])}.md">Fiche d’analyse complète</a></p>
+  {f'· <a href="{DEPOT_FICHES}{e(a["id"])}.md">Fiche d’analyse complète</a>' if lien_fiche else ''}</p>
 </section>"""
 
 

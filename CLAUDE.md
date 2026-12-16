@@ -114,6 +114,7 @@ python -m agent exemples      # docs/exemples-calculs.md
 python -m agent fiches-marche # régénère les fiches marché .md + synthese-zones.md depuis les .yaml
 python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé + dashboard
 python -m agent rapport       # PDF : méthode + 8 meilleures annonces (docs/rapport-selection-<date>.pdf)
+python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent dashboard     # régénère dashboard/index.html (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
