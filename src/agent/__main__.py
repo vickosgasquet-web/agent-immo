@@ -5,6 +5,7 @@ Commandes disponibles (étape 2) :
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
   rapport    docs/rapport-selection-<date>.pdf (méthode + meilleures annonces ; nécessite node + playwright)
   veille-orpi  lit les annonces Orpi Béziers (≤ 130 k€) et crée les YAML des nouvelles
+  verifier-liens  teste les URL Orpi/agences : annonce disparue → « retirée »
   retraits   <fichier> : marque retirées les annonces Jinka absentes de la liste active
   opportunites docs/opportunites-dvf.md : où se vendent les biens qui s'autofinanceraient (DVF)
   partage    docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans lien GitHub)
@@ -82,6 +83,12 @@ def main(argv: list[str]) -> int:
         from agent.veille.orpi import importer
         ids = importer(RACINE)
         print(f"{len(ids)} nouvelles annonces Orpi importées : " + ", ".join(ids))
+        return 0
+    if cmd == "verifier-liens":
+        from agent.veille.liens import verifier
+        r = verifier()
+        print(f"{r['verifiees']} annonces vérifiées, {len(r['retirees'])} retirées ({', '.join(r['retirees'])}), "
+              f"{r['indeterminees']} indéterminées")
         return 0
     if cmd == "retraits":
         from agent.retraits import ids_jinka, marquer

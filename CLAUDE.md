@@ -116,6 +116,7 @@ python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/
 python -m agent rapport       # PDF : méthode + 8 meilleures annonces (docs/rapport-selection-<date>.pdf)
 python -m agent veille-orpi   # lit les annonces Orpi Béziers ≤ 130 k€ (veille web hors Jinka) → nouveaux YAML
 python -m agent opportunites  # docs/opportunites-dvf.md : rues où se vendent les biens qui s'autofinanceraient (DVF)
+python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redirection) → « retirées »
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent dashboard     # régénère dashboard/index.html (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
