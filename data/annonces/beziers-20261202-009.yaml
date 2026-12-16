@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-02'
   autres_urls:
   - https://www.jinka.fr/ad/8b17cf45-28cb-49cb-bb92-31ea6af59bf5
+  photo: https://lh3.googleusercontent.com/mbWwkcUC806EL-CtQTcfBvzTWkAExC5_Q0OvfgT5ADFvvPk1YSCXIaFRbwtzvCQXZPxEgiJKanqldY0tP-WBq6xz0zUvFzYLhKsQWQ=rw-w940-h605-l80
 faits:
   titre: Appartement 3 pièces 50 m² - Béziers
   ville: Béziers
@@ -36,8 +37,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: T2 bis d'environ 50 m² en rez-de-chaussée d'une résidence sécurisée, cuisine neuve entièrement
-    équipée.
+  description: T2 bis d'environ 50 m² en rez-de-chaussée d'une résidence sécurisée,
+    cuisine neuve entièrement équipée.
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

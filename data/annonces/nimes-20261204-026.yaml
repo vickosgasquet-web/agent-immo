@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/8918dadf-f4aa-4f78-8c50-896deb1e1060
+  photo: https://lh3.googleusercontent.com/6NI5cilXesx8zB2-JQywcVCwr_HZE5MO3BorCT7_xLCz3U8tkSIQ8Tby2lr2wm5BCdd2wb0Lo1FeppUS0wrailBDNPKG7ml-JgviFQ=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 51 m² - Nîmes
   ville: Nîmes
@@ -36,8 +37,9 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T2 en rez-de-chaussée d''un petit immeuble près du Carré d''Art et de la Maison Carrée. Annonce
-    d''origine (lefigaro) consultée : ni charges ni taxe foncière indiquées.'
+  description: 'T2 en rez-de-chaussée d''un petit immeuble près du Carré d''Art et
+    de la Maison Carrée. Annonce d''origine (lefigaro) consultée : ni charges ni taxe
+    foncière indiquées.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

@@ -1,7 +1,7 @@
 """Fiche Markdown d'un bien (fiches/<id>.md) à partir du résultat de analyse.analyser_annonce."""
 from __future__ import annotations
 
-from agent.config import Hypotheses
+from agent.config import RACINE, Hypotheses
 from agent.rapport import bloc_financier, e, pct
 
 QUESTIONS_BASE = [
@@ -76,6 +76,7 @@ def fiche(r: dict, h: Hypotheses, apport_total: float, reserve: float) -> str:
          f"> **{n.classement}** · Note **{n.total:.0f}/100** · Cash-flow après impôt **{m.cf_apres_impot_mensuel:.0f} €/mois** "
          f"({'LMNP réel' if m.nom == 'lmnp_reel' else m.nom}) · Analyse du {date_txt()}",
          f"> Annonce : {src.get('url') or 'lien inconnu'} · id `{a['id']}`", "",
+         *([f"![Photo de l'annonce](../data/photos/{a['id']}.jpg)", ""] if (RACINE / "data" / "photos" / f"{a['id']}.jpg").exists() else []),
          "## Résumé", "",
          f"1. {f['pieces']} pièce(s), {f['surface']} m², {e(f['prix'])} ({e(f['prix'] / f['surface'])}/m²), "
          f"DPE {f.get('dpe') or 'inconnu'}, {f.get('quartier') or 'quartier inconnu'}.",

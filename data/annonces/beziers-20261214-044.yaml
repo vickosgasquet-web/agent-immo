@@ -7,6 +7,7 @@ source:
   - https://www.jinka.fr/ad/2871eaf3-8c2a-418d-96e8-de12fc7cd4d4
   - https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-6d84a653-42f3-44d5-a4b3-2d4b47e289ff/
   - https://www.jinka.fr/ad/4e256f44-0008-40bc-826f-3782792fa2a4
+  photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/6d84a653-42f3-44d5-a4b3-2d4b47e289ff--1dc00f69-f9e1-4f2b-b08b-531c06e44e12.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=739b0f039da05434ee742409a866728b9e14b026
 faits:
   titre: Appartement 2 pièces 45 m² - Béziers
   ville: Béziers
@@ -38,8 +39,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'Type 2 d''environ 45 m² en RDC Annonce d''origine (beziers-immobilier.eu) : charges annuelles 600
-    €, taxe foncière 700 €, 25 lots.'
+  description: 'Type 2 d''environ 45 m² en RDC Annonce d''origine (beziers-immobilier.eu)
+    : charges annuelles 600 €, taxe foncière 700 €, 25 lots.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

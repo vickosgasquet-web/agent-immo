@@ -120,6 +120,7 @@ python -m agent opportunites  # docs/opportunites-dvf.md : rues où se vendent l
 python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redirection) → « retirées »
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
+python -m agent photos        # vignettes data/photos/<id>.jpg (og:image Figaro/Orpi), faites aussi à chaque veille
 python -m agent dashboard     # régénère dashboard/index.html (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
@@ -155,6 +156,13 @@ python -m agent dashboard     # régénère dashboard/index.html (publié : http
 - [x] Étape 7 — automatisation (2026-12-16) : veille Béziers lundi et jeudi 7 h 43 (Paris) — Figaro Immobilier +
   Orpi + vérification des annonces retirées + fusion des doublons + analyse + page + commit. Jinka abandonné
   (facultatif, manuel via Chrome). Leboncoin/SeLoger/PAP/Logic-Immo bloquent les robots : non couverts.
+
+## Tableau de bord
+
+- Sections : À visiter / À surveiller / **Opportunités à creuser** (badge opportunité ou ★ favori, mais écartées par
+  la grille, raison affichée) / Poubelle / Non analysées / Retirées. Vignettes photo intégrées (data URI).
+- **Favoris ★** : base de l'artefact, collection `favoris` (doc = id d'annonce), lecture pour tous, écriture
+  propriétaire/éditeurs. Lisible par Claude via ArtifactData (`list` sur `favoris`).
 
 ## Décisions validées
 

@@ -85,6 +85,8 @@ def main(argv: list[str]) -> int:
         from agent.doublons import fusionner
         ids = imp_fig(RACINE)
         fus = fusionner("-figaro-")
+        from agent.veille.photos import recuperer
+        recuperer(ids=set(ids))
         print(f"{len(ids)} annonces Figaro Immobilier lues, {len(fus)} doublons fusionnés, {len(ids) - len(fus)} nouvelles")
         return 0
     if cmd == "veille-orpi":
@@ -92,6 +94,8 @@ def main(argv: list[str]) -> int:
         from agent.doublons import fusionner
         ids = importer(RACINE)
         fus = fusionner("-orpi-")
+        from agent.veille.photos import recuperer
+        recuperer(ids=set(ids))
         print(f"{len(ids)} annonces Orpi lues, {len(fus)} doublons fusionnés, {len(ids) - len(fus)} nouvelles")
         return 0
     if cmd == "verifier-liens":
@@ -99,6 +103,10 @@ def main(argv: list[str]) -> int:
         r = verifier()
         print(f"{r['verifiees']} annonces vérifiées, {len(r['retirees'])} retirées ({', '.join(r['retirees'])}), "
               f"{r['indeterminees']} indéterminées")
+        return 0
+    if cmd == "photos":
+        from agent.veille.photos import recuperer
+        print(f"{len(recuperer())} vignettes ajoutées dans data/photos/")
         return 0
     if cmd == "retraits":
         from agent.retraits import ids_jinka, marquer

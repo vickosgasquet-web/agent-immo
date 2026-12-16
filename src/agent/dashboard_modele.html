@@ -80,6 +80,15 @@ section h3 small{font:500 14px "Instrument Sans",sans-serif;color:var(--mute)}
 .links a{color:var(--acc);text-decoration:none;padding-top:8px}
 .links a:hover{text-decoration:underline}
 .links .na{color:var(--mute);font-weight:400;padding-top:8px}
+.ph{display:block;width:calc(100% + 28px);margin:-14px -14px 2px;height:170px;object-fit:cover;border-radius:12px 12px 0 0;background:var(--soft)}
+.card.hot .ph,.card.opp .ph,.card.fav .ph{width:calc(100% + 25px);margin-left:-11px}
+.pod img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.star{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:99px;min-width:36px;height:32px;font-size:17px;cursor:pointer;line-height:1}
+.star[aria-pressed=true]{background:#f5b700;border-color:#f5b700;color:#141414}
+.star[disabled]{opacity:.5;cursor:default}
+.nodb .star,.nodb [data-vue=fav]{display:none}
+.card.fav{border-left:4px solid #f5b700}
+.toprow{display:flex;justify-content:space-between;align-items:center;gap:8px}
 details.detail summary{cursor:pointer;font-weight:600;color:var(--acc);font-size:14px}
 .more{margin-top:12px}
 .empty{color:var(--mute);font-size:15px;padding:12px 0}
@@ -107,6 +116,7 @@ details.detail summary{cursor:pointer;font-weight:600;color:var(--acc);font-size
       <button class="chip" data-vue="interet" aria-pressed="true">À regarder</button>
       <button class="chip" data-vue="nouv" aria-pressed="false" id="chip-nouv">Nouvelles</button>
       <button class="chip" data-vue="opp" aria-pressed="false">Opportunités</button>
+      <button class="chip" data-vue="fav" aria-pressed="false" id="chip-fav">★ Mes favoris</button>
       <button class="chip" data-vue="loue" aria-pressed="false">Déjà louées</button>
       <button class="chip" data-vue="tout" aria-pressed="false">Tout</button>
       <button class="chip" id="btn-search" aria-pressed="false" aria-label="Rechercher">🔍</button>
@@ -139,9 +149,12 @@ const eur = n => n == null ? '—' : Math.round(n).toLocaleString('fr-FR') + ' �
 const pct = n => n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(0) + ' %';
 const fr = d => { const [y, m, j] = String(d).slice(0, 10).split('-'); return j ? `${j}/${m}/${y}` : esc(d); };
 const remise = a => a.pmax == null || !a.prix ? null : a.pmax / a.prix - 1;
-const ORDRE = ['À visiter', 'À surveiller', 'Poubelle', 'Non analysée', 'Retirée'];
-const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier : le bien s’autofinance avec moins de 15 % de remise — ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus en ligne : probablement vendue.'};
+const ORDRE = ['À visiter', 'À surveiller', 'Opportunités à creuser', 'Poubelle', 'Non analysée', 'Retirée'];
+const POURQUOI = {'Opportunités à creuser':'Prix bas, bien placé et peu de travaux — ou marqué ★ par toi — mais écarté par la grille : la raison est indiquée sur la carte, à vérifier avant de jeter.','À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier : le bien s’autofinance avec moins de 15 % de remise — ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus en ligne : probablement vendue.'};
 const st = {vue:'interet', ville:'', tri:'remise', q:'', plus:{}};
+let favs = new Set(), dbRef = null;
+const fav = a => favs.has(a.id);
+const groupe = a => a.classement === 'Poubelle' && (opp(a) || fav(a)) ? 'Opportunités à creuser' : a.classement;
 const actives = D.filter(a => a.classement !== 'Retirée');
 const analysees = actives.filter(a => a.classement !== 'Non analysée');
 const nb = c => D.filter(a => a.classement === c).length;
@@ -165,6 +178,7 @@ const anciennete = a => { const j = jours(a); if (j == null) return '';
 
 const top3 = analysees.filter(a => a.classement === 'À surveiller' && remise(a) != null).sort((a, b) => remise(b) - remise(a)).slice(0, 3);
 document.getElementById('podium').innerHTML = top3.map((a, i) => `<div class="pod" data-go="${esc(a.id)}">
+  ${a.photo ? `<img src="${a.photo}" alt="">` : ''}
   <span class="rk">N°${i + 1} · ${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span>
   <span class="px">${eur(a.prix)}</span>
   <span>${esc(a.pieces)} p · ${esc(a.surface)} m²${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}${a.loue ? ' · déjà loué' : ''}</span>
@@ -219,20 +233,22 @@ const jauge = a => {
 };
 const BADGES_CACHES = ['info manquante'];
 const carte = a => {
-  const cls = nego(a) ? 'hot' : opp(a) ? 'opp' : '';
-  const bd = (a.nouvelle ? '<span class="bdg g">nouvelle</span>' : '') + a.badges.filter(b => !BADGES_CACHES.includes(b)).map(b =>
+  const cls = fav(a) ? 'fav' : nego(a) ? 'hot' : opp(a) ? 'opp' : '';
+  const bd = (fav(a) ? '<span class="bdg" style="background:#f5b700;color:#141414">★ favori</span>' : '') + (a.nouvelle ? '<span class="bdg g">nouvelle</span>' : '') + a.badges.filter(b => !BADGES_CACHES.includes(b)).map(b =>
     `<span class="bdg ${b === 'à négocier' ? 'o' : b === 'opportunité' ? 'g' : b === 'drapeau rouge' || b === 'loyer à vérifier' ? 'r' : ''}">${esc(b)}</span>`).join('');
   const facts = [a.dpe ? 'DPE ' + esc(a.dpe) : 'DPE ?', a.etage != null ? `${esc(a.etage)}e ét.` : null, a.tf ? `TF ${eur(a.tf)}` : 'TF ?',
     a.copro ? `copro ${eur(a.copro)}/an` : null, a.loue ? 'loué' : null, a.loyer ? `loyer retenu ${eur(a.loyer)}` : null].filter(Boolean);
   const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div></div>`;
   return `<article class="card ${cls}" id="c-${esc(a.id)}">
-    <div class="top"><span>${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span><span class="src">${esc(a.site || '')}</span></div>
+    ${a.photo ? `<img class="ph" src="${a.photo}" alt="Photo de l'annonce" loading="lazy">` : ''}
+    <div class="toprow"><div class="top" style="flex:1"><span>${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span><span class="src">${esc(a.site || '')}</span></div>
+    <button class="star" data-star="${esc(a.id)}" aria-pressed="${fav(a)}" title="${fav(a) ? 'Retirer de mes favoris' : 'Marquer comme opportunité'}">${fav(a) ? '★' : '☆'}</button></div>
     <div class="ttl">${esc(a.pieces)} p · ${esc(a.surface)} m²<span class="p">${eur(a.prix)}</span></div>
     <div class="when">${anciennete(a)}${a.publiee ? ' · publiée le ' + fr(a.publiee) : ''}</div>
     ${jauge(a)}${nums}
     <div class="facts">${facts.map(f => `<span>${f}</span>`).join('')}</div>
     ${bd ? `<div class="badges">${bd}</div>` : ''}
-    <p class="raison">${esc(a.raison)}</p>
+    <p class="raison">${groupe(a) === 'Opportunités à creuser' ? '<b>Écartée par la grille :</b> ' : ''}${esc(a.raison)}</p>
     ${a.detail ? `<details class="detail"><summary>Fiche d'analyse détaillée</summary>${a.detail}</details>` : ''}
     <div class="links">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">Voir l'annonce ↗</a>` : '<span class="na">lien absent</span>'}${a.fiche ? `<a href="${esc(a.fiche)}" target="_blank" rel="noopener">Fiche d'analyse</a>` : ''}</div>
   </article>`;
@@ -240,13 +256,14 @@ const carte = a => {
 const render = () => {
   const q = st.q.toLowerCase();
   let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id, a.raison].join(' ').toLowerCase().includes(q)));
-  if (st.vue === 'opp') L = L.filter(opp);
+  if (st.vue === 'opp') L = L.filter(a => opp(a) || fav(a));
+  if (st.vue === 'fav') L = L.filter(fav);
   if (st.vue === 'nouv') L = L.filter(a => a.nouvelle);
   if (st.vue === 'loue') L = L.filter(a => a.loue && a.classement !== 'Retirée');
   if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Retirée').filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas') || a.nouvelle);
   L.sort((a, b) => keyTri[st.tri](a) - keyTri[st.tri](b));
   const html = ORDRE.map(c => {
-    const G = L.filter(a => a.classement === c); if (!G.length) return '';
+    const G = L.filter(a => groupe(a) === c); if (!G.length) return '';
     const lim = (c === 'Poubelle' || c === 'Retirée' || c === 'Non analysée') && !st.plus[c] ? 12 : 1e9;
     return `<section><h3>${c} <small>${G.length}</small></h3><p class="why">${POURQUOI[c]}${st.vue === 'interet' && c === 'Poubelle' ? ' Ici : seulement les prix bas et les nouvelles.' : ''}</p>
       <div class="grid">${G.slice(0, lim).map(carte).join('')}</div>
@@ -260,7 +277,26 @@ document.getElementById('btn-search').addEventListener('click', e => { const s =
 document.getElementById('ville').addEventListener('change', e => { st.ville = e.target.value; render(); });
 document.getElementById('tri').addEventListener('change', e => { st.tri = e.target.value; render(); });
 document.getElementById('q').addEventListener('input', e => { st.q = e.target.value; render(); });
-document.getElementById('listes').addEventListener('click', e => { const p = e.target.closest('[data-plus]'); if (p) { st.plus[p.dataset.plus] = true; render(); } });
+document.getElementById('listes').addEventListener('click', async e => {
+  const p = e.target.closest('[data-plus]'); if (p) { st.plus[p.dataset.plus] = true; render(); return; }
+  const b = e.target.closest('[data-star]'); if (!b || !dbRef || b.disabled) return;
+  const id = b.dataset.star, on = !favs.has(id); b.disabled = true;
+  const avant = new Set(favs); on ? favs.add(id) : favs.delete(id); render();
+  try { const ref = dbRef.collection('favoris').doc(id); on ? await ref.set({le: new Date().toISOString()}) : await ref.delete(); }
+  catch (err) { favs = avant; render(); alerte('Impossible d’enregistrer : seul le propriétaire de la page peut marquer des favoris.'); }
+});
+const alerte = t => { let n = document.getElementById('toast'); if (!n) { n = document.createElement('div'); n.id = 'toast'; n.style.cssText = 'position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-size:14px;z-index:9;max-width:90vw'; document.body.appendChild(n); } n.textContent = t; n.hidden = false; setTimeout(() => n.hidden = true, 4000); };
+document.body.classList.add('nodb');
+(async () => {
+  try {
+    const db = await window.claude?.use?.('db'); if (!db) return;
+    dbRef = db; document.body.classList.remove('nodb');
+    db.collection('favoris').onSnapshot(snap => {
+      favs = new Set(snap.docs.filter(d => d.exists).map(d => d.id));
+      document.getElementById('chip-fav').textContent = `★ Mes favoris (${favs.size})`; render();
+    }, () => {});
+  } catch (e) { /* sans base : pas d'étoiles */ }
+})();
 render();
 }
 </script>

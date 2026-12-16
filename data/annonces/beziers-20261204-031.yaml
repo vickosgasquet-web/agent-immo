@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/7849c640-e46c-492a-a324-6b984cabf855
+  photo: https://lh3.googleusercontent.com/66wozxo6Q7ZXryW4eR5vxGdwspIz5n-iI5fwBmZkqdWeqSydm3RJBz1SF_FYBMvb0IZ69UVK_3H5w3l5OlCoLCLjKbi9YIkLuLq2=rw-w940-h605-l80
 faits:
   titre: Appartement 4 pièces 80 m² - Béziers
   ville: Béziers
@@ -36,9 +37,10 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T4 avec balcon dans une résidence calme avec ascenseur près du Carré d''Hort : séjour 29 m², cuisine
-    séparée, salle d''eau à rafraîchir, 3 chambres. Annonce d''origine (lefigaro) : taxe foncière 1 303 € ; charges
-    courantes 1 332 €/an ; « travaux à prévoir ».'
+  description: 'T4 avec balcon dans une résidence calme avec ascenseur près du Carré
+    d''Hort : séjour 29 m², cuisine séparée, salle d''eau à rafraîchir, 3 chambres.
+    Annonce d''origine (lefigaro) : taxe foncière 1 303 € ; charges courantes 1 332
+    €/an ; « travaux à prévoir ».'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

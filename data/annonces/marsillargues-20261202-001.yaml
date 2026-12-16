@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-02'
   autres_urls:
   - https://www.jinka.fr/ad/c44b5401-02c7-4a00-a389-dd5edc279f8d
+  photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/215aefad-7978-4b8f-a0c2-f98c46063bc5--b74f3f9b-bb9a-4c2e-9d30-ea5722cc952b.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=965cd139312314489f6ab3dc8b0458c26b7bd765
 faits:
   titre: Appartement 2 pièces 40.69 m² - Marsillargues
   ville: Marsillargues
@@ -36,7 +37,8 @@ faits:
   type_vente: classique
   occupe: true
   bail_connu: null
-  description: T2 loué de 40,69 m² dans un village proche de la route de la mer, copropriété de 8 lots.
+  description: T2 loué de 40,69 m² dans un village proche de la route de la mer, copropriété
+    de 8 lots.
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

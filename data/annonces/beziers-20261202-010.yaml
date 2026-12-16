@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-02'
   autres_urls:
   - https://www.jinka.fr/ad/f0abbd37-3463-493f-b891-9106ec389e3b
+  photo: https://lh3.googleusercontent.com/4eQxqRl-XB4vKhrQ6z9RwcZKvRGM7VIO0I-ufAop2OJ66BcIUaSwofBU2u04YeLNdpGf-RHqjhifnXNW6mE09OHhWBssBUArJ7rZWg=rw-w940-h605-l80
 faits:
   titre: Appartement 1 pièce 36 m² - Béziers
   ville: Béziers
@@ -36,8 +37,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: Studio de 36 m² au 2e étage d'une résidence sécurisée avec ascenseur, entrée indépendante
-    fermée, à 10 min des plages ; annoncé sans travaux.
+  description: Studio de 36 m² au 2e étage d'une résidence sécurisée avec ascenseur,
+    entrée indépendante fermée, à 10 min des plages ; annoncé sans travaux.
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

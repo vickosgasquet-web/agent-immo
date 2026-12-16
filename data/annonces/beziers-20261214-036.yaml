@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/48f3587d-56ba-4033-a27b-3190fb29bd46
+  photo: https://lh3.googleusercontent.com/JCn4n9Xl-09O2ZNBIpr3_fO0_4bApZ6TFTcFDZKUHWY6ZRIxhHD6Rp3kqEIs074Kq-7dFT5QznLma7nel7iA8JfrW8Z-a2ETPyU7bQ=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 39 m² - Béziers
   ville: Béziers
@@ -36,7 +37,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'Résidence sécurisée proche du centre Annonce d''origine (lefigaro) : taxe foncière 800 €.'
+  description: 'Résidence sécurisée proche du centre Annonce d''origine (lefigaro)
+    : taxe foncière 800 €.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

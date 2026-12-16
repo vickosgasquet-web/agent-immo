@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/5b94fa4d-306f-47a8-b495-ec3359198c50
+  photo: https://lh3.googleusercontent.com/B3DyPMG5i2ym1Dui_tnLgt5vBFjfhiO9hWh3W8tulUhxzpUYOM1sX3CYhwF4npF1pBxcKYUJzuhLj-0Yg5gbhhAsPTO1eSJDCenLZw=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 38 m² - Nîmes
   ville: Nîmes
@@ -36,7 +37,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: '2 pièces dans l''Écusson Annonce d''origine (lefigaro) : taxe foncière 784 €.'
+  description: '2 pièces dans l''Écusson Annonce d''origine (lefigaro) : taxe foncière
+    784 €.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

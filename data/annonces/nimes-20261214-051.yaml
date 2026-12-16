@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/f55d64d5-28c0-4904-bb25-47e76769e9c4
+  photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c3ad5592-0671-4d2a-8d10-2af162fd92ae--5a5cfcb6-9222-44a7-85cd-659689f93f39.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=0b0b8d42f9027614663a5770153faa4136452795
 faits:
   titre: Appartement 3 pièces 55 m² - Nîmes
   ville: Nîmes
@@ -36,8 +37,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'P3 avec balcon, loggia et cave, résidence des années 1960 Cave. Annonce d''origine (orpi) : 141
-    lots, charges annuelles 720 €.'
+  description: 'P3 avec balcon, loggia et cave, résidence des années 1960 Cave. Annonce
+    d''origine (orpi) : 141 lots, charges annuelles 720 €.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

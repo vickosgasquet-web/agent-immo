@@ -1,5 +1,3 @@
-# Annonce importée de l'alerte Jinka « Alerte appart » le 2026-12-01 (réf. Jinka 044d41eb-2268-402e-9b5e-91869686ff34).
-# Faits = uniquement ce qu'écrivent l'annonce Jinka et l'annonce d'origine ; null = non indiqué.
 id: beziers-20261201-013
 source:
   url: https://immobilier.lefigaro.fr/annonces/annonce-111509707.html
@@ -7,6 +5,7 @@ source:
   date_vue: '2026-12-01'
   autres_urls:
   - https://www.jinka.fr/ad/044d41eb-2268-402e-9b5e-91869686ff34
+  photo: https://lh3.googleusercontent.com/l2YPU82TaOXSrSqnzpQnJyQGet3PDdcWIwa-FVMkNdivS0rx_1s-DLpxZLIP2MsvQYWSy7rc5Whd_Iop1VAKvpWthCVhJ8D8AUY1mSW0AksDRYPr3Q=rw-w940-h605-l80
 faits:
   titre: T3 traversant 65 m² – proche Allées Paul Riquet
   ville: Béziers
@@ -38,7 +37,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 1er étage sans ascenseur ; syndic bénévole ; taxe foncière 905 € ; charges courantes 629 €/an (lefigaro.fr).
+  description: 1er étage sans ascenseur ; syndic bénévole ; taxe foncière 905 € ;
+    charges courantes 629 €/an (lefigaro.fr).
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null
