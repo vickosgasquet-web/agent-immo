@@ -121,7 +121,7 @@ python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redire
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent photos        # vignettes data/photos/<id>.jpg (og:image Figaro/Orpi), faites aussi à chaque veille
-python -m agent dashboard     # régénère dashboard/index.html + partage.html (page Google) + sheet.json (Google Sheet) (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
+python -m agent dashboard     # régénère dashboard/index.html + partage.html (page Google) + exports sheet.json/tableur.json (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
 ## Données de marché
@@ -165,11 +165,8 @@ python -m agent dashboard     # régénère dashboard/index.html + partage.html 
   (loyer, travaux, DVF, stress, vigilance) et **calculateur** (prix, travaux, loyer, charges, apport, taux… modifiables).
   Bouton « 🧮 Calculateur de cash-flow » pour un bien libre. Moteur JS `src/agent/calcul.js` = port exact des
   scripts Python ; `tests/test_calcul_js.py` vérifie la parité (toute modif du moteur Python doit y être reportée).
-- **Google Sheet** (2026-12-16) « Agent immo — annonces Béziers » (Drive pro de l'utilisateur, choix assumé),
-  id `1taIaBHNADpqoqPCHuV9up9y7UcQ7-u-2ucwj0t2WvK4` : onglet Annonces = biens À visiter / À surveiller / Opportunités,
-  rempli par la veille (étape 9 de la tâche planifiée, connecteur Google Sheets) depuis `dashboard/sheet.json`
-  (`ecrire_sheet`, colonnes `COLONNES_SHEET` A→U ; ne pas changer l'ordre sans adapter la mise en forme du Sheet).
-  `dashboard/tableur.json` = export complet. `google/Code.gs` = alternative Apps Script (non installée).
+- **Google Sheet** : abandonné le 2026-12-16 (compte pro) au profit de la page Google ; `dashboard/sheet.json` et
+  `tableur.json` restent produits (export). `google/Code.gs` = alternative Apps Script Sheet (non installée).
 - **Page Google** (2026-12-16, Gmail perso) : `google/page/Code.gs` (Apps Script, application web « Tout le monde »)
   sert `dashboard/partage.html` (version sans liens GitHub, régénérée par `run`/`dashboard`) lue sur GitHub à chaque
   visite avec une clé lecture seule (propriété `GITHUB_TOKEN`). Guide : `google/page/LISEZMOI.md`. Les pages ne doivent
