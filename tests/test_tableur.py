@@ -37,3 +37,11 @@ def test_sheet_ne_garde_que_les_biens_a_regarder(tmp_path):
     rows = json.loads((tmp_path / "dashboard" / "sheet.json").read_text(encoding="utf-8"))
     assert len(rows) == 1 and len(rows[0]) == len(COLONNES_SHEET)
     assert rows[0][0] == "À surveiller" and rows[0][13] == 0.1235 and rows[0][18] == "ligne avec retour"
+
+
+def test_page_sans_revenu_de_l_utilisateur():
+    from agent.config import charger
+    from agent.dashboard import hypotheses_page
+    h = hypotheses_page(charger())
+    assert "revenu_net_mensuel" not in h and "credits_en_cours_mensuels" not in h
+    assert h["taux_credit"] > 0 and "apport_max_par_bien" in h

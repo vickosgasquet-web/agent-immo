@@ -101,13 +101,22 @@ def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
     return out
 
 
+CLES_PRIVEES = ("mobilier_par_typo", "revenu_net_mensuel", "credits_en_cours_mensuels", "loyers_existants_mensuels",
+                "taux_endettement_max", "ponderation_loyers", "stress_hausse_taux", "stress_baisse_loyer", "stress_vacance_mois")
+
+
+def hypotheses_page(h) -> dict:
+    """Hypothèses intégrées à la page : seulement ce qu'utilise calcul.js, jamais le revenu ni les crédits."""
+    from dataclasses import asdict
+    return {k: v for k, v in asdict(h).items() if k not in CLES_PRIVEES}
+
+
 def generer(racine: Path = RACINE, partage: bool = False) -> Path:
     d = donnees(racine, partage)
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     from dataclasses import asdict
     from agent.config import charger
-    hyp = asdict(charger(racine))
-    hyp.pop("mobilier_par_typo", None)
+    hyp = hypotheses_page(charger(racine))
     js = Path(__file__).with_name("calcul.js").read_text(encoding="utf-8")
     html = (Path(__file__).with_name("dashboard_modele.html").read_text(encoding="utf-8")
             .replace("__CALCUL_JS__", js).replace("__HYP__", json.dumps(hyp))
