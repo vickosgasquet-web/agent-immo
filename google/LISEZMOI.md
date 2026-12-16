@@ -1,5 +1,7 @@
 # Google Sheet des annonces (mis à jour automatiquement)
 
+> **Non utilisé** : le Sheet est rempli directement par la veille via le connecteur Google Sheets (voir CLAUDE.md). Ce script reste une alternative pour un compte Google non relié à Claude.
+
 Le Sheet lit `dashboard/tableur.json`, que la veille régénère à chaque passage (lundi et jeudi matin).
 Le script le relit **chaque jour vers 10 h**. Il ne faut rien faire après l'installation.
 

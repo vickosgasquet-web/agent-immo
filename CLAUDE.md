@@ -121,7 +121,7 @@ python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redire
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent photos        # vignettes data/photos/<id>.jpg (og:image Figaro/Orpi), faites aussi à chaque veille
-python -m agent dashboard     # régénère dashboard/index.html + dashboard/tableur.json (Google Sheet) (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
+python -m agent dashboard     # régénère dashboard/index.html + dashboard/sheet.json (Google Sheet) (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
 ## Données de marché
@@ -165,9 +165,11 @@ python -m agent dashboard     # régénère dashboard/index.html + dashboard/tab
   (loyer, travaux, DVF, stress, vigilance) et **calculateur** (prix, travaux, loyer, charges, apport, taux… modifiables).
   Bouton « 🧮 Calculateur de cash-flow » pour un bien libre. Moteur JS `src/agent/calcul.js` = port exact des
   scripts Python ; `tests/test_calcul_js.py` vérifie la parité (toute modif du moteur Python doit y être reportée).
-- **Google Sheet** (2026-12-16) : `dashboard/tableur.json` (régénéré avec le dashboard) est lu chaque jour par
-  `google/Code.gs` (Apps Script, clé GitHub lecture seule dans les propriétés du script ; guide `google/LISEZMOI.md`).
-  Toute modification des champs de `exporter_tableur` doit être reportée dans `COLONNES` du script.
+- **Google Sheet** (2026-12-16) « Agent immo — annonces Béziers » (Drive pro de l'utilisateur, choix assumé),
+  id `1taIaBHNADpqoqPCHuV9up9y7UcQ7-u-2ucwj0t2WvK4` : onglet Annonces = biens À visiter / À surveiller / Opportunités,
+  rempli par la veille (étape 9 de la tâche planifiée, connecteur Google Sheets) depuis `dashboard/sheet.json`
+  (`ecrire_sheet`, colonnes `COLONNES_SHEET` A→U ; ne pas changer l'ordre sans adapter la mise en forme du Sheet).
+  `dashboard/tableur.json` = export complet. `google/Code.gs` = alternative Apps Script (non installée).
 - **Favoris ★** : base de l'artefact, collection `favoris` (doc = id d'annonce), lecture pour tous, écriture
   propriétaire/éditeurs. Lisible par Claude via ArtifactData (`list` sur `favoris`).
 

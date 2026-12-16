@@ -160,7 +160,7 @@ def exporter_tableur(d: list[dict], racine: Path = RACINE) -> Path:
         })
     lignes.sort(key=lambda l: (ORDRE_TABLEUR.index(l["section"]) if l["section"] in ORDRE_TABLEUR else 99,
                                -(l["note"] or 0)))
-    ecrire_tsv(lignes, racine)
+    ecrire_sheet(lignes, racine)
     out = racine / "dashboard" / "tableur.json"
     out.write_text(json.dumps({"mis_a_jour": date.today().isoformat(), "annonces": lignes},
                               ensure_ascii=False, indent=0), encoding="utf-8")
@@ -179,22 +179,21 @@ COLONNES_SHEET = [
 ]
 
 
-def _cellule(v, f) -> str:
+def _cellule(v, f):
     if v is None or v == "":
         return ""
     if f == "bool":
         return "oui" if v else ""
     if f == "int":
-        return str(round(v))
+        return round(v)
     if f == "num":
-        return str(round(v, 4)).replace(".", ",")  # Sheet en paramètres régionaux fr_FR
-    return " ".join(str(v).split())  # pas de tabulation ni de retour à la ligne
+        return round(v, 4)
+    return " ".join(str(v).split())
 
 
-def ecrire_tsv(lignes: list[dict], racine: Path = RACINE) -> Path:
-    """dashboard/tableur.tsv : biens à regarder (sans en-tête), collé tel quel dans le Google Sheet."""
-    rows = ["\t".join(_cellule(l.get(k), f) for _, k, f in COLONNES_SHEET)
-            for l in lignes if l["section"] in SECTIONS_SHEET]
-    out = racine / "dashboard" / "tableur.tsv"
-    out.write_text("\n".join(rows) + "\n", encoding="utf-8")
+def ecrire_sheet(lignes: list[dict], racine: Path = RACINE) -> Path:
+    """dashboard/sheet.json : lignes (valeurs typées) des biens à regarder, pour le Google Sheet."""
+    rows = [[_cellule(l.get(k), f) for _, k, f in COLONNES_SHEET] for l in lignes if l["section"] in SECTIONS_SHEET]
+    out = racine / "dashboard" / "sheet.json"
+    out.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return out
