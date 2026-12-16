@@ -150,7 +150,8 @@ python -m agent dashboard     # régénère dashboard/index.html (publié : http
     non analysées faute de fiche marché (`SansFicheMarche`, signalé dans le résumé) → fiches à créer
 - [ ] Étape 5 — lot de 10 annonces, calibrage de la grille
 - [ ] Étape 6 — tout le stock + dashboard
-- [ ] Étape 7 — automatisation
+- [~] Étape 7 — automatisation : veille Béziers hebdomadaire programmée le 2026-12-16 (lundi 7 h 43, heure de Paris ;
+  Orpi + recherches web + analyse + mise à jour de la page + commit). Jinka reste manuel via Chrome.
 
 ## Décisions validées
 
