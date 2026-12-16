@@ -10,7 +10,7 @@ faits:
   ville: Béziers
   code_insee: '34032'
   quartier: null
-  adresse_approx: null
+  adresse_approx: rue du 4 Septembre, Béziers
   lat: null
   lon: null
   prix: 65000
@@ -22,22 +22,26 @@ faits:
   ascenseur: null
   dpe: C
   ges: C
-  chauffage: null
-  charges_copro_annuelles: null
+  chauffage: électrique individuel, radiateurs
+  charges_copro_annuelles: 1500
   taxe_fonciere: 1300
   nb_lots: null
-  etat: null
+  etat: travaux de rafraîchissement à prévoir (annonce)
   travaux_mentionnes: null
   exposition: null
-  exterieur: null
+  exterieur: patio intérieur
   parking: null
   date_publication: '2026-12-12'
   historique_prix: []
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'Appartement rue du 4 Septembre, portes des Allées Paul Riquet Cave. Annonce d''origine (laborieimmobilier)
-    : taxe foncière 1 300 €.'
+  description: 'Rue du 4 Septembre, aux portes des Allées Paul Riquet. Séjour, cuisine,
+    2 chambres (texte) / 3 chambres (fiche technique), salle de bain, WC, patio intérieur,
+    cave. « Très fort potentiel, travaux de rafraîchissement à prévoir ». Construit
+    en 1949, chauffage électrique par radiateurs. Annonce d''origine (laborieimmobilier,
+    lue le 2026-12-16) : taxe foncière 1 300 €, copropriété 1 500 €/an.'
+  annee_construction: 1949
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null
