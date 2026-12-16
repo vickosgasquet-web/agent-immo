@@ -124,4 +124,43 @@ def generer(racine: Path = RACINE, partage: bool = False) -> Path:
     out = racine / "dashboard" / "index.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding="utf-8")
+    exporter_tableur(d, racine)
+    return out
+
+
+ORDRE_TABLEUR = ["À visiter", "À surveiller", "Opportunités à creuser", "Poubelle", "Non analysée", "Retirée"]
+
+
+def section(a: dict, favoris: set[str]) -> str:
+    """Même regroupement que le tableau de bord (fonction groupe du modèle HTML)."""
+    c = a["classement"]
+    if c == "Poubelle" and ("opportunité" in a["badges"] or a["id"] in favoris):
+        return "Opportunités à creuser"
+    return c
+
+
+def exporter_tableur(d: list[dict], racine: Path = RACINE) -> Path:
+    """dashboard/tableur.json : une ligne par annonce, lu par le Google Script (google/Code.gs)."""
+    f = racine / "data" / "favoris.txt"
+    favoris = set(f.read_text(encoding="utf-8").split()) if f.exists() else set()
+    lignes = []
+    for a in d:
+        fd = a.get("fd") or {}
+        pmax, prix = a.get("pmax"), a["prix"]
+        lignes.append({
+            "id": a["id"], "section": section(a, favoris), "favori": a["id"] in favoris,
+            "note": a.get("note"), "ville": a["ville"], "quartier": a.get("quartier"), "titre": a.get("titre"),
+            "pieces": a["pieces"], "surface": a["surface"], "prix": prix, "prix_max_cf0": pmax,
+            "remise": round(1 - pmax / prix, 3) if pmax and prix else None,
+            "cashflow": a.get("cf"), "loyer": a.get("loyer"), "rendement_brut": a.get("rdt"),
+            "cout_total": fd.get("cout"), "emprunt": fd.get("emprunt"), "mensualite": fd.get("mens"),
+            "dpe": a.get("dpe"), "ecart_dvf": a.get("ecart"), "loue": a["loue"],
+            "badges": ", ".join(a["badges"]), "raison": a["raison"], "vue_le": a.get("vue"),
+            "nouvelle": a["nouvelle"], "retiree_le": a.get("retiree_le"), "url": a.get("url"), "fiche": a.get("fiche"),
+        })
+    lignes.sort(key=lambda l: (ORDRE_TABLEUR.index(l["section"]) if l["section"] in ORDRE_TABLEUR else 99,
+                               -(l["note"] or 0)))
+    out = racine / "dashboard" / "tableur.json"
+    out.write_text(json.dumps({"mis_a_jour": date.today().isoformat(), "annonces": lignes},
+                              ensure_ascii=False, indent=0), encoding="utf-8")
     return out

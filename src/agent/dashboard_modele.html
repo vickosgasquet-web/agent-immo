@@ -361,12 +361,12 @@ const LIB_CH = {copro_non_recuperable: 'Copro non récupérable', copro_recupera
 const fmt = v => typeof v === 'boolean' ? (v ? 'oui' : 'non') : esc(v);
 const CHAMPS = [['prix', 'Prix d’achat (€)'], ['frais_agence', 'Frais d’agence non inclus (€)'], ['travaux', 'Travaux (€)'], ['mobilier', 'Mobilier (€)'],
   ['loyer_mensuel', 'Loyer HC (€/mois)'], ['vacance_mois', 'Vacance (mois/an)'], ['charges_copro_annuelles', 'Charges copro (€/an)'],
-  ['taxe_fonciere_annuelle', 'Taxe foncière (€/an)'], ['apport', 'Apport (€, vide = règle)'], ['taux', 'Taux du crédit (%)'], ['duree', 'Durée (ans)'], ['assurance', 'Assurance (%/an)']];
+  ['taxe_fonciere_annuelle', 'Taxe foncière (€/an)'], ['apport', 'Apport (€, auto : notaire + mobilier + travaux, max 20 k€)'], ['taux', 'Taux du crédit (%)'], ['duree', 'Durée (ans)'], ['assurance', 'Assurance (%/an)']];
 let calcB = null;
 const calcHTML = (b, titre) => `<div class="calc" id="calc"><h4 style="margin-top:0">${titre}</h4>
   <div class="cin">${CHAMPS.map(([k, l]) => {
     const v = k === 'taux' ? (HYP.taux_credit * 100).toFixed(2) : k === 'duree' ? HYP.duree_annees : k === 'assurance' ? (HYP.taux_assurance * 100).toFixed(2) : (b[k] ?? '');
-    return `<label>${l}<input type="number" step="any" min="0" data-k="${k}" value="${v === null || v === '' ? '' : Math.round(+v * 100) / 100}" inputmode="decimal"></label>`; }).join('')}
+    return `<label>${l}<input type="number" step="any" min="0" data-k="${k}"${k === 'apport' && (b[k] == null || b[k] === '') ? ' data-auto="1"' : ''} value="${v === null || v === '' ? '' : Math.round(+v * 100) / 100}" inputmode="decimal"></label>`; }).join('')}
     <label class="chk"><input type="checkbox" data-k="meuble" ${b.meuble ? 'checked' : ''}> Location meublée (LMNP)</label>
     <label class="chk"><input type="checkbox" data-k="agence" ${HYP.gestion_agence ? 'checked' : ''}> Gestion par agence (10 %)</label>
   </div>
@@ -378,10 +378,11 @@ const recalc = () => {
   const c = document.getElementById('calc'); if (!c) return;
   const v = k => { const i = c.querySelector(`[data-k="${k}"]`); return i.type === 'checkbox' ? i.checked : (i.value === '' ? null : +i.value); };
   const b = {...calcB}; ['prix', 'frais_agence', 'travaux', 'mobilier', 'loyer_mensuel', 'vacance_mois', 'charges_copro_annuelles', 'taxe_fonciere_annuelle'].forEach(k => b[k] = v(k) ?? 0);
-  b.apport = v('apport'); b.meuble = v('meuble');
+  const ia = c.querySelector('[data-k="apport"]'); b.apport = ia.dataset.auto === '1' ? null : v('apport'); b.meuble = v('meuble');
   const h = {...HYP, taux_credit: (v('taux') ?? 0) / 100, duree_annees: Math.max(1, Math.round(v('duree') || 25)), taux_assurance: (v('assurance') ?? 0) / 100, gestion_agence: v('agence')};
   if (!b.prix || b.prix <= 0) { document.getElementById('cres').innerHTML = '<div>Indique un prix.</div>'; return; }
   const r = CALCUL.analyser(b, h), m = r.meilleur, pm = CALCUL.prixMax(b, h);
+  if (ia.dataset.auto === '1') ia.value = Math.round(r.apport);
   document.getElementById('cres').innerHTML = [
     [`${Math.round(m.cf_apres)} €`, `cash-flow/mois après impôt (${NOMS_REG[m.nom]})`, 'big' + (m.cf_apres >= 0 ? ' pos' : '')],
     [`${Math.round(m.cf_avant)} €`, 'cash-flow/mois avant impôt', ''], [eur(r.mensualite_totale), 'mensualité (assurance incluse)', ''],
@@ -433,7 +434,7 @@ modal.addEventListener('click', e => {
   if (nv) { const g = nv.closest('[data-gal]'), a = D.find(d => d.id === g.dataset.gal), n = a.photos.length;
     const i = ((+(g.dataset.i || 0) + +nv.dataset.nav) % n + n) % n; g.dataset.i = i; g.querySelector('img').src = a.photos[i]; g.querySelector('.cpt').textContent = `${i + 1} / ${n}`; }
 });
-modal.addEventListener('input', e => { if (e.target.closest('#calc')) recalc(); });
+modal.addEventListener('input', e => { if (!e.target.closest('#calc')) return; if (e.target.dataset.k === 'apport') e.target.dataset.auto = e.target.value === '' ? '1' : '0'; recalc(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) fermer(); });
 render();
 }

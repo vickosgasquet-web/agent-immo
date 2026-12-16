@@ -121,7 +121,7 @@ python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redire
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent photos        # vignettes data/photos/<id>.jpg (og:image Figaro/Orpi), faites aussi à chaque veille
-python -m agent dashboard     # régénère dashboard/index.html (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
+python -m agent dashboard     # régénère dashboard/index.html + dashboard/tableur.json (Google Sheet) (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
 ## Données de marché
@@ -165,6 +165,9 @@ python -m agent dashboard     # régénère dashboard/index.html (publié : http
   (loyer, travaux, DVF, stress, vigilance) et **calculateur** (prix, travaux, loyer, charges, apport, taux… modifiables).
   Bouton « 🧮 Calculateur de cash-flow » pour un bien libre. Moteur JS `src/agent/calcul.js` = port exact des
   scripts Python ; `tests/test_calcul_js.py` vérifie la parité (toute modif du moteur Python doit y être reportée).
+- **Google Sheet** (2026-12-16) : `dashboard/tableur.json` (régénéré avec le dashboard) est lu chaque jour par
+  `google/Code.gs` (Apps Script, clé GitHub lecture seule dans les propriétés du script ; guide `google/LISEZMOI.md`).
+  Toute modification des champs de `exporter_tableur` doit être reportée dans `COLONNES` du script.
 - **Favoris ★** : base de l'artefact, collection `favoris` (doc = id d'annonce), lecture pour tous, écriture
   propriétaire/éditeurs. Lisible par Claude via ArtifactData (`list` sur `favoris`).
 
