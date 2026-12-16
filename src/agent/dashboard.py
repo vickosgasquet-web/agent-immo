@@ -160,7 +160,41 @@ def exporter_tableur(d: list[dict], racine: Path = RACINE) -> Path:
         })
     lignes.sort(key=lambda l: (ORDRE_TABLEUR.index(l["section"]) if l["section"] in ORDRE_TABLEUR else 99,
                                -(l["note"] or 0)))
+    ecrire_tsv(lignes, racine)
     out = racine / "dashboard" / "tableur.json"
     out.write_text(json.dumps({"mis_a_jour": date.today().isoformat(), "annonces": lignes},
                               ensure_ascii=False, indent=0), encoding="utf-8")
+    return out
+
+
+# Google Sheet « Agent immo — annonces » (mis à jour par la veille via le connecteur Google Sheets).
+SECTIONS_SHEET = ("À visiter", "À surveiller", "Opportunités à creuser")
+COLONNES_SHEET = [
+    ("Section", "section", None), ("★", "favori", "bool"), ("Nouvelle", "nouvelle", "bool"), ("Note /100", "note", "int"),
+    ("Ville", "ville", None), ("Titre", "titre", None), ("Pièces", "pieces", "int"), ("Surface m²", "surface", "num"),
+    ("Prix affiché", "prix", "int"), ("Prix max (CF ≥ 0)", "prix_max_cf0", "int"), ("Remise nécessaire", "remise", "num"),
+    ("Cash-flow €/mois", "cashflow", "int"), ("Loyer retenu", "loyer", "int"), ("Rendement brut", "rendement_brut", "num"),
+    ("Mensualité", "mensualite", "int"), ("DPE", "dpe", None), ("Déjà loué", "loue", "bool"), ("Badges", "badges", None),
+    ("Raison", "raison", None), ("Vue le", "vue_le", None), ("Annonce", "url", None),
+]
+
+
+def _cellule(v, f) -> str:
+    if v is None or v == "":
+        return ""
+    if f == "bool":
+        return "oui" if v else ""
+    if f == "int":
+        return str(round(v))
+    if f == "num":
+        return str(round(v, 4)).replace(".", ",")  # Sheet en paramètres régionaux fr_FR
+    return " ".join(str(v).split())  # pas de tabulation ni de retour à la ligne
+
+
+def ecrire_tsv(lignes: list[dict], racine: Path = RACINE) -> Path:
+    """dashboard/tableur.tsv : biens à regarder (sans en-tête), collé tel quel dans le Google Sheet."""
+    rows = ["\t".join(_cellule(l.get(k), f) for _, k, f in COLONNES_SHEET)
+            for l in lignes if l["section"] in SECTIONS_SHEET]
+    out = racine / "dashboard" / "tableur.tsv"
+    out.write_text("\n".join(rows) + "\n", encoding="utf-8")
     return out

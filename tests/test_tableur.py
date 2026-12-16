@@ -25,3 +25,17 @@ def test_export_trie_et_calcule_la_remise(tmp_path):
     assert [l["id"] for l in d["annonces"]] == ["c", "b", "a"]
     assert d["annonces"][1]["favori"] is True
     assert d["annonces"][0]["remise"] == 0.1
+
+
+def test_tsv_ne_garde_que_les_biens_a_regarder(tmp_path):
+    from agent.dashboard import COLONNES_SHEET
+    (tmp_path / "dashboard").mkdir()
+    a = _a("a", "À surveiller")
+    a["rdt"] = 0.1234
+    a["raison"] = "ligne\tavec\ntabulation"
+    exporter_tableur([a, _a("b", "Poubelle")], tmp_path)
+    lignes = (tmp_path / "dashboard" / "tableur.tsv").read_text(encoding="utf-8").splitlines()
+    assert len(lignes) == 1
+    cel = lignes[0].split("\t")
+    assert len(cel) == len(COLONNES_SHEET)
+    assert cel[0] == "À surveiller" and cel[13] == "0,1234" and cel[18] == "ligne avec tabulation"
