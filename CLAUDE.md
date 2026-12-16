@@ -121,7 +121,7 @@ python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redire
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent photos        # vignettes data/photos/<id>.jpg (og:image Figaro/Orpi), faites aussi à chaque veille
-python -m agent dashboard     # régénère dashboard/index.html + dashboard/sheet.json (Google Sheet) (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
+python -m agent dashboard     # régénère dashboard/index.html + partage.html (page Google) + sheet.json (Google Sheet) (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
 ## Données de marché
@@ -170,6 +170,10 @@ python -m agent dashboard     # régénère dashboard/index.html + dashboard/she
   rempli par la veille (étape 9 de la tâche planifiée, connecteur Google Sheets) depuis `dashboard/sheet.json`
   (`ecrire_sheet`, colonnes `COLONNES_SHEET` A→U ; ne pas changer l'ordre sans adapter la mise en forme du Sheet).
   `dashboard/tableur.json` = export complet. `google/Code.gs` = alternative Apps Script (non installée).
+- **Page Google** (2026-12-16, Gmail perso) : `google/page/Code.gs` (Apps Script, application web « Tout le monde »)
+  sert `dashboard/partage.html` (version sans liens GitHub, régénérée par `run`/`dashboard`) lue sur GitHub à chaque
+  visite avec une clé lecture seule (propriété `GITHUB_TOKEN`). Guide : `google/page/LISEZMOI.md`. Les pages ne doivent
+  jamais contenir le revenu ni les crédits (`hypotheses_page`, testé).
 - **Favoris ★** : base de l'artefact, collection `favoris` (doc = id d'annonce), lecture pour tous, écriture
   propriétaire/éditeurs. Lisible par Claude via ArtifactData (`list` sur `favoris`).
 

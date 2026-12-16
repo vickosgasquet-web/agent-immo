@@ -111,7 +111,7 @@ def hypotheses_page(h) -> dict:
     return {k: v for k, v in asdict(h).items() if k not in CLES_PRIVEES}
 
 
-def generer(racine: Path = RACINE, partage: bool = False) -> Path:
+def generer(racine: Path = RACINE, partage: bool = False, sortie: Path | None = None) -> Path:
     d = donnees(racine, partage)
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     from dataclasses import asdict
@@ -126,7 +126,7 @@ def generer(racine: Path = RACINE, partage: bool = False) -> Path:
         css = "\n".join(l for l in css.splitlines() if not l.startswith(("@page", "body", "*", "h1", "h2", "p{", "a{", "table", "footer")))
         html = html.replace("</style>", ".detail " + css.replace("\n", "\n.detail ") + "\n.detail{margin-top:6px;font-size:14px}.detail table{border-collapse:collapse;width:100%}.detail td{border-bottom:1px solid var(--line);padding:3px 4px}@media(max-width:600px){.detail .cols{grid-template-columns:1fr;gap:4px}}</style>", 1)
         html = html.replace("Mis à jour le ", "Version à partager — mise à jour le ", 1)
-        out = racine / "docs" / "partage" / f"annonces-{date.today().isoformat()}.html"
+        out = sortie or racine / "docs" / "partage" / f"annonces-{date.today().isoformat()}.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
         return out

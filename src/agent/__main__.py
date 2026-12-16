@@ -10,7 +10,7 @@ Commandes disponibles (étape 2) :
   retraits   <fichier> : marque retirées les annonces Jinka absentes de la liste active
   opportunites docs/opportunites-dvf.md : où se vendent les biens qui s'autofinanceraient (DVF)
   partage    docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans lien GitHub)
-  dashboard  régénère dashboard/index.html depuis data/annonces.json
+  dashboard  régénère dashboard/index.html (+ partage.html pour la page Google) depuis data/annonces.json
   run        analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé (dashboard : étape 6)
 """
 from __future__ import annotations
@@ -135,6 +135,8 @@ def main(argv: list[str]) -> int:
             from agent.pipeline import passage
             print(passage())
         print(f"Tableau de bord : {generer().relative_to(RACINE)}")
+        # Version sans lien GitHub, servie par la page Google (google/page/Code.gs).
+        print(f"Version Google : {generer(partage=True, sortie=RACINE / 'dashboard' / 'partage.html').relative_to(RACINE)}")
         return 0
     print(__doc__)
     return 0
