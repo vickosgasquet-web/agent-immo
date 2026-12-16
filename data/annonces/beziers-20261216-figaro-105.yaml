@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-105
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-103899599.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 20 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.0
+  pieces: 2
+  etage: 3
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Studio cabine avec vue port et parking – Secteur recherché du Malfato
+    au Cap d’Agde Situé dans le secteur apprécié du Malfato, au 3ème étage d’une résidence
+    calme et bien entretenue, découvrez ce studio cabine d’environ 21 m², idéal pour
+    un pied-à-terre au Cap d'Agde ou pour un investissement loca
+hypotheses: {}
+evaluation: {}

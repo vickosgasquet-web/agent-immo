@@ -17,7 +17,7 @@ import yaml
 from agent import historique
 from agent.config import RACINE
 
-HOTES = {"www.orpi.com", "www.laborieimmobilier.com", "www.accordimmo34.com"}
+HOTES = {"www.orpi.com", "immobilier.lefigaro.fr", "www.laborieimmobilier.com", "www.accordimmo34.com"}
 UA = "Mozilla/5.0 (agent-immo; vérification d'annonce)"
 
 

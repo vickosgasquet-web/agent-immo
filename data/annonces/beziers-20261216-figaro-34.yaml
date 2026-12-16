@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-34
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110130815.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 38.64 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.346422
+  lon: 3.221683
+  prix: 89000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 38.64
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Appartement vendu loué Situé à Béziers, au sein de la résidence Palo
+    Alto (2004), rue d'Alsace, découvrez cet agréable appartement T1 bis de 38,87
+    m², offrant un agencement fonctionnel et optimisé. Il se compose d'une pièce de
+    vie avec espace cuisine, d'un coin nuit distinct aménagé en retrait du
+hypotheses: {}
+evaluation: {}

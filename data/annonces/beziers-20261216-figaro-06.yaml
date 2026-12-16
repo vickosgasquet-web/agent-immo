@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-06
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109840355.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 53 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.340129
+  lon: 3.217313
+  prix: 76000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 53.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 900.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé à Béziers, à proximité immédiate de la gare, des Allées Paul
+    Riquet, au début de la rue Maréchal Joffre, cet appartement de type T3 d'environ
+    53 m2 bénéficie d'un emplacement central proche de toutes les commodités. Situé
+    au 3? étage sur 4, il se compose d'un séjour lumineux avec cuisine aména
+hypotheses: {}
+evaluation: {}

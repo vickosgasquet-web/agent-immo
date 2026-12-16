@@ -1,0 +1,44 @@
+id: beziers-20261216-figaro-110
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-103407159.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 23 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 80000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 23.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. À DÉCOUVRIR – LE CAP D’AGDE – SECTEUR DU MÔLE Idéalement
+    situé au Cap d’Agde, dans le secteur recherché du Môle, à proximité immédiate
+    des plages et des commerces, découvrez cet agréable STUDIO LOGGIA d’environ 24
+    m² habitables, bénéficiant d’un JARDIN TERRASSE de 12 m² exposé EST. Situé en
+    REZ-
+hypotheses: {}
+evaluation: {}

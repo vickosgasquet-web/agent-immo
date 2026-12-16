@@ -7,6 +7,7 @@ source:
   - https://www.jinka.fr/ad/abe3479e-840b-491e-9b45-5f6ac1b7fbdf
   - https://www.bienici.com/annonce/ag743447-552011984
   - https://www.jinka.fr/ad/12d71daf-f37a-44bb-9952-05eb1c6aad5e
+  - https://immobilier.lefigaro.fr/annonces/annonce-110640961.html
 faits:
   titre: Appartement 2 pièces 51 m² - Béziers
   ville: Béziers
@@ -26,7 +27,7 @@ faits:
   ges: C
   chauffage: null
   charges_copro_annuelles: null
-  taxe_fonciere: null
+  taxe_fonciere: 995.0
   nb_lots: null
   etat: null
   travaux_mentionnes: null
@@ -38,8 +39,8 @@ faits:
   type_vente: classique
   occupe: true
   bail_connu: locataire en place, loyer 385 € + 55 € de charges
-  description: 'Investissement locatif T2 loué d''environ 52 m² Annonce d''origine (doletimmobilier) : loyer 385
-    € + 55 € de charges.'
+  description: 'Investissement locatif T2 loué d''environ 52 m² Annonce d''origine
+    (doletimmobilier) : loyer 385 € + 55 € de charges.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

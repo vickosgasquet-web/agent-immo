@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/4c3b6e6f-2da0-4a86-976a-189fe2c7530f
+  - https://immobilier.lefigaro.fr/annonces/annonce-108770773.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-108777337.html
 faits:
   titre: Appartement 3 pièces 65 m² - Béziers
   ville: Béziers
@@ -24,7 +26,7 @@ faits:
   ges: A
   chauffage: null
   charges_copro_annuelles: 746
-  taxe_fonciere: null
+  taxe_fonciere: 1099.0
   nb_lots: null
   etat: null
   travaux_mentionnes: null
@@ -36,9 +38,10 @@ faits:
   type_vente: classique
   occupe: true
   bail_connu: loué 650 € + 30 € de charges par mois (locataire en place)
-  description: 'T3 d''environ 65 m² au 2e étage d''un immeuble ancien rénové en 2015 : séjour 35 m² avec cuisine
-    américaine, 2 chambres (13 et 12 m²), salle de douche avec WC, double vitrage. Annonce d''origine (bienici)
-    : actuellement loué 650 € + 30 €/mois ; charges 746 €/an.'
+  description: 'T3 d''environ 65 m² au 2e étage d''un immeuble ancien rénové en 2015
+    : séjour 35 m² avec cuisine américaine, 2 chambres (13 et 12 m²), salle de douche
+    avec WC, double vitrage. Annonce d''origine (bienici) : actuellement loué 650
+    € + 30 €/mois ; charges 746 €/an.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

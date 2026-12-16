@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-103
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-105806167.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 43 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 85000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 43.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé dans la résidence du Carreyrou à Valras-Plage, à seulement 500
+    mètres de la plage et des commerces, cet appartement 3 pièces représente une belle
+    opportunité pour les amateurs de rénovation et de personnalisation. Il se compose
+    d'un séjour avec cuisine ouverte, de deux chambres, d'une salle d
+hypotheses: {}
+evaluation: {}

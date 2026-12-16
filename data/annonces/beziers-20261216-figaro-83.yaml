@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-83
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108074375.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 28 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34535
+  lon: 3.2194872
+  prix: 56000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 28.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. Iad France - Corinne Blanc vous propose : BÉZIERS - APPARTEMENT
+    T2 - 28 m² - DERNIER ÉTAGE - LUMINEUX À proximité du centre-ville de Béziers,
+    découvrez cet appartement T2 de 28 m² situé au 3e et dernier étage d''un immeuble
+    ancien. Bénéficiant d''une exposition ouest, il offre une agréable luminos'
+hypotheses: {}
+evaluation: {}

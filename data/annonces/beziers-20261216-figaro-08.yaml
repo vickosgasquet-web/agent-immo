@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-08
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111691695.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 19 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.3325
+  lon: 3.2506788
+  prix: 71500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 19.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: B
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 500.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Au sein d'une résidence sécurisée de Béziers, ce studio
+    de 19 m2 en rez-de-chaussée offre un cadre pratique et confortable pour un premier
+    achat ou un pied-à-terre facile à vivre. Situé dans un immeuble récent de 2007
+    avec ascenseur, il bénéficie d'une rénovation complète en cours, incluant l'électr
+hypotheses: {}
+evaluation: {}

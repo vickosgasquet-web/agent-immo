@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-50
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109564485.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 4 pièces 80 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 80000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 80.0
+  pieces: 4
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Béziers centre appartement T.4 de 80 m² au deuxième étage d'un immeuble
+    de ville 3 chambres dont,une avec mezzanine - salon / séjour / cuisine us de 35
+    m² - salle de bain clim reversible parfait état - pret à vivre contact Béziers-immo
+    contactez l'annonceur
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-64
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110097285.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 54.49 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 49900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 54.49
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 850.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Appartement de type T2 bis duplex de 54 m2 au 3 ème et dernier étage
+    d''une petite copropriété. A raffraichir, vue imprenable, panoramique. Double
+    vitrage, climatisation...beaucoup de charme et de potentiel. service vente: contactez
+    l''annonceur // [email protected] location: contactez l''annonceur // lo'
+hypotheses: {}
+evaluation: {}

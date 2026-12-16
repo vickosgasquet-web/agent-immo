@@ -5,15 +5,16 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/d37af3c9-2b51-45ef-b6de-d557678e4c84
+  - https://immobilier.lefigaro.fr/annonces/annonce-111038891.html
 faits:
   titre: Appartement 2 pièces 41,54 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: Les Halles
   adresse_approx: null
-  lat: null
-  lon: null
-  prix: 75000
+  lat: 43.350403
+  lon: 3.2240345
+  prix: 74000.0
   frais_agence_inclus: true
   frais_agence: null
   surface: 41.54
@@ -32,13 +33,15 @@ faits:
   exterieur: null
   parking: null
   date_publication: '2026-12-03'
-  historique_prix: []
+  historique_prix:
+  - date: '2026-12-16'
+    prix: 74000.0
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T2 de 41,54 m² quartier des Halles, aucun travaux à prévoir, vendu avec meubles de qualité. Annonce
-    d''origine (laborieimmobilier) : taxe foncière 869 €/an (869 € dans le tableau, 859 € dans le texte) ; copropriété
-    542 €/an.'
+  description: 'T2 de 41,54 m² quartier des Halles, aucun travaux à prévoir, vendu
+    avec meubles de qualité. Annonce d''origine (laborieimmobilier) : taxe foncière
+    869 €/an (869 € dans le tableau, 859 € dans le texte) ; copropriété 542 €/an.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

@@ -5,21 +5,23 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/e08b9032-0d7b-4bc9-a74a-1180cbee4cc4
+  - https://immobilier.lefigaro.fr/annonces/annonce-108818033.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-111270871.html
 faits:
   titre: Appartement 2 pièces 37 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: La Courondelle
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.460313
+  lon: 3.421942
   prix: 80625
   frais_agence_inclus: true
   frais_agence: null
   surface: 37
   pieces: 2
   etage: 2
-  ascenseur: null
+  ascenseur: true
   dpe: C
   ges: A
   chauffage: null
@@ -36,9 +38,9 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T2 lumineux dans une résidence récente sécurisée à La Courondelle, terrasse, chambre équipée, place
-    de stationnement privative. Annonce d''origine (paruvendu) : copropriété de 70 lots, charges 1 119 €/an, pas
-    de procédure.'
+  description: 'T2 lumineux dans une résidence récente sécurisée à La Courondelle,
+    terrasse, chambre équipée, place de stationnement privative. Annonce d''origine
+    (paruvendu) : copropriété de 70 lots, charges 1 119 €/an, pas de procédure.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

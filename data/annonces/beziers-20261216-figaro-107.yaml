@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-107
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-103762085.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 50 m² - Saint-Geniès-de-Fontedit
+  ville: Saint-Geniès-de-Fontedit
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.468243
+  lon: 3.1796465
+  prix: 84000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 50.0
+  pieces: 3
+  etage: 2
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Iad France - Jeremy Barthes vous propose : Dans la charmante et dynamique
+    commune de Saint-Geniès-de-Fontedit à 15 minutes de Béziers, je vous invite à
+    découvrir cet appartement de type T3 au deuxième étage d''une ancienne maison
+    de maître. L''appartement se compose d''une pièce de vie lumineuse ave'
+hypotheses: {}
+evaluation: {}

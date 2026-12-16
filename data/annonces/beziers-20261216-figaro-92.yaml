@@ -1,0 +1,42 @@
+id: beziers-20261216-figaro-92
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-97970175.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 29 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 80000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 29.0
+  pieces: 2
+  etage: 1
+  ascenseur: true
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Beziers quartier prisé appartement de type 1 au 1er étage d'une résidence
+    avec ascenseur - proche fac et école d'infirmière - salle a manger avec coin bureau
+    - séjour - salle de bain avec wc- cave contact béziers-immo contactez l'annonceur
+hypotheses: {}
+evaluation: {}

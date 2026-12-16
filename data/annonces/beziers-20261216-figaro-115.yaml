@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-115
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107305921.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 33 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 86000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Coup de cœur à Agde ! Charmant T2 de 33 m² – Cuisine équipée – Sans
+    frais de copropriété Découvrez ce bel appartement T2 de 33 m², idéalement situé
+    dans un environnement calme à Agde. Lumineux, fonctionnel et sans frais de copropriété,
+    il constitue une excellente opportunité, aussi bien pour une ré
+hypotheses: {}
+evaluation: {}

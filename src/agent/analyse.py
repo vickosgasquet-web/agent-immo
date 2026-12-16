@@ -244,6 +244,10 @@ def analyser_annonce(a: dict, h: Hypotheses, racine: Path = RACINE) -> dict:
         elim = ev["eliminatoire"]
     elif f.get("type_vente") in ("viager", "nue-propriété", "nue-propriete"):
         elim = f"Vente en {f['type_vente']} : hors stratégie."
+    elif re.search(r"sous offre|sous compromis", str(f.get("description") or ""), re.I):
+        elim = "Annonce « sous offre / sous compromis » : plus disponible."
+    elif re.search(r"bail commercial", str(f.get("description") or ""), re.I) and re.search(r"résidence|ehpad|services|étudiante|seniors", str(f.get("description") or ""), re.I):
+        elim = "Résidence de services en bail commercial : hors stratégie."
     elif f.get("occupe") and not bail_en_cours(f):
         elim = "Bien occupé sans information sur le bail."
     elif dpe == "G":

@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-104
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109113823.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 29 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.249687
+  lon: 3.2870684
+  prix: 72000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 29.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Iad France - Aurélie Durand vous propose : Studio en rez-de-chaussée
+    de 29 m² à Valras-Plage Idéal pour un investissement locatif ou un pied-à-terre.
+    Il se compose d''une loggia de 4 m², d''une pièce de vie de 20 m² avec kitchenette
+    ouverte, formant un espace fonctionnel, et d''une salle d''eau indé'
+hypotheses: {}
+evaluation: {}

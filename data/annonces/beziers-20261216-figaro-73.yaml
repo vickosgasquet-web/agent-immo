@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-73
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110671111.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 25 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.348244
+  lon: 3.221599
+  prix: 79000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 25.0
+  pieces: 1
+  etage: 1
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Studio dans résidence récente à proximité directe des
+    Facs, IUT et Médiathèque. Emplacement idéal dans résidence sécurisée avec extérieur
+    trés agréable et parking privatif en sous-sol Au 1er étage de la résidence équivalent
+    à un rez-de-jardin arrière, un appartement composé d'une entrée, une pièce
+hypotheses: {}
+evaluation: {}

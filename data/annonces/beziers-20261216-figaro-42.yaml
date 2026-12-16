@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-42
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-102486281.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 50 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34408604378005
+  lon: 3.21157594779816
+  prix: 69000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 50.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 533.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé proche des Halles de Béziers, au 3eme et dernier étage d'un immeuble
+    en copropriété, découvrez cet appartement de type T3 de 50 m2. Compose d'une cuisine
+    ouverte sur un séjour de 22 m2, d'une chambre, d'un bureau et d'une salle d'eau.
+    Chaque pièce bénéficie de son propre balcon pour pouvoir pr
+hypotheses: {}
+evaluation: {}

@@ -5,21 +5,22 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/0269ffde-6ab0-48f1-9da5-5479fcd6d99c
+  - https://immobilier.lefigaro.fr/annonces/annonce-108415313.html
 faits:
   titre: Appartement 2 pièces 39 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
-  prix: 75000
+  lat: 43.340521
+  lon: 3.214143
+  prix: 73000.0
   frais_agence_inclus: true
   frais_agence: null
   surface: 39
   pieces: 2
   etage: 1
-  ascenseur: null
+  ascenseur: false
   dpe: C
   ges: A
   chauffage: null
@@ -32,11 +33,14 @@ faits:
   exterieur: terrasse
   parking: null
   date_publication: '2026-12-11'
-  historique_prix: []
+  historique_prix:
+  - date: '2026-12-16'
+    prix: 73000.0
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'Studio/T1 bis de 27,75 m² Carrez au 1er étage Annonce d''origine (bienici) : 10 lots.'
+  description: 'Studio/T1 bis de 27,75 m² Carrez au 1er étage Annonce d''origine (bienici)
+    : 10 lots.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

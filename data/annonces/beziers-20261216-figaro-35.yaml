@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-35
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110000693.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 72 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.35018
+  lon: 3.2189481
+  prix: 69000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 72.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. Iad France - Alessandro Emo vous propose : BÉZIERS -
+    APPARTEMENT T3 À RÉNOVER AVEC COMBLES AMÉNAGEABLES - FORT POTENTIEL * 72 m² habitables
+    + 40 m² de combles * Situé au cOEur de Béziers, rue Franklin, découvrez cet appartement
+    T3 de 72 m², au troisième et dernier étage d''une petite copropriété'
+hypotheses: {}
+evaluation: {}

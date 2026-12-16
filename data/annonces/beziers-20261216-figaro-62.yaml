@@ -1,0 +1,45 @@
+id: beziers-20261216-figaro-62
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109766145.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 29.34 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34486
+  lon: 3.2221172
+  prix: 48674.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 29.34
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 400.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Spécial Investissement locatif par bail commercial. Fiscalité LMNP.
+    « Aucune possibilité d'acquisition en résidence principale ou secondaire » A Beziers,
+    au sein d'une résidence affaire, appartement - studio, meublé, d'une surface de
+    29.34 m² + parking, bénéficiant d'un emplacement privilégié. Ges
+hypotheses: {}
+evaluation:
+  eliminatoire: 'Résidence de services en bail commercial (pas d''usage en résidence)
+    : hors stratégie.'

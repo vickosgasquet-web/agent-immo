@@ -114,6 +114,7 @@ python -m agent exemples      # docs/exemples-calculs.md
 python -m agent fiches-marche # régénère les fiches marché .md + synthese-zones.md depuis les .yaml
 python -m agent run           # analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé + dashboard
 python -m agent rapport       # PDF : méthode + 8 meilleures annonces (docs/rapport-selection-<date>.pdf)
+python -m agent veille-figaro # lit Figaro Immobilier Béziers ≤ 90 k€ (agrégateur) → nouveaux YAML + fusion des doublons
 python -m agent veille-orpi   # lit les annonces Orpi Béziers ≤ 130 k€ (veille web hors Jinka) → nouveaux YAML
 python -m agent opportunites  # docs/opportunites-dvf.md : rues où se vendent les biens qui s'autofinanceraient (DVF)
 python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redirection) → « retirées »
@@ -151,8 +152,9 @@ python -m agent dashboard     # régénère dashboard/index.html (publié : http
     non analysées faute de fiche marché (`SansFicheMarche`, signalé dans le résumé) → fiches à créer
 - [ ] Étape 5 — lot de 10 annonces, calibrage de la grille
 - [ ] Étape 6 — tout le stock + dashboard
-- [~] Étape 7 — automatisation : veille Béziers hebdomadaire programmée le 2026-12-16 (lundi 7 h 43, heure de Paris ;
-  Orpi + recherches web + analyse + mise à jour de la page + commit). Jinka reste manuel via Chrome.
+- [x] Étape 7 — automatisation (2026-12-16) : veille Béziers lundi et jeudi 7 h 43 (Paris) — Figaro Immobilier +
+  Orpi + vérification des annonces retirées + fusion des doublons + analyse + page + commit. Jinka abandonné
+  (facultatif, manuel via Chrome). Leboncoin/SeLoger/PAP/Logic-Immo bloquent les robots : non couverts.
 
 ## Décisions validées
 

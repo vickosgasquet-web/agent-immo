@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/b4e1edb7-5e20-44f9-af71-a98f1de1ab09
+  - https://immobilier.lefigaro.fr/annonces/annonce-104866295.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-111553949.html
 faits:
   titre: Appartement 2 pièces 39 m² - Béziers
   ville: Béziers
@@ -24,7 +26,7 @@ faits:
   ges: C
   chauffage: null
   charges_copro_annuelles: 1850
-  taxe_fonciere: null
+  taxe_fonciere: 909.0
   nb_lots: 140
   etat: null
   travaux_mentionnes: travaux à prévoir (mention de l'annonce d'origine)
@@ -36,8 +38,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'Résidence sécurisée d''une dizaine d''années Annonce d''origine (bienici) : charges annuelles 1
-    850 €, 140 lots.'
+  description: 'Résidence sécurisée d''une dizaine d''années Annonce d''origine (bienici)
+    : charges annuelles 1 850 €, 140 lots.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

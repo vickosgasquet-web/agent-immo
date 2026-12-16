@@ -1,0 +1,44 @@
+id: beziers-20261216-figaro-70
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111947607.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 51.86 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.338442
+  lon: 3.217536
+  prix: 55000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 51.86
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. ***SOUS OFFRE D'ACHAT*** Elodie Tastavy 3G Immobilier
+    Appartement T3 d'environ 51 m² habitable avec cour commune partagé à 2 lots et
+    deux greniers situé au 1er étage d'une résidence datant des années 80 La résidence
+    A été en partie rénovée(peintures portes) Extérieurs & cadre de vie Au to
+hypotheses: {}
+evaluation:
+  eliminatoire: 'Annonce indiquée « sous offre d''achat » : plus disponible.'

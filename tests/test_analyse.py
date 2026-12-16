@@ -136,3 +136,9 @@ def test_projet_renovation_et_alerte_qpv_centre():
     r = analyser_annonce(annonce(prix=40_000, description="Projet de rénovation"), H)
     assert r["travaux"]["probable"] == 400 * 45
     assert any("QPV « Centre Ville »" in x for x in r["note"].alertes)  # Béziers, coordonnées du centre
+
+
+def test_sous_offre_et_residence_services_eliminees():
+    assert "sous offre" in analyser_annonce(annonce(description="Bel appartement ***SOUS OFFRE D'ACHAT***"), H)["note"].raison.lower()
+    r = analyser_annonce(annonce(description="Investissement par bail commercial en résidence étudiante"), H)
+    assert "bail commercial" in r["note"].raison

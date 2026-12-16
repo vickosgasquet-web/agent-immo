@@ -4,6 +4,7 @@ Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
   rapport    docs/rapport-selection-<date>.pdf (méthode + meilleures annonces ; nécessite node + playwright)
+  veille-figaro  lit les annonces Figaro Immobilier Béziers (≤ 90 k€, agrégateur d'agences) → nouveaux YAML
   veille-orpi  lit les annonces Orpi Béziers (≤ 130 k€) et crée les YAML des nouvelles
   verifier-liens  teste les URL Orpi/agences : annonce disparue → « retirée »
   retraits   <fichier> : marque retirées les annonces Jinka absentes de la liste active
@@ -79,10 +80,19 @@ def main(argv: list[str]) -> int:
         subprocess.run(["node", str(RACINE / "scripts" / "html_vers_pdf.js"), str(h), str(pdf)], check=True)
         print(f"Rapport : {pdf.relative_to(RACINE)}")
         return 0
+    if cmd == "veille-figaro":
+        from agent.veille.figaro import importer as imp_fig
+        from agent.doublons import fusionner
+        ids = imp_fig(RACINE)
+        fus = fusionner("-figaro-")
+        print(f"{len(ids)} annonces Figaro Immobilier lues, {len(fus)} doublons fusionnés, {len(ids) - len(fus)} nouvelles")
+        return 0
     if cmd == "veille-orpi":
         from agent.veille.orpi import importer
+        from agent.doublons import fusionner
         ids = importer(RACINE)
-        print(f"{len(ids)} nouvelles annonces Orpi importées : " + ", ".join(ids))
+        fus = fusionner("-orpi-")
+        print(f"{len(ids)} annonces Orpi lues, {len(fus)} doublons fusionnés, {len(ids) - len(fus)} nouvelles")
         return 0
     if cmd == "verifier-liens":
         from agent.veille.liens import verifier

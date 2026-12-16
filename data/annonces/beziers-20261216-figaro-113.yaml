@@ -1,0 +1,44 @@
+id: beziers-20261216-figaro-113
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-105982629.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 18.35 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79950.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 18.35
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 510.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. 1000% IMMOBILIER vous propose en EXCLUSIVITÉ : un studio
+    LUMINEUX en très bon état au premier étage avec ascenseur. Entrée, WC séparé,
+    salle de bains et séjour/cuisine donnant sur le balcon. Double vitrage, volet
+    roulant électrique, ballon d''eau chaude extra plat, vendu entièrement meublé
+    et équipé,'
+hypotheses: {}
+evaluation: {}

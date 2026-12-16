@@ -3,15 +3,16 @@ source:
   url: https://www.jinka.fr/ad/62336188-16c5-47cf-a5eb-886a4971dd55
   site: jinka
   date_vue: '2026-12-14'
-  autres_urls: []
+  autres_urls:
+  - https://immobilier.lefigaro.fr/annonces/annonce-111762983.html
 faits:
   titre: Appartement 2 pièces 44 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.34825299095543
+  lon: 3.215182944837526
   prix: 75000
   frais_agence_inclus: true
   frais_agence: null

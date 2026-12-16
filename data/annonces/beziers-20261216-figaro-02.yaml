@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-02
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111038839.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 59 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.339928
+  lon: 3.2192497
+  prix: 86400.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 59.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Exclusivité. Appartement de Type T3 de m² situé au 3ème et dernier
+    étage. Séjour avec coin cuisine semi-équipée, 2 chambres, salle de bains, WC indépendant
+    et dégagement. Actuellement loué par bail nu en date du 29/04/2015 à 464 € hors
+    charges. Locataires stable, trés bonne tenue du logement.
+hypotheses: {}
+evaluation: {}

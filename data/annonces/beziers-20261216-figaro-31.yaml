@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-31
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110844321.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 45 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.337395
+  lon: 3.224053
+  prix: 88000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 45.0
+  pieces: 2
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Votre agence 123webimmo vous présente : À vendre ? T2 de 44 m² avec
+    terrasse et garage à Béziers (Hérault) Situé avenue du Président Wilson, à deux
+    pas des commerces et du centre-ville, cet appartement au 3? étage avec ascenseur
+    bénéficie d''un emplacement privilégié, côté calme de la résidence. V'
+hypotheses: {}
+evaluation: {}

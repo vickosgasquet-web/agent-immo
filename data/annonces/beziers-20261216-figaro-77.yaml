@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-77
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-94826165.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 45 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 75000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 45.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 823.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé à 2 mn des Allées Paul Riquet et 50 m du palais des congrès,
+    découvrez cet appartement de type 3 de 45 m2 entièrement rénové. Ce bien est en
+    rdc d'un immeuble de 3 lots, petite copropriété en syndic bénévole. Composé d'une
+    cuisine équipée ouverte sur le séjour, une chambre, un bureau et une
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,44 @@
+id: beziers-20261216-figaro-07
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111800645.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 24 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.3325
+  lon: 3.2506788
+  prix: 85000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 24.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Situé à Béziers, ce studio de 24 m2 en rez-de-chaussée
+    se trouve au sein d'une résidence sécurisée construite en 2015. Entièrement rénové,
+    il offre un cadre de vie contemporain et fonctionnel, idéal pour une personne
+    seule, un pied-à-terre ou un premier investissement. La pièce principale profite
+    d'
+hypotheses: {}
+evaluation: {}

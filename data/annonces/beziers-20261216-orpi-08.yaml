@@ -3,15 +3,16 @@ source:
   url: https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-93baf5b3-959f-4cbe-aaed-675249e1bb25/
   site: orpi (veille web)
   date_vue: '2026-12-16'
-  autres_urls: []
+  autres_urls:
+  - https://immobilier.lefigaro.fr/annonces/annonce-89856645.html
 faits:
   titre: Appartement 2 pièces 48.83 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.34167
+  lon: 3.238251
   prix: 78500.0
   frais_agence_inclus: true
   frais_agence: null
@@ -19,11 +20,11 @@ faits:
   pieces: 2
   etage: 2
   ascenseur: null
-  dpe: null
+  dpe: C
   ges: null
   chauffage: individuel électrique
   charges_copro_annuelles: null
-  taxe_fonciere: null
+  taxe_fonciere: 1046.0
   nb_lots: null
   etat: null
   travaux_mentionnes: null

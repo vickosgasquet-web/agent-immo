@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-65
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110552521.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 39.11 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.343259957363465
+  lon: 3.2128519697519136
+  prix: 57000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 39.11
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 734.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Au premier étage d’un immeuble ancien, à deux pas de la
+    Mairie de Béziers, cet appartement 2 pièces de 39 m² bénéficie d’un emplacement
+    idéal en plein cœur de ville. Il se compose d’un séjour avec cuisine équipée et
+    d’une chambre, complétés par une salle de bain avec WC. Quelques travaux de rafraî
+hypotheses: {}
+evaluation: {}

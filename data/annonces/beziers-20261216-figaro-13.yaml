@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-13
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110001283.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 42.5 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.341053
+  lon: 3.212244
+  prix: 79000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 42.5
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 700.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '? NOUVEAUTÉ À BÉZIERS | T2 REFAIT À NEUF L''hyper-centre, les Halles,
+    la place du Forum... tout à portée de main ! Un appartement refait à neuf, sans
+    travaux à prévoir, avec un DPE C et une copropriété bien entretenue dont le ravalement
+    de façade est déjà voté et financé. Que ce soit pour y vivre,'
+hypotheses: {}
+evaluation: {}

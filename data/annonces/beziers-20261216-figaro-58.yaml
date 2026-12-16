@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-58
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111143141.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 18.63 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 18.63
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: DÃ©couvrez ce studio de 18,63 mÂ², situÃ© dans une belle copropriÃ©tÃ©
+    sÃ©curisÃ©e avec digicode Ã BÃ©ziers, dans un environnement verdoyant. Profitez
+    d'une terrasse d'agrÃ©ment parfaite pour vos moments de dÃ©tente. Le studio comprend
+    une entrÃ©e de 4,14 mÂ², un sÃ©jour avec kitchenette de 11 mÂ²
+hypotheses: {}
+evaluation: {}

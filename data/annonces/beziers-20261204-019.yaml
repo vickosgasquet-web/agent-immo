@@ -5,15 +5,16 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/09f52257-3751-45fd-a5bf-8f3d6ea61f01
+  - https://immobilier.lefigaro.fr/annonces/annonce-106892811.html
 faits:
   titre: Appartement 2 pièces 55 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: Résidence Le Bel'Air
   adresse_approx: null
-  lat: null
-  lon: null
-  prix: 89900
+  lat: 43.351624
+  lon: 3.229127
+  prix: 89000.0
   frais_agence_inclus: true
   frais_agence: null
   surface: 55
@@ -32,12 +33,15 @@ faits:
   exterieur: null
   parking: null
   date_publication: '2026-12-03'
-  historique_prix: []
+  historique_prix:
+  - date: '2026-12-16'
+    prix: 89000.0
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T2 de 55 m² rénové (ancien T3 transformé) au 3e étage de la résidence Le Bel''Air. Annonce d''origine
-    (latoile) : taxe foncière 1 242 €/an ; « Charges 50 € » sans périodicité précisée.'
+  description: 'T2 de 55 m² rénové (ancien T3 transformé) au 3e étage de la résidence
+    Le Bel''Air. Annonce d''origine (latoile) : taxe foncière 1 242 €/an ; « Charges
+    50 € » sans périodicité précisée.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/7c96c000-17cd-4210-82d0-e0e9dc5d9c1e
+  - https://immobilier.lefigaro.fr/annonces/annonce-109444091.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-109444097.html
 faits:
   titre: Appartement 2 pièces 33 m² - Béziers
   ville: Béziers
@@ -36,9 +38,10 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T2 à l''angle d''un immeuble de caractère, lumineux, cœur de ville, rafraîchissement à prévoir.
-    Annonce d''origine (paruvendu) : taxe foncière 696 € ; copropriété de 7 lots issue d''une division, autres lots
-    en vente dans l''immeuble ; chauffage électrique individuel.'
+  description: 'T2 à l''angle d''un immeuble de caractère, lumineux, cœur de ville,
+    rafraîchissement à prévoir. Annonce d''origine (paruvendu) : taxe foncière 696
+    € ; copropriété de 7 lots issue d''une division, autres lots en vente dans l''immeuble
+    ; chauffage électrique individuel.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-101
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109123731.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 22 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 22.0
+  pieces: 1
+  etage: 3
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Dans le secteur de Saint-Martin au Cap d'Agde, à proximité des commerces
+    et des commodités accessibles à pied en quelques minutes, découvrez ce studio
+    de 22,37 m² situé au 3e étage d'une résidence sécurisée. L'appartement se compose
+    d'une entrée d'environ 5 m² offrant la possibilité d'aménager faci
+hypotheses: {}
+evaluation: {}

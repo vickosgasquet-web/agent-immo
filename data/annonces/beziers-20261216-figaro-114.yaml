@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-114
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107916907.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 27.83 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 27.83
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: B
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 646.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Studio climatisé de qualité, idéalement situé au 1er étage d'une résidence
+    sécurisée avec ascenseur. Profitez d'une vue imprenable sur le port et les bateaux
+    depuis la pièce de vie lumineuse, qui s'ouvre sur une agréable terrasse exposée
+    plein sud. Il comprend une kitchenette équipée, une salle de b
+hypotheses: {}
+evaluation: {}

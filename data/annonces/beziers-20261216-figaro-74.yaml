@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-74
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107007331.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 20.12 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 36000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.12
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 220.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. BEZIERS 34500 En exclusivité, proche de la faculté, studio
+    meublé d''environ 20m² Il se compose ainsi: Une entrée avec kitchenette, une pièce
+    principale, une salle d''eau avec WC et douche. L''appartement est situé dans
+    une résidence hôtel, il est entièrement géré par Zenitude sous un bail commercial.'
+hypotheses: {}
+evaluation: {}

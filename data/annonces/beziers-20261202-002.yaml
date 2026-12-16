@@ -5,26 +5,29 @@ source:
   date_vue: '2026-12-02'
   autres_urls:
   - https://www.jinka.fr/ad/003d3602-3aeb-4f99-a70f-13df654d8cb4
+  - https://immobilier.lefigaro.fr/annonces/annonce-111197531.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-103441875.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-111197419.html
 faits:
   titre: Appartement 2 pièces 45 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.341053
+  lon: 3.212244
   prix: 84900
   frais_agence_inclus: true
   frais_agence: null
   surface: 45
   pieces: 2
-  etage: null
-  ascenseur: null
+  etage: 2
+  ascenseur: true
   dpe: C
   ges: B
   chauffage: null
   charges_copro_annuelles: 1200
-  taxe_fonciere: null
+  taxe_fonciere: 750.0
   nb_lots: 42
   etat: sans travaux, comme neuf (annonce)
   travaux_mentionnes: null
@@ -36,8 +39,9 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: T2 meublé en résidence sécurisée, chambre avec dressing, annoncé sans travaux, comme neuf.
-    Charges annuelles 1 200 €, copropriété de 42 lots. Honoraires à la charge du vendeur.
+  description: T2 meublé en résidence sécurisée, chambre avec dressing, annoncé sans
+    travaux, comme neuf. Charges annuelles 1 200 €, copropriété de 42 lots. Honoraires
+    à la charge du vendeur.
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

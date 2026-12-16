@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-108
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108348511.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 26 m² - Pezenas
+  ville: Pezenas
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.460313
+  lon: 3.421942
+  prix: 69000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 26.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: F
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: À seulement 50 mètres du Cours Jean Jaurès, laissez-vous séduire par
+    ce duplex plein de charme situé aux 4è et 5è étages, baigné de lumière et bénéficiant
+    d'une vue dégagée grace à ses trois expositions, sans vis-à-vis. Avec ses 26 m²
+    habitables, ce bien atypique offre une atmosphère unique, idéale
+hypotheses: {}
+evaluation: {}

@@ -1,13 +1,13 @@
 # Appartement 2 pièces 48.83 m² - Béziers — Béziers
 
-> **Poubelle** · Note **29/100** · Cash-flow après impôt **-178 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **37/100** · Cash-flow après impôt **-197 €/mois** (LMNP réel) · Analyse du 2026-12-16
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-93baf5b3-959f-4cbe-aaed-675249e1bb25/ · id `beziers-20261216-orpi-08`
 
 ## Résumé
 
-1. 2 pièce(s), 48.83 m², 78 500 € (1 608 €/m²), DPE inconnu, quartier inconnu.
-2. Loyer retenu 550 €/mois → rendement brut 8,40 %, cash-flow -178 €/mois après impôt.
-3. Verdict : **Poubelle** — Cash-flow -178 €/mois après impôt (< −50 €/mois).
+1. 2 pièce(s), 48.83 m², 78 500 € (1 608 €/m²), DPE C, quartier inconnu.
+2. Loyer retenu 550 €/mois → rendement brut 8,40 %, cash-flow -197 €/mois après impôt.
+3. Verdict : **Poubelle** — Cash-flow -197 €/mois après impôt (< −50 €/mois).
 
 ## Note détaillée
 
@@ -15,14 +15,14 @@
 |---|---:|
 | Cash-flow | 0.0 |
 | Stress | 0.0 |
-| Prix vs DVF | 12.8 |
+| Prix vs DVF | 15.0 |
 | Demande locative | 6.0 |
-| DPE et travaux | 0.0 |
+| DPE et travaux | 6.0 |
 | Dynamique ville | 6.0 |
 | Copropriété | 0.0 |
 | Liquidité | 4.0 |
 | Pénalités | 0.0 |
-| **Total** | **28.8 / 100** |
+| **Total** | **37.0 / 100** |
 
 ## Faits (annonce et sources)
 
@@ -31,8 +31,8 @@
 - code_insee : 34032
 - quartier : **inconnu**
 - adresse_approx : **inconnu**
-- lat : **inconnu**
-- lon : **inconnu**
+- lat : 43.34167
+- lon : 3.238251
 - prix : 78500.0
 - frais_agence_inclus : True
 - frais_agence : **inconnu**
@@ -40,11 +40,11 @@
 - pieces : 2
 - etage : 2
 - ascenseur : **inconnu**
-- dpe : **inconnu**
+- dpe : C
 - ges : **inconnu**
 - chauffage : individuel électrique
 - charges_copro_annuelles : **inconnu**
-- taxe_fonciere : **inconnu**
+- taxe_fonciere : 1046.0
 - nb_lots : **inconnu**
 - etat : **inconnu**
 - travaux_mentionnes : **inconnu**
@@ -59,13 +59,13 @@
 
 > Entièrement rénové - Patio privatif - Au calme. Vivre en hypercentre tout en ayant son petit coin à soi, au calme… c’est justement ce que propose cet appartement. En exclusivité dans votre agence ORPI Eos, découvrez ce bel appartement entièrement rénové, installé en étage élevé d’un immeuble ancien au cœur de Béziers. À l’intérieur, la rénovation contemporaine a permis de créer un lieu simple, chaleureux et agréable à vivre. La pièce principale réunit le séjour et la cuisine ouverte dans un espace convivial et lumineux, où l’on s’imagine facilement recevoir quelques amis ou simplement profiter de son quotidien. La chambre dispose de rangements et s’accompagne d’une salle d’eau moderne avec WC. Mais l’appartement réserve aussi deux belles surprises. D’abord, un espace bureau indépendant : suffisamment à l’écart pour télétravailler confortablement, mais qui pourra également devenir une pet
 
-- Référence DVF : T2 commune, ventes 2024–2025 (adresse inconnue) — médiane 1 884 €/m² (547 ventes) ; écart (prix + travaux)/m² : -11,40 %.
+- Référence DVF : T2 à moins de 1000 m, ventes 2023+ — médiane 2 098 €/m² (60 ventes) ; écart (prix + travaux)/m² : -20,44 %.
 
 ## Hypothèses
 
 - Loyer meublé HC : bas 513 € / central 586 € / haut 659 € → **retenu 550 €** (hypothèse fiche marché Béziers (T2, €/m² × 48.83 m² pondérés), confiance faible).
 - Travaux : bas 0 € / **probable 3 000 €** / haut 8 000 € — confiance faible (estimation par défaut : photos/descriptif non encore analysés).
-- Copro retenue : 1 465 €/an (**hypothèse 30 €/m²**) ; taxe foncière retenue : 824 €/an (**hypothèse 1,5 mois de loyer**).
+- Copro retenue : 1 465 €/an (**hypothèse 30 €/m²**) ; taxe foncière retenue : 1 046 €/an.
 
 ## Analyse financière
 
@@ -98,32 +98,32 @@
 |---|---:|---:|
 | Copro non récupérable | 879 € | 879 € |
 | Copro récupérable payée pendant la vacance | 49 € | 49 € |
-| Taxe foncière | 824 € | 824 € |
+| Taxe foncière | 1 046 € | 1 046 € |
 | Assurance PNO | 144 € | 144 € |
 | Entretien (5 % loyers encaissés) | 302 € | 302 € |
 | CFE | 300 € | 300 € |
 | Expert-comptable (réel) | 0 € | 400 € |
-| **Total charges** | **2 498 €** | **2 898 €** |
+| **Total charges** | **2 720 €** | **3 120 €** |
 | Crédit + assurance (an) | 5 285 € | 5 285 € |
-| **Cash-flow avant impôt /mois** | **-144,89 €** | **-178,23 €** |
+| **Cash-flow avant impôt /mois** | **-163,37 €** | **-196,70 €** |
 | Impôt + PS année 1 | 974 € | 0 € |
 | Impôt + PS moyen (10 ans) | 974 € | 0 € |
-| **Cash-flow après impôt /mois** | **-226,07 €** | **-178,23 €** |
-| Rendement net (avant impôt / coût total) | 3,70 % | 3,29 % |
-| Rendement net-net | 2,69 % | 3,29 % |
+| **Cash-flow après impôt /mois** | **-244,54 €** | **-196,70 €** |
+| Rendement net (avant impôt / coût total) | 3,47 % | 3,05 % |
+| Rendement net-net | 2,45 % | 3,05 % |
 
-Meilleur régime : **LMNP réel** → cash-flow après impôt **-178,23 €/mois**.
+Meilleur régime : **LMNP réel** → cash-flow après impôt **-196,70 €/mois**.
 
-**Prix d'achat maximal pour un cash-flow ≥ 0** (tout le reste inchangé) : **46 325 €** (-40,99 % vs prix affiché) — rendement brut correspondant 14,23 %.
+**Prix d'achat maximal pour un cash-flow ≥ 0** (tout le reste inchangé) : **42 985 €** (-45,24 % vs prix affiché) — rendement brut correspondant 15,34 %.
 
 #### Tests de résistance (chacun seul, meilleur régime, après impôt)
 
 | Test | Cash-flow /mois | Tient (≥ 0) ? |
 |---|---:|:---:|
-| Taux +1 pt | -223,65 € | ❌ |
-| Loyer -10 % | -226,08 € | ❌ |
-| Vacance 2 mois/an | -225,80 € | ❌ |
-| Travaux niveau haut | -205,92 € | ❌ |
+| Taux +1 pt | -242,13 € | ❌ |
+| Loyer -10 % | -244,56 € | ❌ |
+| Vacance 2 mois/an | -244,28 € | ❌ |
+| Travaux niveau haut | -224,40 € | ❌ |
 
 #### Impact sur la capacité d'emprunt
 
@@ -139,9 +139,7 @@ Meilleur régime : **LMNP réel** → cash-flow après impôt **-178,23 €/mois
 - ⚠️ Demande quartier non évaluée : 1/5 par défaut.
 
 ## Questions à poser à l'agence / au vendeur
-- **Taxe foncière inconnue** : montant du dernier avis.
 - **Charges de copro inconnues** : montant annuel exact.
-- **DPE manquant** : classe énergie et GES, date du diagnostic.
 - Procès-verbaux des 3 dernières assemblées générales (travaux votés ou envisagés, impayés, procédures).
 - Montant réel des charges de copropriété (appel de fonds annuel) et part récupérable.
 - Montant de la dernière taxe foncière.
@@ -161,6 +159,6 @@ Meilleur régime : **LMNP réel** → cash-flow après impôt **-178,23 €/mois
 
 ## Prix d'offre
 - Prix affiché : 78 500 € (1 608 €/m²).
-- Référence DVF (T2 commune, ventes 2024–2025 (adresse inconnue), 547 ventes) : médiane 1 884 €/m², 1er quartile 1 364 €/m² → valeur médiane du bien ≈ 91 982 €.
-- Prix maximal pour un cash-flow ≥ 0 : **46 325 €** (-40,99 % vs affiché).
-- Écart de 40,99 % : une offre à 46 325 € n'est crédible que si le vendeur est pressé (succession, bien qui traîne, travaux lourds à négocier).
+- Référence DVF (T2 à moins de 1000 m, ventes 2023+, 60 ventes) : médiane 2 098 €/m², 1er quartile 1 856 €/m² → valeur médiane du bien ≈ 102 436 €.
+- Prix maximal pour un cash-flow ≥ 0 : **42 985 €** (-45,24 % vs affiché).
+- Écart de 45,24 % : une offre à 42 985 € n'est crédible que si le vendeur est pressé (succession, bien qui traîne, travaux lourds à négocier).

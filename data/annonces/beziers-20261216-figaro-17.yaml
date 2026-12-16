@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-17
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111374183.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 30.1 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 69000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30.1
+  pieces: 2
+  etage: null
+  ascenseur: true
+  dpe: B
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 854.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. BÃ©ziers - Quartier Champs de Mars/ClÃ©menceau - Appartement
+    T2 avec terrasse situÃ© au 3Ãšme Ã©tage avec ascenseur et emplacement de parking
+    en rÃ©sidence services sÃ©niors. Proche du centre-ville, Ã 10 min Ã pied des AllÃ©es
+    Paul Riquet, avec les commerces de proximitÃ© (boulangerie, supermarch
+hypotheses: {}
+evaluation: {}

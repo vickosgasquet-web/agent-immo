@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-59
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111064413.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 26 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 51072.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 26.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Fiche N°Id-EXP183838 : A VENDRE APPARTEMENT T1 bis BEZIERS A VENDRE
+    APPARTEMENT T1 bis Situé au 3ème et dernier étage d''un immeuble composé de 4
+    logements. Cet appartement mansardé offre un cadre de vie paisible et lumineux.
+    A proximité du centre ville de Béziers et de toutes commodités. Il se compo'
+hypotheses: {}
+evaluation: {}

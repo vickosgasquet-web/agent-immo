@@ -1,0 +1,44 @@
+id: beziers-20261216-figaro-12
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111596313.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 23.47 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 78000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 23.47
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 282.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Exclusivité. Vous souhaitez investir dans l'immobilier et percevoir
+    des revenus locatifs dès votre acquisition ? Situé à Béziers, dans le secteur
+    du stade de la Méditerranée, découvrez ce charmant studio de 23,47 m², entièrement
+    rénové, meublé et équipé, au sein d'une résidence sécurisée. Actuellement loué,
+    ce
+hypotheses: {}
+evaluation: {}

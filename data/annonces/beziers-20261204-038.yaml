@@ -5,6 +5,7 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/ade4e60c-644a-4253-8e5f-e63a9a4b3bc5
+  - https://immobilier.lefigaro.fr/annonces/annonce-95755135.html
 faits:
   titre: Appartement 2 pièces 42 m² - Béziers
   ville: Béziers
@@ -24,7 +25,7 @@ faits:
   ges: D
   chauffage: null
   charges_copro_annuelles: 513
-  taxe_fonciere: null
+  taxe_fonciere: 883.0
   nb_lots: 20
   etat: null
   travaux_mentionnes: null
@@ -36,8 +37,9 @@ faits:
   type_vente: classique
   occupe: true
   bail_connu: loué 555 €/mois provisions de charges comprises, bail meublé d'un an
-  description: 'T2 meublé d''environ 42 m², loué 555 €/mois charges comprises en bail meublé d''un an. Copropriété
-    20 lots. Annonce d''origine (lesiteimmo) : charges 513 €/an (42 €/mois), 20 lots.'
+  description: 'T2 meublé d''environ 42 m², loué 555 €/mois charges comprises en bail
+    meublé d''un an. Copropriété 20 lots. Annonce d''origine (lesiteimmo) : charges
+    513 €/an (42 €/mois), 20 lots.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

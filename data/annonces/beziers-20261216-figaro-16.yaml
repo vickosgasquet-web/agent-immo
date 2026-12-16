@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-16
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111378885.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 66 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34225
+  lon: 3.2205658
+  prix: 69000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 66.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: F
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Iad France - Rita Paoli vous propose : T3 TRAVERSANT 66 m² / 3EME
+    ET DERNIER ETAGE / BALCON Appartement traversant avec balcon, situé au 3ème et
+    dernier étage d''une petite copropriété, à deux pas des Allées Paul Riquet et
+    de la place Jean Jaurès à Béziers. Dès l''entrée vous trouverez un vaste'
+hypotheses: {}
+evaluation: {}

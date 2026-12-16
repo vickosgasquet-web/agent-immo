@@ -3,15 +3,17 @@ source:
   url: https://www.orpi.com/annonce-vente-appartement-t3-beziers-34500-0db7e033-34d0-4f1d-8a1e-c83c9426e679/
   site: orpi (veille web)
   date_vue: '2026-12-16'
-  autres_urls: []
+  autres_urls:
+  - https://immobilier.lefigaro.fr/annonces/annonce-111477721.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-85965041.html
 faits:
   titre: Appartement 3 pièces 64.28 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.35043
+  lon: 3.2191956
   prix: 78000.0
   frais_agence_inclus: true
   frais_agence: null
@@ -19,11 +21,11 @@ faits:
   pieces: 3
   etage: 2
   ascenseur: null
-  dpe: null
+  dpe: E
   ges: null
   chauffage: null
   charges_copro_annuelles: null
-  taxe_fonciere: null
+  taxe_fonciere: 1273.0
   nb_lots: 8
   etat: À rafraîchir
   travaux_mentionnes: null

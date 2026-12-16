@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-57
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111142799.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 13.51 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.347819
+  lon: 3.216906
+  prix: 60000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 13.51
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. SpÃ©cial investisseur : BÃ©ziers, Boulevard de Strasbourg
+    - TrÃšs beau studio d''angle de 27mÂ² - lumineux . Au centre de BÃ©ziers vous
+    trouverez ce studio au 4 Ãšme et dernier Ã©tage. Il se compose d''un coin cuisine,
+    salon, salle d''eau avec WC. Stationnement gratuit Ã proximitÃ©. Actuellement'
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-102
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-97649071.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 28.87 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 72000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 28.87
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 450.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: A Valras plage , Résidence à 600 m de la plage et à cinq minutes des
+    commerces , studio au rdc avec kitchenette et salle d'eau conforme aux personnes
+    à mobilité réduite Honoraires à la charge du vendeur. Dans une copropriété de
+    81 lots. Quote-part moyenne du budget prévisionnel 700 €/an. Aucune
+hypotheses: {}
+evaluation: {}

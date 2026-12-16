@@ -5,14 +5,15 @@ source:
   date_vue: '2026-12-04'
   autres_urls:
   - https://www.jinka.fr/ad/54f6a4ab-3f19-425b-bfc2-0c36307251b4
+  - https://immobilier.lefigaro.fr/annonces/annonce-111594391.html
 faits:
   titre: Appartement 2 pièces 44 m² - Béziers
   ville: Béziers
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.34825299095543
+  lon: 3.215182944837526
   prix: 80000
   frais_agence_inclus: true
   frais_agence: null
@@ -36,9 +37,9 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: T2 d'environ 44 m² libre de toute occupation, 3e étage sans ascenseur. L'agence annonce un loyer
-    potentiel de 500 €/mois (rentabilité brute 7,5 %). Copropriété de 5 lots, charges courantes 100 €/an. Honoraires
-    charge vendeur.
+  description: T2 d'environ 44 m² libre de toute occupation, 3e étage sans ascenseur.
+    L'agence annonce un loyer potentiel de 500 €/mois (rentabilité brute 7,5 %). Copropriété
+    de 5 lots, charges courantes 100 €/an. Honoraires charge vendeur.
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

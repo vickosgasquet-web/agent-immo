@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-106
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109098915.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 24 m² - Pezenas
+  ville: Pezenas
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.461475
+  lon: 3.4226627
+  prix: 68000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 24.0
+  pieces: 1
+  etage: 1
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé en cœur de ville historique de PEZENAS, au calme, vous serez
+    séduit par cet appartement de charme situé au premier étage d’un ancien hôtel
+    particulier en excellent état. D’une surface habitable de 24,76 m², cet appartement
+    de type STUDIO se compose d’une entrée, d’une agréable pièce de vie a
+hypotheses: {}
+evaluation: {}

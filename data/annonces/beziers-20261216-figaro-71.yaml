@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-71
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107761345.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 35 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.349495
+  lon: 3.21865
+  prix: 49000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 35.0
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. Iad France - Myriam Hida vous propose : BÉZIERS - APPARTEMENT
+    - T2 de 35 m² avec grenier et 3 balcons Situé à Béziers, au premier étage d''un
+    immeuble de deux niveaux, cet appartement T2 de 35 m² offre un cadre de vie à
+    personnaliser entièrement selon vos goûts, avec des travaux de rénovation à pré'
+hypotheses: {}
+evaluation: {}

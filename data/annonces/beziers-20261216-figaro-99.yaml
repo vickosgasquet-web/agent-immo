@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-99
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108521269.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 46.93 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 86000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 46.93
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Balcon
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: IMMO FUSION vous présente à la vente cet appartement T2 de 46,93 m²,
+    situé à Béziers, au sein d’une résidence sécurisée. Situé au 2ᵉ étage, cet appartement
+    offre un agencement fonctionnel et agréable. Il se compose d’une entrée desservant
+    un séjour avec cuisine ouverte, donnant directement accès
+hypotheses: {}
+evaluation: {}

@@ -35,7 +35,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261202-012"
+    "beziers-20261202-012",
+    "beziers-20261216-figaro-61"
    ],
    "evenements": [
     {
@@ -162,22 +163,18 @@
      "Vendu loué : loyer réel 538 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -156.03,
+    "badges": [],
+    "cashflow": -126.29,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.074,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 538,
     "note": 24.5,
-    "prix_max_cf0": 53830,
-    "raison": "Cash-flow -156 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 59199,
+    "raison": "Cash-flow -126 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0787
    },
    "cle": [
@@ -190,7 +187,8 @@
     "beziers-20261201-053",
     "beziers-20261204-017",
     "beziers-20261204-038",
-    "beziers-20261214-006"
+    "beziers-20261214-006",
+    "beziers-20261216-figaro-13"
    ],
    "evenements": [
     {
@@ -785,7 +783,9 @@
     "beziers-20261201-047",
     "beziers-20261201-051",
     "beziers-20261202-002",
-    "beziers-20261214-044"
+    "beziers-20261214-044",
+    "beziers-20261216-figaro-31",
+    "beziers-20261216-figaro-99"
    ],
    "evenements": [
     {
@@ -833,7 +833,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-078",
-    "beziers-20261204-019"
+    "beziers-20261204-019",
+    "beziers-20261216-figaro-30"
    ],
    "evenements": [
     {
@@ -1129,7 +1130,11 @@
     70
    ],
    "derniere_vue": "2026-12-16",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261216-figaro-78",
+    "beziers-20261216-figaro-79",
+    "beziers-20261216-figaro-80"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -1330,7 +1335,9 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261214-058"
+    "beziers-20261214-058",
+    "beziers-20261216-figaro-50",
+    "beziers-20261216-figaro-81"
    ],
    "evenements": [
     {
@@ -1462,22 +1469,18 @@
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -313.69,
+    "badges": [],
+    "cashflow": -330.86,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 2637,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.149,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 416,
     "note": 23.0,
-    "prix_max_cf0": 32373,
-    "raison": "Cash-flow -314 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 29273,
+    "raison": "Cash-flow -331 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0561
    },
    "cle": [
@@ -1546,7 +1549,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261204-029",
-    "beziers-20261204-037"
+    "beziers-20261204-037",
+    "beziers-20261216-figaro-02"
    ],
    "evenements": [
     {
@@ -2353,7 +2357,8 @@
     "beziers-20261202-002",
     "beziers-20261204-012",
     "beziers-20261214-044",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -2554,7 +2559,8 @@
     "beziers-20261202-002",
     "beziers-20261204-012",
     "beziers-20261214-015",
-    "beziers-20261214-044"
+    "beziers-20261214-044",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -2631,21 +2637,20 @@
     "badges": [
      "info manquante"
     ],
-    "cashflow": -234.6,
+    "cashflow": -229.77,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.062,
+    "ecart_dvf": 0.049,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 461,
-    "note": 24.3,
-    "prix_max_cf0": 36648,
-    "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.07
+    "note": 25.1,
+    "prix_max_cf0": 36520,
+    "raison": "Cash-flow -230 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0709
    },
    "cle": [
     "34032",
@@ -2659,18 +2664,24 @@
     "beziers-20261201-077",
     "beziers-20261204-017",
     "beziers-20261204-038",
-    "beziers-20261216-orpi-02"
+    "beziers-20261216-figaro-13"
    ],
    "evenements": [
     {
      "date": "2026-12-01",
      "prix": 79000,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 79000,
+     "date": "2026-12-16",
+     "prix": 78000.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-01",
-   "prix": 79000,
-   "statut": "vue",
+   "prix": 78000.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4624024"
    ],
@@ -2684,21 +2695,21 @@
     "badges": [
      "info manquante"
     ],
-    "cashflow": -272.83,
+    "cashflow": -260.09,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.08,
+    "ecart_dvf": 0.052,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
     "loyer_retenu": 494,
-    "note": 21.2,
-    "prix_max_cf0": 37950,
-    "raison": "Cash-flow -273 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.068
+    "note": 22.9,
+    "prix_max_cf0": 37947,
+    "raison": "Cash-flow -260 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0698
    },
    "cle": [
     "34032",
@@ -2709,18 +2720,25 @@
    "doublons_possibles": [
     "beziers-20261201-063",
     "beziers-20261202-001",
-    "beziers-20261204-028"
+    "beziers-20261204-028",
+    "beziers-20261216-figaro-06"
    ],
    "evenements": [
     {
      "date": "2026-12-01",
      "prix": 87200,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 87200,
+     "date": "2026-12-16",
+     "prix": 84900.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-01",
-   "prix": 87200,
-   "statut": "vue",
+   "prix": 84900.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.maisonsetappartements.fr/ads/4523699"
    ],
@@ -2731,22 +2749,18 @@
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -290.43,
+    "badges": [],
+    "cashflow": -305.14,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.421,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 349,
     "note": 23.0,
-    "prix_max_cf0": 27568,
-    "raison": "Cash-flow -290 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 24916,
+    "raison": "Cash-flow -305 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0524
    },
    "cle": [
@@ -2756,7 +2770,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261214-040"
+    "beziers-20261214-040",
+    "beziers-20261216-figaro-17"
    ],
    "evenements": [
     {
@@ -2806,7 +2821,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261214-004",
-    "beziers-20261214-023"
+    "beziers-20261214-023",
+    "beziers-20261216-figaro-99"
    ],
    "evenements": [
     {
@@ -2828,22 +2844,18 @@
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -259.82,
+    "badges": [],
+    "cashflow": -283.07,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 826,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.317,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 450,
     "note": 23.0,
-    "prix_max_cf0": 36595,
-    "raison": "Cash-flow -260 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 32401,
+    "raison": "Cash-flow -283 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0647
    },
    "cle": [
@@ -2985,7 +2997,7 @@
     "loyer_retenu": 551,
     "note": 29.6,
     "prix_max_cf0": 47199,
-    "raison": "Cash-flow -259 €/mois après impôt (< −50 €/mois).",
+    "raison": "Annonce « sous offre / sous compromis » : plus disponible.",
     "rendement_brut": 0.0703
    },
    "cle": [
@@ -3122,20 +3134,20 @@
     "badges": [
      "drapeau rouge"
     ],
-    "cashflow": -198.41,
+    "cashflow": -197.86,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 3110,
     "drapeaux_rouges": [
      "Copropriété avec « procédure en cours » (annonce d'origine) : à identifier avant toute offre."
     ],
-    "ecart_dvf": -0.007,
+    "ecart_dvf": -0.008,
     "infos_manquantes": [],
     "loyer_retenu": 515,
-    "note": 28.4,
-    "prix_max_cf0": 37520,
+    "note": 28.5,
+    "prix_max_cf0": 37522,
     "raison": "Cash-flow -198 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0772
+    "rendement_brut": 0.0773
    },
    "cle": [
     "34032",
@@ -3149,6 +3161,8 @@
     "beziers-20261204-028",
     "beziers-20261204-034",
     "beziers-20261214-014",
+    "beziers-20261216-figaro-107",
+    "beziers-20261216-figaro-42",
     "beziers-20261216-orpi-11"
    ],
    "evenements": [
@@ -3156,11 +3170,17 @@
      "date": "2026-12-01",
      "prix": 80000,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 80000,
+     "date": "2026-12-16",
+     "prix": 79900.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-01",
-   "prix": 80000,
-   "statut": "vue",
+   "prix": 79900.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.citya.com/annonces/vente/appartement/beziers-34500/TAPP196-969151"
    ],
@@ -3587,7 +3607,8 @@
     "beziers-20261202-002",
     "beziers-20261214-019",
     "beziers-20261214-044",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -3610,22 +3631,18 @@
      "Demande quartier non évaluée : 1/5 par défaut.",
      "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -99.61,
+    "badges": [],
+    "cashflow": -116.07,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 192,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.046,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 405,
     "note": 26.2,
-    "prix_max_cf0": 37018,
-    "raison": "Cash-flow -100 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 34045,
+    "raison": "Cash-flow -116 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0884
    },
    "cle": [
@@ -3868,7 +3885,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-017",
-    "beziers-20261204-019"
+    "beziers-20261204-019",
+    "beziers-20261216-figaro-30"
    ],
    "evenements": [
     {
@@ -4013,7 +4031,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261201-082"
+    "beziers-20261201-082",
+    "beziers-20261216-figaro-82"
    ],
    "evenements": [
     {
@@ -4059,7 +4078,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261201-081"
+    "beziers-20261201-081",
+    "beziers-20261216-figaro-82"
    ],
    "evenements": [
     {
@@ -4137,20 +4157,19 @@
     "badges": [
      "info manquante"
     ],
-    "cashflow": -199.9,
+    "cashflow": -225.38,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.105,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 542,
     "note": 33.3,
-    "prix_max_cf0": 42914,
-    "raison": "Cash-flow -200 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 38315,
+    "raison": "Cash-flow -225 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0823
    },
    "cle": [
@@ -4205,6 +4224,7 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
+    "beziers-20261216-figaro-65",
     "beziers-20261216-orpi-04"
    ],
    "evenements": [
@@ -4358,7 +4378,8 @@
     "beziers-20261202-002",
     "beziers-20261214-019",
     "beziers-20261214-044",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -4408,7 +4429,8 @@
    "doublons_possibles": [
     "beziers-20261201-054",
     "beziers-20261201-063",
-    "beziers-20261204-028"
+    "beziers-20261204-028",
+    "beziers-20261216-figaro-06"
    ],
    "evenements": [
     {
@@ -4428,24 +4450,21 @@
   "beziers-20261202-002": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -232.14,
+    "badges": [],
+    "cashflow": -231.39,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 228,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.037,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "ecart_dvf": 0.292,
+    "infos_manquantes": [],
     "loyer_retenu": 506,
-    "note": 25.8,
-    "prix_max_cf0": 42991,
-    "raison": "Cash-flow -232 €/mois après impôt (< −50 €/mois).",
+    "note": 23.0,
+    "prix_max_cf0": 43129,
+    "raison": "Cash-flow -231 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0715
    },
    "cle": [
@@ -4461,7 +4480,8 @@
     "beziers-20261201-072",
     "beziers-20261204-012",
     "beziers-20261214-015",
-    "beziers-20261214-044"
+    "beziers-20261214-044",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -4509,7 +4529,9 @@
     27
    ],
    "derniere_vue": "2026-12-16",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261216-figaro-108"
+   ],
    "evenements": [
     {
      "date": "2026-12-02",
@@ -4724,26 +4746,26 @@
   "beziers-20261202-008": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -200.16,
+    "cashflow": -220.29,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 162,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.134,
+    "ecart_dvf": 0.09,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 608,
-    "note": 35.1,
-    "prix_max_cf0": 49866,
-    "raison": "Cash-flow -200 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0848
+    "note": 22.6,
+    "prix_max_cf0": 45230,
+    "raison": "Cash-flow -220 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0858
    },
    "cle": [
     "34032",
@@ -4752,7 +4774,6 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261201-013",
     "beziers-20261201-015",
     "beziers-20261202-005",
     "beziers-20261204-003",
@@ -4763,11 +4784,17 @@
      "date": "2026-12-02",
      "prix": 86000,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 86000,
+     "date": "2026-12-16",
+     "prix": 85000.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-02",
-   "prix": 86000,
-   "statut": "vue",
+   "prix": 85000.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.bienici.com/annonce/adapt-immo-341742883"
    ],
@@ -4902,7 +4929,6 @@
     "beziers-20261201-042",
     "beziers-20261201-057",
     "beziers-20261214-021",
-    "beziers-20261214-031",
     "beziers-20261214-033",
     "beziers-20261214-034",
     "beziers-20261216-orpi-02"
@@ -4953,7 +4979,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261201-001"
+    "beziers-20261201-001",
+    "beziers-20261216-figaro-61"
    ],
    "evenements": [
     {
@@ -5072,22 +5099,18 @@
      "Demande quartier non évaluée : 1/5 par défaut.",
      "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -108.66,
+    "badges": [],
+    "cashflow": -116.08,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 326,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.029,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 650,
     "note": 28.2,
-    "prix_max_cf0": 65706,
-    "raison": "Cash-flow -109 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 64116,
+    "raison": "Cash-flow -116 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0876
    },
    "cle": [
@@ -5281,7 +5304,7 @@
     "cashflow": -271.31,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 21309,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.2,
     "infos_manquantes": [
@@ -5352,7 +5375,9 @@
     32
    ],
    "derniere_vue": "2026-12-16",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261216-figaro-28"
+   ],
    "evenements": [
     {
      "date": "2026-12-04",
@@ -5524,7 +5549,8 @@
    "analyse": {
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut.",
-     "Charges de copro anormalement basses (2 €/m²/an) : vérifier."
+     "Charges de copro anormalement basses (2 €/m²/an) : vérifier.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -5532,14 +5558,14 @@
     "cashflow": -155.15,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 751,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.001,
+    "ecart_dvf": 0.262,
     "infos_manquantes": [
      "taxe foncière"
     ],
     "loyer_retenu": 495,
-    "note": 27.9,
+    "note": 22.0,
     "prix_max_cf0": 51985,
     "raison": "Cash-flow -155 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0742
@@ -5553,7 +5579,9 @@
    "doublons_possibles": [
     "beziers-20261201-051",
     "beziers-20261202-002",
-    "beziers-20261214-015"
+    "beziers-20261214-015",
+    "beziers-20261216-figaro-31",
+    "beziers-20261216-figaro-82"
    ],
    "evenements": [
     {
@@ -5777,18 +5805,18 @@
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [],
-    "cashflow": -185.7,
+    "cashflow": -180.16,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 1230,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.038,
+    "ecart_dvf": 0.084,
     "infos_manquantes": [],
     "loyer_retenu": 467,
-    "note": 26.7,
-    "prix_max_cf0": 41478,
-    "raison": "Cash-flow -186 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0747
+    "note": 23.9,
+    "prix_max_cf0": 41474,
+    "raison": "Cash-flow -180 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0757
    },
    "cle": [
     "34032",
@@ -5798,18 +5826,25 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-004",
-    "beziers-20261201-053"
+    "beziers-20261201-053",
+    "beziers-20261216-figaro-13"
    ],
    "evenements": [
     {
      "date": "2026-12-04",
      "prix": 75000,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 75000,
+     "date": "2026-12-16",
+     "prix": 74000.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-04",
-   "prix": 75000,
-   "statut": "vue",
+   "prix": 74000.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.laborieimmobilier.com/vente/9-beziers/appartement/t2/15328-vend-bel-appartement-t2-de-41-54m2-a-beziers/"
    ],
@@ -5870,22 +5905,23 @@
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
+     "prix bas",
      "info manquante"
     ],
-    "cashflow": -250.26,
+    "cashflow": -245.27,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 1604,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.103,
+    "ecart_dvf": -0.164,
     "infos_manquantes": [
      "charges de copropriété"
     ],
     "loyer_retenu": 590,
-    "note": 32.2,
-    "prix_max_cf0": 44723,
-    "raison": "Cash-flow -250 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0788
+    "note": 35.0,
+    "prix_max_cf0": 44721,
+    "raison": "Cash-flow -245 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0796
    },
    "cle": [
     "34032",
@@ -5895,18 +5931,25 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-017",
-    "beziers-20261201-078"
+    "beziers-20261201-078",
+    "beziers-20261216-figaro-30"
    ],
    "evenements": [
     {
      "date": "2026-12-04",
      "prix": 89900,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 89900,
+     "date": "2026-12-16",
+     "prix": 89000.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-04",
-   "prix": 89900,
-   "statut": "vue",
+   "prix": 89000.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.latoile.immo/vente/1-beziers/appartement/3073-appartement-t2-de-55-m-renove"
    ],
@@ -5992,7 +6035,9 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
+    "beziers-20261214-031",
     "beziers-20261214-056",
+    "beziers-20261216-figaro-65",
     "beziers-20261216-orpi-01"
    ],
    "evenements": [
@@ -6041,7 +6086,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261204-024"
+    "beziers-20261204-024",
+    "beziers-20261216-figaro-17"
    ],
    "evenements": [
     {
@@ -6144,7 +6190,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261204-022",
-    "beziers-20261214-040"
+    "beziers-20261214-040",
+    "beziers-20261216-figaro-17"
    ],
    "evenements": [
     {
@@ -6192,7 +6239,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261201-079"
+    "beziers-20261201-079",
+    "beziers-20261216-figaro-76"
    ],
    "evenements": [
     {
@@ -6345,7 +6393,8 @@
     "beziers-20261201-054",
     "beziers-20261201-063",
     "beziers-20261202-001",
-    "beziers-20261204-034"
+    "beziers-20261204-034",
+    "beziers-20261216-figaro-06"
    ],
    "evenements": [
     {
@@ -6613,22 +6662,18 @@
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -125.88,
+    "badges": [],
+    "cashflow": -148.38,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 913,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.05,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 494,
     "note": 32.0,
-    "prix_max_cf0": 47275,
-    "raison": "Cash-flow -126 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 43215,
+    "raison": "Cash-flow -148 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0847
    },
    "cle": [
@@ -6639,7 +6684,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-063",
-    "beziers-20261204-028"
+    "beziers-20261204-028",
+    "beziers-20261216-figaro-06"
    ],
    "evenements": [
     {
@@ -6791,7 +6837,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-031",
-    "beziers-20261204-029"
+    "beziers-20261204-029",
+    "beziers-20261216-figaro-02"
    ],
    "evenements": [
     {
@@ -6814,22 +6861,18 @@
      "Vendu loué : loyer réel 538 € HC (meublé) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -194.81,
+    "badges": [],
+    "cashflow": -201.15,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.163,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 538,
     "note": 22.0,
-    "prix_max_cf0": 53830,
-    "raison": "Cash-flow -195 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 52686,
+    "raison": "Cash-flow -201 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0725
    },
    "cle": [
@@ -6843,7 +6886,8 @@
     "beziers-20261201-053",
     "beziers-20261201-070",
     "beziers-20261214-006",
-    "beziers-20261214-019"
+    "beziers-20261214-019",
+    "beziers-20261216-figaro-13"
    ],
    "evenements": [
     {
@@ -7037,7 +7081,9 @@
     46
    ],
    "derniere_vue": "2026-12-16",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261216-figaro-82"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -7108,21 +7154,20 @@
     "badges": [
      "info manquante"
     ],
-    "cashflow": -303.85,
+    "cashflow": -321.92,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 2662,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.036,
+    "ecart_dvf": 0.019,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 461,
-    "note": 25.8,
-    "prix_max_cf0": 36650,
-    "raison": "Cash-flow -304 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0605
+    "note": 26.8,
+    "prix_max_cf0": 31887,
+    "raison": "Cash-flow -322 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0615
    },
    "cle": [
     "34032",
@@ -7136,6 +7181,7 @@
     "beziers-20261201-057",
     "beziers-20261204-038",
     "beziers-20261214-021",
+    "beziers-20261216-figaro-13",
     "beziers-20261216-orpi-02"
    ],
    "evenements": [
@@ -7143,11 +7189,17 @@
      "date": "2026-12-14",
      "prix": 91500,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 91500,
+     "date": "2026-12-16",
+     "prix": 90000.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-14",
-   "prix": 91500,
-   "statut": "vue",
+   "prix": 90000.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.bienici.com/annonce/adapt-immo-340127913"
    ],
@@ -7514,20 +7566,19 @@
     "badges": [
      "info manquante"
     ],
-    "cashflow": -227.33,
+    "cashflow": -258.54,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 650,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.069,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 475,
-    "note": 21.9,
-    "prix_max_cf0": 35957,
-    "raison": "Cash-flow -227 €/mois après impôt (< −50 €/mois).",
+    "note": 22.9,
+    "prix_max_cf0": 30326,
+    "raison": "Cash-flow -259 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.074
    },
    "cle": [
@@ -7538,6 +7589,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-063",
+    "beziers-20261216-figaro-107",
+    "beziers-20261216-figaro-42",
     "beziers-20261216-orpi-11"
    ],
    "evenements": [
@@ -7558,7 +7611,8 @@
   "beziers-20261214-015": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -7566,15 +7620,15 @@
     "cashflow": -191.84,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 751,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.059,
+    "ecart_dvf": 0.186,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
     "loyer_retenu": 495,
-    "note": 30.5,
+    "note": 21.0,
     "prix_max_cf0": 40367,
     "raison": "Cash-flow -192 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0792
@@ -7590,7 +7644,8 @@
     "beziers-20261201-081",
     "beziers-20261201-082",
     "beziers-20261202-002",
-    "beziers-20261204-012"
+    "beziers-20261204-012",
+    "beziers-20261216-figaro-82"
    ],
    "evenements": [
     {
@@ -7689,7 +7744,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261214-024"
+    "beziers-20261214-024",
+    "beziers-20261216-figaro-32"
    ],
    "evenements": [
     {
@@ -8000,6 +8056,7 @@
     "beziers-20261201-083",
     "beziers-20261214-007",
     "beziers-20261214-050",
+    "beziers-20261216-figaro-99",
     "beziers-20261216-orpi-08"
    ],
    "evenements": [
@@ -8048,7 +8105,8 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261214-017"
+    "beziers-20261214-017",
+    "beziers-20261216-figaro-32"
    ],
    "evenements": [
     {
@@ -8096,7 +8154,9 @@
    ],
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
-    "beziers-20261202-006"
+    "beziers-20261202-006",
+    "beziers-20261216-figaro-50",
+    "beziers-20261216-figaro-81"
    ],
    "evenements": [
     {
@@ -8221,20 +8281,19 @@
      "prix bas",
      "info manquante"
     ],
-    "cashflow": -121.67,
+    "cashflow": -150.62,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [],
     "ecart_dvf": -0.396,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 385,
     "note": 36.0,
-    "prix_max_cf0": 28916,
-    "raison": "Cash-flow -122 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 23564,
+    "raison": "Cash-flow -151 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.084
    },
    "cle": [
@@ -8354,26 +8413,27 @@
   "beziers-20261214-031": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
     ],
-    "cashflow": -225.69,
+    "cashflow": -214.61,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 129,
     "drapeaux_rouges": [],
-    "ecart_dvf": 0.101,
+    "ecart_dvf": 0.344,
     "infos_manquantes": [
      "charges de copropriété",
      "taxe foncière"
     ],
     "loyer_retenu": 439,
     "note": 22.0,
-    "prix_max_cf0": 34260,
-    "raison": "Cash-flow -226 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0702
+    "prix_max_cf0": 34258,
+    "raison": "Cash-flow -215 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0722
    },
    "cle": [
     "34032",
@@ -8394,11 +8454,17 @@
      "date": "2026-12-14",
      "prix": 75000,
      "statut": "nouvelle"
+    },
+    {
+     "ancien_prix": 75000,
+     "date": "2026-12-16",
+     "prix": 73000.0,
+     "statut": "baisse de prix"
     }
    ],
    "premiere_vue": "2026-12-14",
-   "prix": 75000,
-   "statut": "vue",
+   "prix": 73000.0,
+   "statut": "baisse de prix",
    "urls": [
     "https://www.bienici.com/annonce/hektor-agence270-16653"
    ],
@@ -8507,22 +8573,18 @@
     "alertes": [
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
-    "badges": [
-     "info manquante"
-    ],
-    "cashflow": -333.59,
+    "badges": [],
+    "cashflow": -354.47,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 2425,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.086,
-    "infos_manquantes": [
-     "taxe foncière"
-    ],
+    "infos_manquantes": [],
     "loyer_retenu": 439,
     "note": 22.9,
-    "prix_max_cf0": 27779,
-    "raison": "Cash-flow -334 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 24014,
+    "raison": "Cash-flow -354 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0599
    },
    "cle": [
@@ -8540,7 +8602,6 @@
     "beziers-20261201-057",
     "beziers-20261202-011",
     "beziers-20261214-021",
-    "beziers-20261214-031",
     "beziers-20261214-033",
     "beziers-20261216-orpi-02"
    ],
@@ -8838,7 +8899,9 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-055",
-    "beziers-20261204-024"
+    "beziers-20261204-024",
+    "beziers-20261216-figaro-17",
+    "beziers-20261216-figaro-92"
    ],
    "evenements": [
     {
@@ -8904,7 +8967,8 @@
   "beziers-20261214-042": {
    "analyse": {
     "alertes": [
-     "Demande quartier non évaluée : 1/5 par défaut."
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
     "badges": [
      "info manquante"
@@ -8912,14 +8976,14 @@
     "cashflow": -127.31,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 719,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.071,
+    "ecart_dvf": 0.167,
     "infos_manquantes": [
      "taxe foncière"
     ],
     "loyer_retenu": 405,
-    "note": 33.3,
+    "note": 23.0,
     "prix_max_cf0": 37018,
     "raison": "Cash-flow -127 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.081
@@ -9027,7 +9091,8 @@
     "beziers-20261201-072",
     "beziers-20261201-088",
     "beziers-20261202-002",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -9635,20 +9700,19 @@
     "badges": [
      "info manquante"
     ],
-    "cashflow": -233.42,
+    "cashflow": -275.65,
     "classement": "Poubelle",
     "date": "2026-12-16",
     "distance_centre_m": 329,
     "drapeaux_rouges": [],
     "ecart_dvf": 0.105,
     "infos_manquantes": [
-     "charges de copropriété",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 642,
     "note": 20.0,
-    "prix_max_cf0": 49984,
-    "raison": "Cash-flow -233 €/mois après impôt (< −50 €/mois).",
+    "prix_max_cf0": 42927,
+    "raison": "Cash-flow -276 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.0865
    },
    "cle": [
@@ -9659,7 +9723,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-034",
-    "beziers-20261201-080"
+    "beziers-20261201-080",
+    "beziers-20261216-figaro-29"
    ],
    "evenements": [
     {
@@ -9761,7 +9826,8 @@
     "beziers-20261201-088",
     "beziers-20261202-002",
     "beziers-20261214-019",
-    "beziers-20261214-044"
+    "beziers-20261214-044",
+    "beziers-20261216-figaro-31"
    ],
    "evenements": [
     {
@@ -9879,6 +9945,3199 @@
    ],
    "ville": "Béziers"
   },
+  "beziers-20261216-figaro-02": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -229.89,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 386,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.163,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 560,
+    "note": 15.0,
+    "prix_max_cf0": 44899,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0778
+   },
+   "cle": [
+    "34032",
+    3,
+    59
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-031",
+    "beziers-20261204-037"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 86400.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 86400.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111038839.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-06": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -217.35,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 241,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.156,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 504,
+    "note": 20.0,
+    "prix_max_cf0": 36760,
+    "raison": "Cash-flow -217 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0795
+   },
+   "cle": [
+    "34032",
+    3,
+    53
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-054",
+    "beziers-20261202-001",
+    "beziers-20261204-028",
+    "beziers-20261204-034"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 76000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 76000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109840355.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-07": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -348.46,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 3054,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.049,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 336,
+    "note": 15.0,
+    "prix_max_cf0": 22097,
+    "raison": "Cash-flow -348 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0474
+   },
+   "cle": [
+    "34032",
+    1,
+    24
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12",
+    "beziers-20261216-figaro-73"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 85000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 85000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111800645.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-08": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -323.4,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 3054,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.327,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 266,
+    "note": 21.0,
+    "prix_max_cf0": 13117,
+    "raison": "Cash-flow -323 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0446
+   },
+   "cle": [
+    "34032",
+    1,
+    19
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-113"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 71500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 71500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111691695.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-100": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -325.26,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 52.0 m² incohérente avec 4 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 0.291,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 444,
+    "note": 17.0,
+    "prix_max_cf0": 31284,
+    "raison": "Cash-flow -325 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0593
+   },
+   "cle": [
+    "34032",
+    4,
+    52
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 90000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 90000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-104152861.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261216-figaro-101": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -331.74,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.083,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 308,
+    "note": 14.0,
+    "prix_max_cf0": 19110,
+    "raison": "Cash-flow -332 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0468
+   },
+   "cle": [
+    "34032",
+    1,
+    22
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109123731.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261216-figaro-102": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -223.33,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.452,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 404,
+    "note": 19.0,
+    "prix_max_cf0": 31681,
+    "raison": "Cash-flow -223 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0673
+   },
+   "cle": [
+    "34032",
+    1,
+    29
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-104",
+    "beziers-20261216-figaro-111",
+    "beziers-20261216-figaro-32"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 72000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 72000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-97649071.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261216-figaro-103": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -310.17,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.274,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 408,
+    "note": 15.0,
+    "prix_max_cf0": 29009,
+    "raison": "Cash-flow -310 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0577
+   },
+   "cle": [
+    "34032",
+    3,
+    43
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 85000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 85000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-105806167.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261216-figaro-104": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -235.13,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 11758,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.446,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 406,
+    "note": 19.0,
+    "prix_max_cf0": 29549,
+    "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0677
+   },
+   "cle": [
+    "34032",
+    1,
+    29
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-102",
+    "beziers-20261216-figaro-111",
+    "beziers-20261216-figaro-32"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 72000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 72000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109113823.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261216-figaro-105": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -380.05,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 20.0 m² incohérente avec 2 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 1.19,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 225,
+    "note": 15.0,
+    "prix_max_cf0": 10889,
+    "raison": "Cash-flow -380 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.034
+   },
+   "cle": [
+    "34032",
+    2,
+    20
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-103899599.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261216-figaro-106": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -254.28,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 21434,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.654,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 336,
+    "note": 18.0,
+    "prix_max_cf0": 22093,
+    "raison": "Cash-flow -254 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0593
+   },
+   "cle": [
+    "34032",
+    1,
+    24
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-12"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 68000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 68000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109098915.html"
+   ],
+   "ville": "Pezenas"
+  },
+  "beziers-20261216-figaro-107": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -266.11,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 14380,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.083,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 475,
+    "note": 20.0,
+    "prix_max_cf0": 35960,
+    "raison": "Cash-flow -266 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0679
+   },
+   "cle": [
+    "34032",
+    3,
+    50
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-063",
+    "beziers-20261214-014",
+    "beziers-20261216-orpi-11"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 84000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 84000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-103762085.html"
+   ],
+   "ville": "Saint-Geniès-de-Fontedit"
+  },
+  "beziers-20261216-figaro-108": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -243.29,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 21309,
+    "drapeaux_rouges": [
+     "DPE F : location interdite en 2028"
+    ],
+    "ecart_dvf": 0.548,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 364,
+    "note": 15.0,
+    "prix_max_cf0": 25081,
+    "raison": "Cash-flow -243 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0633
+   },
+   "cle": [
+    "34032",
+    1,
+    26
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261202-003",
+    "beziers-20261216-figaro-73"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-108348511.html"
+   ],
+   "ville": "Pezenas"
+  },
+  "beziers-20261216-figaro-110": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -329.02,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.017,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 322,
+    "note": 19.0,
+    "prix_max_cf0": 20605,
+    "raison": "Cash-flow -329 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0483
+   },
+   "cle": [
+    "34032",
+    1,
+    23
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-101",
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-12"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 80000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 80000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-103407159.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261216-figaro-111": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -260.01,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.557,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 392,
+    "note": 17.0,
+    "prix_max_cf0": 28063,
+    "raison": "Cash-flow -260 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0627
+   },
+   "cle": [
+    "34032",
+    1,
+    28
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-102",
+    "beziers-20261216-figaro-104"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 75000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 75000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-105030203.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261216-figaro-113": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -377.47,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.527,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 257,
+    "note": 15.0,
+    "prix_max_cf0": 11804,
+    "raison": "Cash-flow -377 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0386
+   },
+   "cle": [
+    "34032",
+    1,
+    18
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-08"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79950.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79950.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-105982629.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261216-figaro-114": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -349.19,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.866,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 390,
+    "note": 21.0,
+    "prix_max_cf0": 26866,
+    "raison": "Cash-flow -349 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.052
+   },
+   "cle": [
+    "34032",
+    1,
+    28
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 89900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 89900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107916907.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261216-figaro-115": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -327.84,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.432,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 371,
+    "note": 18.0,
+    "prix_max_cf0": 26821,
+    "raison": "Cash-flow -328 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0518
+   },
+   "cle": [
+    "34032",
+    2,
+    33
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 86000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 86000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107305921.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261216-figaro-12": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -296.55,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.929,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 328,
+    "note": 20.0,
+    "prix_max_cf0": 24461,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0505
+   },
+   "cle": [
+    "34032",
+    1,
+    23
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-101",
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-110"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 78000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 78000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111596313.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-13": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -222.88,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 228,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.328,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 478,
+    "note": 21.0,
+    "prix_max_cf0": 38762,
+    "raison": "Cash-flow -223 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0726
+   },
+   "cle": [
+    "34032",
+    2,
+    42
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-004",
+    "beziers-20261201-053",
+    "beziers-20261204-017",
+    "beziers-20261204-038",
+    "beziers-20261214-006"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110001283.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-16": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -94.98,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 458,
+    "drapeaux_rouges": [
+     "DPE F : location interdite en 2028"
+    ],
+    "ecart_dvf": -0.185,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 627,
+    "note": 31.0,
+    "prix_max_cf0": 51851,
+    "raison": "Cash-flow -95 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.109
+   },
+   "cle": [
+    "34032",
+    3,
+    66
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111378885.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-17": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -282.17,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.27,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 338,
+    "note": 22.0,
+    "prix_max_cf0": 18058,
+    "raison": "Cash-flow -282 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0589
+   },
+   "cle": [
+    "34032",
+    2,
+    30
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261204-022",
+    "beziers-20261204-024",
+    "beziers-20261214-040"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111374183.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-18": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -146.7,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.301,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 680,
+    "note": 33.0,
+    "prix_max_cf0": 52511,
+    "raison": "Cash-flow -147 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1032
+   },
+   "cle": [
+    "34032",
+    3,
+    73
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-35"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111655765.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-20": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -332.43,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 47.0 m² incohérente avec 4 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 0.382,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 402,
+    "note": 21.0,
+    "prix_max_cf0": 26988,
+    "raison": "Cash-flow -332 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0554
+   },
+   "cle": [
+    "34032",
+    4,
+    47
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 87000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 87000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110128453.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-28": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -225.62,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.236,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 441,
+    "note": 21.0,
+    "prix_max_cf0": 29267,
+    "raison": "Cash-flow -226 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0756
+   },
+   "cle": [
+    "34032",
+    1,
+    33
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261204-008"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 70000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 70000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-96120521.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-29": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -171.51,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.216,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 638,
+    "note": 34.0,
+    "prix_max_cf0": 46941,
+    "raison": "Cash-flow -172 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0982
+   },
+   "cle": [
+    "34032",
+    4,
+    75
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261214-057"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 77900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 77900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-92953973.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-30": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -163.03,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.189,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 587,
+    "note": 34.0,
+    "prix_max_cf0": 50568,
+    "raison": "Cash-flow -163 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0881
+   },
+   "cle": [
+    "34032",
+    2,
+    54
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-017",
+    "beziers-20261204-019"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 80000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 80000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111197415.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-31": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -257.23,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 863,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.154,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 506,
+    "note": 22.0,
+    "prix_max_cf0": 41564,
+    "raison": "Cash-flow -257 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.069
+   },
+   "cle": [
+    "34032",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-016",
+    "beziers-20261201-047",
+    "beziers-20261201-051",
+    "beziers-20261201-072",
+    "beziers-20261201-088",
+    "beziers-20261202-002",
+    "beziers-20261204-012",
+    "beziers-20261214-015",
+    "beziers-20261214-044",
+    "beziers-20261214-059"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 88000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 88000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110844321.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-32": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -197.08,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.267,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 420,
+    "note": 21.0,
+    "prix_max_cf0": 29422,
+    "raison": "Cash-flow -197 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0775
+   },
+   "cle": [
+    "34032",
+    1,
+    30
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261214-017",
+    "beziers-20261214-024",
+    "beziers-20261216-figaro-102",
+    "beziers-20261216-figaro-104"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 65000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 65000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111198031.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-34": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -292.35,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 769,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.278,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 480,
+    "note": 21.0,
+    "prix_max_cf0": 36224,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0648
+   },
+   "cle": [
+    "34032",
+    1,
+    39
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 89000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 89000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110130815.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-35": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -189.93,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 1017,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.118,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 674,
+    "note": 31.1,
+    "prix_max_cf0": 37250,
+    "raison": "Cash-flow -190 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1173
+   },
+   "cle": [
+    "34032",
+    3,
+    72
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-18"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110000693.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-36": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
+     "Opportunité : 40% sous la médiane DVF, 0.5 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "à négocier",
+     "info manquante"
+    ],
+    "cashflow": -59.83,
+    "classement": "À surveiller",
+    "date": "2026-12-16",
+    "distance_centre_m": 492,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.398,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 822,
+    "note": 35.0,
+    "prix_max_cf0": 68691,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 68 691 € (-14% vs affiché) ; note 35/100 ; infos manquantes : charges de copropriété.",
+    "rendement_brut": 0.1242
+   },
+   "cle": [
+    "34032",
+    4,
+    102
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111029549.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-38": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -182.66,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.184,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 665,
+    "note": 30.0,
+    "prix_max_cf0": 55827,
+    "raison": "Cash-flow -183 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0899
+   },
+   "cle": [
+    "34032",
+    3,
+    70
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-54"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 88800.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 88800.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-97670141.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-42": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -168.06,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 399,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.038,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 475,
+    "note": 21.7,
+    "prix_max_cf0": 38661,
+    "raison": "Cash-flow -168 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0826
+   },
+   "cle": [
+    "34032",
+    3,
+    50
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261214-014",
+    "beziers-20261216-orpi-11"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-102486281.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-44": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -302.52,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.197,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 475,
+    "note": 20.0,
+    "prix_max_cf0": 34387,
+    "raison": "Cash-flow -303 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.064
+   },
+   "cle": [
+    "34032",
+    4,
+    56
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 89000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 89000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109152487.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-50": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -135.57,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.251,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 684,
+    "note": 35.0,
+    "prix_max_cf0": 55525,
+    "raison": "Cash-flow -136 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1026
+   },
+   "cle": [
+    "34032",
+    4,
+    80
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-027",
+    "beziers-20261216-figaro-81"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 80000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 80000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109564485.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-54": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -149.99,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 234,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.01,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 667,
+    "note": 25.6,
+    "prix_max_cf0": 61214,
+    "raison": "Cash-flow -150 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0907
+   },
+   "cle": [
+    "34032",
+    3,
+    70
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-38"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 88290.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 88290.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-93693753.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-57": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -289.34,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 719,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.798,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 190,
+    "note": 17.0,
+    "prix_max_cf0": 7770,
+    "raison": "Cash-flow -289 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0379
+   },
+   "cle": [
+    "34032",
+    1,
+    14
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 60000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 60000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111142799.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-58": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -257.33,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.905,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 260,
+    "note": 19.0,
+    "prix_max_cf0": 14045,
+    "raison": "Cash-flow -257 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0517
+   },
+   "cle": [
+    "34032",
+    1,
+    19
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 60500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 60500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111143141.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-59": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -181.81,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.104,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 292,
+    "note": 15.0,
+    "prix_max_cf0": 18249,
+    "raison": "Cash-flow -182 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0687
+   },
+   "cle": [
+    "34032",
+    2,
+    26
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-63"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 51072.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 51072.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111064413.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-60": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -221.6,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 719,
+    "drapeaux_rouges": [
+     "DPE F : location interdite en 2028"
+    ],
+    "ecart_dvf": 0.531,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 308,
+    "note": 16.0,
+    "prix_max_cf0": 19992,
+    "raison": "Cash-flow -222 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0617
+   },
+   "cle": [
+    "34032",
+    2,
+    27
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-59",
+    "beziers-20261216-figaro-67",
+    "beziers-20261216-figaro-83"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 60000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 60000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111142931.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-61": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -91.16,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.319,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 456,
+    "note": 33.0,
+    "prix_max_cf0": 33041,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.1105
+   },
+   "cle": [
+    "34032",
+    3,
+    48
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-001",
+    "beziers-20261202-012"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 49500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 49500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109746743.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-62": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -85.3,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 686,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.224,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 410,
+    "note": 20.0,
+    "prix_max_cf0": 33275,
+    "raison": "Résidence de services en bail commercial (pas d'usage en résidence) : hors stratégie.",
+    "rendement_brut": 0.1012
+   },
+   "cle": [
+    "34032",
+    1,
+    29
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 48674.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 48674.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109766145.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-63": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -143.19,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.02,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 292,
+    "note": 25.2,
+    "prix_max_cf0": 19149,
+    "raison": "Cash-flow -143 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.078
+   },
+   "cle": [
+    "34032",
+    2,
+    26
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-59"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 45000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 45000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-88621253.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-64": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -58.76,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.396,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 518,
+    "note": 30.0,
+    "prix_max_cf0": 39293,
+    "raison": "Cash-flow -59 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1244
+   },
+   "cle": [
+    "34032",
+    3,
+    54
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 49900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 49900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110097285.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-65": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -131.57,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 262,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.06,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 440,
+    "note": 23.4,
+    "prix_max_cf0": 33245,
+    "raison": "Cash-flow -132 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0926
+   },
+   "cle": [
+    "34032",
+    2,
+    39
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-085",
+    "beziers-20261204-021",
+    "beziers-20261216-orpi-01"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 57000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 57000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110552521.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-67": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -217.66,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 652,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.505,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 315,
+    "note": 18.0,
+    "prix_max_cf0": 20705,
+    "raison": "Cash-flow -218 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.063
+   },
+   "cle": [
+    "34032",
+    2,
+    28
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-60",
+    "beziers-20261216-figaro-83"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 60000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 60000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111521207.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-68": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -143.72,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 725,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.352,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 272,
+    "note": 19.0,
+    "prix_max_cf0": 14784,
+    "raison": "Résidence de services en bail commercial : hors stratégie.",
+    "rendement_brut": 0.08
+   },
+   "cle": [
+    "34032",
+    1,
+    19
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-74",
+    "beziers-20261216-orpi-12"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 40733.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 40733.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109766137.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-70": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -94.98,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 397,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.148,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 493,
+    "note": 35.9,
+    "prix_max_cf0": 37855,
+    "raison": "Annonce indiquée « sous offre d'achat » : plus disponible.",
+    "rendement_brut": 0.1076
+   },
+   "cle": [
+    "34032",
+    3,
+    52
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 55000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 55000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111947607.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-71": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -154.75,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 937,
+    "drapeaux_rouges": [
+     "surface 35.0 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 0.003,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 332,
+    "note": 26.8,
+    "prix_max_cf0": 21062,
+    "raison": "Cash-flow -155 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0814
+   },
+   "cle": [
+    "34032",
+    3,
+    35
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 49000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 49000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107761345.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-73": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -306.95,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 920,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.609,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 350,
+    "note": 15.0,
+    "prix_max_cf0": 23585,
+    "raison": "Cash-flow -307 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0532
+   },
+   "cle": [
+    "34032",
+    1,
+    25
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-108"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110671111.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-74": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -91.92,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.083,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 282,
+    "note": 22.0,
+    "prix_max_cf0": 19406,
+    "raison": "Résidence de services en bail commercial : hors stratégie.",
+    "rendement_brut": 0.094
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-68"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 36000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 36000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107007331.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-76": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -240.15,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.184,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 368,
+    "note": 20.0,
+    "prix_max_cf0": 26447,
+    "raison": "Cash-flow -240 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0632
+   },
+   "cle": [
+    "34032",
+    2,
+    33
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-079",
+    "beziers-20261204-025"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69800.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69800.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-97090359.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-77": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -258.91,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.079,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 428,
+    "note": 19.3,
+    "prix_max_cf0": 28262,
+    "raison": "Cash-flow -259 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0684
+   },
+   "cle": [
+    "34032",
+    3,
+    45
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 75000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 75000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94826165.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-78": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -189.26,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 723,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.142,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 598,
+    "note": 28.5,
+    "prix_max_cf0": 45329,
+    "raison": "Cash-flow -189 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0903
+   },
+   "cle": [
+    "34032",
+    4,
+    70
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-023",
+    "beziers-20261216-figaro-79",
+    "beziers-20261216-figaro-80"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94665739.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-79": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -189.26,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 723,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.142,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 598,
+    "note": 28.5,
+    "prix_max_cf0": 45329,
+    "raison": "Cash-flow -189 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0903
+   },
+   "cle": [
+    "34032",
+    4,
+    70
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-023",
+    "beziers-20261216-figaro-78",
+    "beziers-20261216-figaro-80"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94665743.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-80": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -189.26,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 723,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.142,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 598,
+    "note": 28.5,
+    "prix_max_cf0": 45329,
+    "raison": "Cash-flow -189 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0903
+   },
+   "cle": [
+    "34032",
+    4,
+    70
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-023",
+    "beziers-20261216-figaro-78",
+    "beziers-20261216-figaro-79"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94665735.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-81": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
+     "Opportunité : 25% sous la médiane DVF, 0.7 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante"
+    ],
+    "cashflow": -147.3,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 723,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.249,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 684,
+    "note": 29.0,
+    "prix_max_cf0": 52909,
+    "raison": "Cash-flow -147 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1032
+   },
+   "cle": [
+    "34032",
+    4,
+    80
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-027",
+    "beziers-20261216-figaro-50"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 79500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 79500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94665741.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-82": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -147.06,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 723,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.011,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 506,
+    "note": 21.7,
+    "prix_max_cf0": 42446,
+    "raison": "Cash-flow -147 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.088
+   },
+   "cle": [
+    "34032",
+    2,
+    45
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-081",
+    "beziers-20261201-082",
+    "beziers-20261214-004",
+    "beziers-20261214-015"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94665745.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-83": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -195.5,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 561,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.478,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 315,
+    "note": 18.0,
+    "prix_max_cf0": 20705,
+    "raison": "Cash-flow -195 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0675
+   },
+   "cle": [
+    "34032",
+    2,
+    28
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-60",
+    "beziers-20261216-figaro-67"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 56000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 56000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-108074375.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-87": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -215.6,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.839,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 208,
+    "note": 19.0,
+    "prix_max_cf0": 7081,
+    "raison": "Cash-flow -216 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0544
+   },
+   "cle": [
+    "34032",
+    1,
+    15
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 46000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 46000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109526903.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-88": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -154.56,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": 514,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.337,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 284,
+    "note": 19.0,
+    "prix_max_cf0": 14098,
+    "raison": "Cash-flow -155 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0813
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-68",
+    "beziers-20261216-figaro-74"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 42000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 42000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-104049423.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-92": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -321.83,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.519,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 326,
+    "note": 21.0,
+    "prix_max_cf0": 21898,
+    "raison": "Cash-flow -322 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0489
+   },
+   "cle": [
+    "34032",
+    2,
+    29
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261214-040",
+    "beziers-20261216-figaro-17"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 80000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 80000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-97970175.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261216-figaro-98": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -372.83,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 23.0 m² incohérente avec 2 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 0.96,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 259,
+    "note": 21.0,
+    "prix_max_cf0": 14599,
+    "raison": "Cash-flow -373 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0379
+   },
+   "cle": [
+    "34032",
+    2,
+    23
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 81900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 81900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-104685087.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261216-figaro-99": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -232.8,
+    "classement": "Poubelle",
+    "date": "2026-12-16",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.007,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 528,
+    "note": 20.6,
+    "prix_max_cf0": 43972,
+    "raison": "Cash-flow -233 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0737
+   },
+   "cle": [
+    "34032",
+    2,
+    47
+   ],
+   "derniere_vue": "2026-12-16",
+   "doublons_possibles": [
+    "beziers-20261201-016",
+    "beziers-20261201-056",
+    "beziers-20261214-023"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-16",
+     "prix": 86000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-16",
+   "prix": 86000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-108521269.html"
+   ],
+   "ville": "Béziers"
+  },
   "beziers-20261216-orpi-01": {
    "analyse": {
     "alertes": [
@@ -9913,7 +13172,8 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261204-021",
-    "beziers-20261214-056"
+    "beziers-20261214-056",
+    "beziers-20261216-figaro-65"
    ],
    "evenements": [
     {
@@ -10189,24 +13449,21 @@
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
-     "prix bas",
      "info manquante"
     ],
-    "cashflow": -172.78,
+    "cashflow": -202.49,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 1049,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.151,
+    "ecart_dvf": -0.115,
     "infos_manquantes": [
-     "charges de copropriété",
-     "DPE",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 611,
-    "note": 31.0,
-    "prix_max_cf0": 49116,
-    "raison": "Cash-flow -173 €/mois après impôt (< −50 €/mois).",
+    "note": 31.9,
+    "prix_max_cf0": 44153,
+    "raison": "Cash-flow -202 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.094
    },
    "cle": [
@@ -10241,23 +13498,22 @@
      "Demande quartier non évaluée : 1/5 par défaut."
     ],
     "badges": [
+     "prix bas",
      "info manquante"
     ],
-    "cashflow": -178.23,
+    "cashflow": -196.7,
     "classement": "Poubelle",
     "date": "2026-12-16",
-    "distance_centre_m": null,
+    "distance_centre_m": 1880,
     "drapeaux_rouges": [],
-    "ecart_dvf": -0.114,
+    "ecart_dvf": -0.204,
     "infos_manquantes": [
-     "charges de copropriété",
-     "DPE",
-     "taxe foncière"
+     "charges de copropriété"
     ],
     "loyer_retenu": 550,
-    "note": 28.8,
-    "prix_max_cf0": 46325,
-    "raison": "Cash-flow -178 €/mois après impôt (< −50 €/mois).",
+    "note": 37.0,
+    "prix_max_cf0": 42985,
+    "raison": "Cash-flow -197 €/mois après impôt (< −50 €/mois).",
     "rendement_brut": 0.084
    },
    "cle": [
@@ -10420,7 +13676,9 @@
    "derniere_vue": "2026-12-16",
    "doublons_possibles": [
     "beziers-20261201-063",
-    "beziers-20261214-014"
+    "beziers-20261214-014",
+    "beziers-20261216-figaro-107",
+    "beziers-20261216-figaro-42"
    ],
    "evenements": [
     {
@@ -20683,7 +23941,7 @@
     "loyer_retenu": 612,
     "note": 29.8,
     "prix_max_cf0": 61378,
-    "raison": "Cash-flow -162 €/mois après impôt (< −50 €/mois).",
+    "raison": "Annonce « sous offre / sous compromis » : plus disponible.",
     "rendement_brut": 0.0817
    },
    "cle": [

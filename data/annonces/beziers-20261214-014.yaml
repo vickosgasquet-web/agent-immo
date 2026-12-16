@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/5aa882d3-dfd1-45cc-8f21-07b731bd9258
+  - https://immobilier.lefigaro.fr/annonces/annonce-109507963.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-109516957.html
 faits:
   titre: Appartement 3 pièces 50 m² - Béziers
   ville: Béziers
@@ -18,13 +20,13 @@ faits:
   frais_agence: null
   surface: 50
   pieces: 3
-  etage: null
+  etage: 1
   ascenseur: null
   dpe: D
   ges: A
   chauffage: null
   charges_copro_annuelles: null
-  taxe_fonciere: null
+  taxe_fonciere: 1087.0
   nb_lots: 3
   etat: null
   travaux_mentionnes: null
@@ -36,7 +38,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'Dernier étage, vue dégagée, déjà loué Annonce d''origine (orpi) : 3 lots.'
+  description: 'Dernier étage, vue dégagée, déjà loué Annonce d''origine (orpi) :
+    3 lots.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

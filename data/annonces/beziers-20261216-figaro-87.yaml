@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-87
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109526903.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 14.89 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 46000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 14.89
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 461.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Découvrez ce charmant studio de 14.69m2, idéalement situé dans le quartier
+    de la Madeleine à Béziers. Entièrement rénové, ce studio se trouve en rez de chaussée
+    et il est venu meublé. Il offre un espace optimisé et fonctionnel, parfait pour
+    un premier achat, un pied à terre ou un investissement loc
+hypotheses: {}
+evaluation: {}

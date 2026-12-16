@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-28
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-96120521.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 1 pièces 33 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 70000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 899.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé au bord du Canal du Midi, à deux pas de toutes les commodités
+    et des transports en commun, ce studio d'environ 33 m2 se trouve au 3éme et dernier
+    étage d'une résidence récente, sécurisée et bien entretenue. Il se compose d'une
+    pièce de vie lumineuse, d'un espace cuisine équipée (four, plaque,
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-67
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111521207.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 28 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.347126961950785
+  lon: 3.217251966325335
+  prix: 60000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 28.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Appartement de 28 m² rénové avec goût – Charme & praticité en plein
+    cœur de Béziers Idéalement situé en centre-ville de Béziers, ce logement vous
+    permet de tout faire à pied, que vous soyez en escapade détente ou en déplacement
+    professionnel.Situé en rez-de-chaussée d’un petit immeuble calme, il off
+hypotheses: {}
+evaluation: {}

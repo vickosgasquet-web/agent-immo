@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-30
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111197415.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 2 pièces 54.36 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 80000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 54.36
+  pieces: 2
+  etage: 1
+  ascenseur: false
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 829.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Au coeur du centre ville de Béziers face aux halles , découvrez cet
+    appartement T2 de 54.36m2 au 1er étage sans ascenseur d'un superbe immeuble Haussmanien.
+    Il se compose d'un hall d'entrée desservant une pièce de vie avec un espace de
+    rangement, d'une cuisine séparée, d'une grande chambre de 17m2
+hypotheses: {}
+evaluation: {}

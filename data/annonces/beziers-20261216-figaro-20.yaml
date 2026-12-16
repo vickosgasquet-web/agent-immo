@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-20
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110128453.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 4 pièces 47 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 87000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47.0
+  pieces: 4
+  etage: 2
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Idéalement situé dans le secteur du théâtre des variétés
+    et des Allées Paul-Riquet, découvrez cet appartement T3 d’environ 47 m², entièrement
+    rénové, au deuxième étage.Composé d'un salon chaleureux, d'une cuisine équipée,
+    d'une salle d'eau moderne entièrement habillée de zellige avec WC et deux cham
+hypotheses: {}
+evaluation: {}

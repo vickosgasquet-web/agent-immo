@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-61
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109746743.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 48 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 49500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 48.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 746.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Beziers, proche palais des congrès, appartement dans petit immeuble,
+    surface habitable 48m2 loi Carrez, comprenant un coin cuisine sur séjour/salon
+    climatisé, une salle d'eau, une chambre, une mezzanine et une pièce, non loué
+    actuellement, charge 106 euros mensuel N'hésitez pas à me contacter, votr
+hypotheses: {}
+evaluation: {}

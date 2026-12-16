@@ -1,0 +1,43 @@
+id: beziers-20261216-figaro-18
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111655765.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-16'
+  autres_urls: []
+faits:
+  titre: Appartement 3 pièces 73 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 73.0
+  pieces: 3
+  etage: 4
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 1312.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Votre agence Laforêt Béziers vous propose cet appartement de 73 m²,
+    situé au 4ème étage d'une copropriété bénéficiant de stationnements au pied de
+    la résidence. Anciennement T4, aujourd'hui aménagé en T3, cet appartement offre
+    de beaux volumes, deux chambres ainsi que deux balcons permettant de pro
+hypotheses: {}
+evaluation: {}
