@@ -75,3 +75,71 @@ def recuperer(racine: Path = RACINE, pause: float = 1.0, ids: set[str] | None = 
         f.write_text(yaml.safe_dump(a, allow_unicode=True, sort_keys=False), encoding="utf-8")
         faits.append(f.stem)
     return faits
+
+
+def galerie_urls(page: str, url: str, n: int = 4) -> list[str]:
+    """Jusqu'à n photos propres à l'annonce (pas celles des annonces similaires affichées sur la page)."""
+    host = urlparse(url).netloc
+    if host == "immobilier.lefigaro.fr":
+        i = page.find('"photos":')
+        if i < 0:
+            return []
+        m = re.search(r"\[([\d,]+)\]", page[i:i + 400])
+        total = len(m.group(1).split(",")) if m else 1
+        bases = list(dict.fromkeys(re.findall(r"https://lh3\.googleusercontent\.com/[A-Za-z0-9_\-]+", page[i:])))
+        return [b + "=rw-w940-h605-l80" for b in bases[:min(n, total)]]
+    if host == "www.orpi.com":
+        ref = re.search(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/?$", url)
+        if not ref:
+            return []
+        urls = re.findall(r"https://cutjhqvjma\.cloudimg\.io/_prod_/sweepbright-s3/" + ref.group(1) + r"--[^\"'\s?]+\.jpe?g\?[^\"'\s]*", page)
+        vus, out = set(), []
+        for u in urls:
+            b = u.split("?")[0]
+            if b not in vus:
+                vus.add(b)
+                out.append(html_mod.unescape(u))
+        return out[:n]
+    return []
+
+
+def recuperer_galeries(ids: set[str], racine: Path = RACINE, n: int = 4, pause: float = 1.0) -> dict[str, int]:
+    """Photos 2..n (data/photos/<id>-2.jpg …) pour les annonces demandées ; renvoie {id: nb de photos}."""
+    dossier = racine / "data" / "photos"
+    dossier.mkdir(parents=True, exist_ok=True)
+    res = {}
+    for id_ in sorted(ids):
+        f = racine / "data" / "annonces" / f"{id_}.yaml"
+        if not f.exists() or (dossier / f"{id_}-2.jpg").exists():
+            continue
+        src = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("source") or {}
+        for u in [src.get("url"), *(src.get("autres_urls") or [])]:
+            if not (u and urlparse(u).netloc in SITES):
+                continue
+            try:
+                urls = galerie_urls(_get(u).decode("utf-8", errors="ignore"), u, n)
+            except (urllib.error.URLError, TimeoutError):
+                continue
+            time.sleep(pause)
+            k = 1
+            for img in urls[1:]:
+                try:
+                    (dossier / f"{id_}-{k + 1}.jpg").write_bytes(vignette(_get(img)))
+                    k += 1
+                except Exception:
+                    continue
+            res[id_] = k
+            break
+    return res
+
+
+def ids_galerie(racine: Path = RACINE) -> set[str]:
+    """Annonces qui méritent plusieurs photos : non écartées, opportunités, prix bas, favoris (data/favoris.txt)."""
+    import json
+    h = json.loads((racine / "data" / "annonces.json").read_text(encoding="utf-8"))["annonces"]
+    ids = {k for k, e in h.items() if e.get("statut") != "retirée" and (an := e.get("analyse"))
+           and (an["classement"] != "Poubelle" or {"opportunité", "prix bas"} & set(an.get("badges", [])))}
+    fav = racine / "data" / "favoris.txt"
+    if fav.exists():
+        ids |= {l.strip() for l in fav.read_text(encoding="utf-8").splitlines() if l.strip()}
+    return ids

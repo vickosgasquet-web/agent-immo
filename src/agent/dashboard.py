@@ -43,8 +43,8 @@ def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
             "url": src.get("url"), "site": (src.get("site") or "jinka").split(" (")[0],
             "etage": fa.get("etage"), "tf": fa.get("taxe_fonciere"), "copro": fa.get("charges_copro_annuelles"),
             "loue": bool(fa.get("occupe")),
-            "photo": ("data:image/jpeg;base64," + base64.b64encode((racine / "data" / "photos" / f"{a['id']}.jpg").read_bytes()).decode())
-                     if (racine / "data" / "photos" / f"{a['id']}.jpg").exists() else None,
+            "photos": [("data:image/jpeg;base64," + base64.b64encode(p.read_bytes()).decode()) for p in
+                       [racine / "data" / "photos" / f"{a['id']}{suf}.jpg" for suf in ("", "-2", "-3", "-4")] if p.exists()],
             "classement": "Retirée" if e.get("statut") == "retirée" else (an["classement"] if an else "Non analysée"),
             "retiree_le": next((ev["date"] for ev in reversed(e.get("evenements", [])) if ev.get("statut") == "retirée"), None),
             "raison": an["raison"] if an else "Pas de fiche marché pour cette commune.",

@@ -106,7 +106,10 @@ def main(argv: list[str]) -> int:
         return 0
     if cmd == "photos":
         from agent.veille.photos import recuperer
-        print(f"{len(recuperer())} vignettes ajoutées dans data/photos/")
+        from agent.veille.photos import ids_galerie, recuperer_galeries
+        n1 = len(recuperer())
+        g = recuperer_galeries(ids_galerie())
+        print(f"{n1} vignettes principales ajoutées, {len(g)} galeries (jusqu'à 4 photos) ajoutées")
         return 0
     if cmd == "retraits":
         from agent.retraits import ids_jinka, marquer

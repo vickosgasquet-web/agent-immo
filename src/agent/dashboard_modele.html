@@ -81,7 +81,13 @@ section h3 small{font:500 14px "Instrument Sans",sans-serif;color:var(--mute)}
 .links a:hover{text-decoration:underline}
 .links .na{color:var(--mute);font-weight:400;padding-top:8px}
 .ph{display:block;width:calc(100% + 28px);margin:-14px -14px 2px;height:170px;object-fit:cover;border-radius:12px 12px 0 0;background:var(--soft)}
-.card.hot .ph,.card.opp .ph,.card.fav .ph{width:calc(100% + 25px);margin-left:-11px}
+.gal{position:relative;margin:-14px -14px 2px}
+.gal .ph{width:100%;margin:0}
+.card.hot .gal,.card.opp .gal,.card.fav .gal{margin-left:-11px}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:rgba(20,20,20,.55);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 3px}
+.nav:hover{background:rgba(20,20,20,.8)}
+.nav.prev{left:8px}.nav.next{right:8px}
+.cpt{position:absolute;right:8px;bottom:8px;background:rgba(20,20,20,.6);color:#fff;font-size:11.5px;padding:2px 7px;border-radius:99px}
 .pod img{width:100%;height:140px;object-fit:cover;border-radius:8px}
 .star{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:99px;min-width:36px;height:32px;font-size:17px;cursor:pointer;line-height:1}
 .star[aria-pressed=true]{background:#f5b700;border-color:#f5b700;color:#141414}
@@ -178,7 +184,7 @@ const anciennete = a => { const j = jours(a); if (j == null) return '';
 
 const top3 = analysees.filter(a => a.classement === 'À surveiller' && remise(a) != null).sort((a, b) => remise(b) - remise(a)).slice(0, 3);
 document.getElementById('podium').innerHTML = top3.map((a, i) => `<div class="pod" data-go="${esc(a.id)}">
-  ${a.photo ? `<img src="${a.photo}" alt="">` : ''}
+  ${a.photos.length ? `<img src="${a.photos[0]}" alt="">` : ''}
   <span class="rk">N°${i + 1} · ${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span>
   <span class="px">${eur(a.prix)}</span>
   <span>${esc(a.pieces)} p · ${esc(a.surface)} m²${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}${a.loue ? ' · déjà loué' : ''}</span>
@@ -240,7 +246,7 @@ const carte = a => {
     a.copro ? `copro ${eur(a.copro)}/an` : null, a.loue ? 'loué' : null, a.loyer ? `loyer retenu ${eur(a.loyer)}` : null].filter(Boolean);
   const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div></div>`;
   return `<article class="card ${cls}" id="c-${esc(a.id)}">
-    ${a.photo ? `<img class="ph" src="${a.photo}" alt="Photo de l'annonce" loading="lazy">` : ''}
+    ${a.photos.length ? `<div class="gal" data-gal="${esc(a.id)}"><img class="ph" src="${a.photos[0]}" alt="Photo 1 de l'annonce" loading="lazy">${a.photos.length > 1 ? `<button class="nav prev" data-nav="-1" aria-label="Photo précédente">‹</button><button class="nav next" data-nav="1" aria-label="Photo suivante">›</button><span class="cpt">1 / ${a.photos.length}</span>` : ''}</div>` : ''}
     <div class="toprow"><div class="top" style="flex:1"><span>${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span><span class="src">${esc(a.site || '')}</span></div>
     <button class="star" data-star="${esc(a.id)}" aria-pressed="${fav(a)}" title="${fav(a) ? 'Retirer de mes favoris' : 'Marquer comme opportunité'}">${fav(a) ? '★' : '☆'}</button></div>
     <div class="ttl">${esc(a.pieces)} p · ${esc(a.surface)} m²<span class="p">${eur(a.prix)}</span></div>
@@ -279,6 +285,13 @@ document.getElementById('tri').addEventListener('change', e => { st.tri = e.targ
 document.getElementById('q').addEventListener('input', e => { st.q = e.target.value; render(); });
 document.getElementById('listes').addEventListener('click', async e => {
   const p = e.target.closest('[data-plus]'); if (p) { st.plus[p.dataset.plus] = true; render(); return; }
+  const nv = e.target.closest('[data-nav]');
+  if (nv) {
+    const g = nv.closest('[data-gal]'), a = D.find(d => d.id === g.dataset.gal), n = a.photos.length;
+    const i = ((+(g.dataset.i || 0) + +nv.dataset.nav) % n + n) % n; g.dataset.i = i;
+    const img = g.querySelector('img'); img.src = a.photos[i]; img.alt = `Photo ${i + 1} de l'annonce`;
+    g.querySelector('.cpt').textContent = `${i + 1} / ${n}`; return;
+  }
   const b = e.target.closest('[data-star]'); if (!b || !dbRef || b.disabled) return;
   const id = b.dataset.star, on = !favs.has(id); b.disabled = true;
   const avant = new Set(favs); on ? favs.add(id) : favs.delete(id); render();
