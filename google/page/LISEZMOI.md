@@ -37,6 +37,13 @@ Google. Elle lit à chaque ouverture la dernière version produite par la veille
 Il n'y a **rien à redéployer** quand les annonces changent : la page relit GitHub à chaque ouverture.
 Seule une modification du script lui-même demande **Déployer → Gérer les déploiements → ✏️ → Nouvelle version**.
 
+## « Impossible d'ouvrir le fichier » (Google Drive)
+
+- Adresse d'un déploiement **archivé** : n'utiliser que l'URL du déploiement **Actif** (Gérer les déploiements).
+- Navigateur connecté à **plusieurs comptes Google** (ex. pro + perso) : défaut connu de Google, la page marche
+  pourtant (vérifié le 2026-12-16 en navigation privée et en 4G). Ouvrir la page dans un **profil Chrome séparé**
+  (perso seul ou sans compte) ou en navigation privée. Les visiteurs sans ces comptes ne sont pas concernés.
+
 ## Si ça s'arrête
 
 La page affiche « Page momentanément indisponible » avec la raison.
