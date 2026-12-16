@@ -8639,21 +8639,23 @@
     ],
     "badges": [
      "prix bas",
+     "à négocier",
      "drapeau rouge"
     ],
-    "cashflow": 49.75,
+    "cashflow": -5.65,
     "classement": "À surveiller",
     "date": "2026-12-16",
     "distance_centre_m": null,
     "drapeaux_rouges": [
+     "pièces éclairées en second jour par un patio couvert (verrière) : luminosité, aération et décence des chambres à vérifier à la visite",
      "prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)"
     ],
-    "ecart_dvf": -0.423,
+    "ecart_dvf": -0.35,
     "infos_manquantes": [],
     "loyer_retenu": 812,
-    "note": 60.5,
-    "prix_max_cf0": 73311,
-    "raison": "note 60/100 ; drapeaux rouges : prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?).",
+    "note": 48.6,
+    "prix_max_cf0": 64055,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 64 055 € (-1% vs affiché) ; note 49/100.",
     "rendement_brut": 0.15
    },
    "cle": [

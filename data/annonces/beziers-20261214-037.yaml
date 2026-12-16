@@ -45,7 +45,26 @@ faits:
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null
-  travaux: null
+  travaux:
+    bas: 18000
+    probable: 25000
+    haut: 35000
+    confiance: moyen
+    postes:
+    - scénario « rafraîchissement moderne » estimé sur photos (2026-12-16)
+    - 'murs : crépi intérieur bicolore à lisser (enduit) + peinture complète'
+    - 'sols : carrelage 30×30 sain mais daté → LVT/stratifié posé dessus ou grand
+      format'
+    - salle de bain d'origine (baignoire, bidet, lavabo colonne gris) → réfection
+      complète
+    - WC daté, murs tachés
+    - cuisine années 80-90 → à remplacer
+    - 'électricité : tableau récent (bon point) mais gaines apparentes, peu de prises'
+    - menuiseries bois anciennes donnant sur le patio
+    - 'patio couvert d''une verrière polycarbonate vieillissante : étanchéité et propriété
+      (lot ou copro) à vérifier'
+    - anciens radiateurs à eau à déposer, chauffage électrique à compléter (radiateurs
+      à inertie)
   travaux_pour_dpe_E_haut: null
   vacance_mois: null
 evaluation:
@@ -56,7 +75,9 @@ evaluation:
   sante_copro_sur_1: null
   pv_ag_lus: false
   penalites: []
-  drapeaux_rouges: []
+  drapeaux_rouges:
+  - 'pièces éclairées en second jour par un patio couvert (verrière) : luminosité,
+    aération et décence des chambres à vérifier à la visite'
   eliminatoire: null
   points_forts: []
   avocat_du_diable: []
