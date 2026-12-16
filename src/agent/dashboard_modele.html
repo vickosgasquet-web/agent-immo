@@ -111,8 +111,8 @@ const eur = n => n == null ? '—' : Math.round(n).toLocaleString('fr-FR') + ' �
 const pct = n => n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(0) + ' %';
 const fr = d => { const [y, m, j] = String(d).slice(0, 10).split('-'); return j ? `${j}/${m}/${y}` : esc(d); };
 const remise = a => a.pmax == null || !a.prix ? null : a.pmax / a.prix - 1;
-const ORDRE = ['À visiter', 'À surveiller', 'Poubelle', 'Non analysée'];
-const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier (prix max d’autofinancement à moins de 15 % du prix) ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.'};
+const ORDRE = ['À visiter', 'À surveiller', 'Poubelle', 'Non analysée', 'Retirée'];
+const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier (prix max d’autofinancement à moins de 15 % du prix) ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus dans les alertes Jinka : probablement vendue. Durée en ligne = signal de ce qui part vite.'};
 const st = {vue:'interet', ville:'', tri:'remise', q:'', plus:{}};
 const analysees = D.filter(a => a.classement !== 'Non analysée');
 const nb = c => D.filter(a => a.classement === c).length;
@@ -190,7 +190,7 @@ const render = () => {
   let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id].join(' ').toLowerCase().includes(q)));
   if (st.vue === 'opp') L = L.filter(opp);
   if (st.vue === 'nouv') L = L.filter(a => a.nouvelle);
-  if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas') || a.nouvelle);
+  if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Retirée').filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas') || a.nouvelle);
   L.sort((a, b) => keyTri[st.tri](a) - keyTri[st.tri](b));
   const html = ORDRE.map(c => {
     const G = L.filter(a => a.classement === c); if (!G.length) return '';

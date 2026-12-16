@@ -4,6 +4,8 @@ Commandes disponibles (étape 2) :
   exemples   génère docs/exemples-calculs.md (2 biens fictifs, calculs vérifiables)
   fiches-marche  régénère data/marches/<ville>.md depuis les .yaml + synthese-zones.md
   rapport    docs/rapport-selection-<date>.pdf (méthode + meilleures annonces ; nécessite node + playwright)
+  retraits   <fichier> : marque retirées les annonces Jinka absentes de la liste active
+  opportunites docs/opportunites-dvf.md : où se vendent les biens qui s'autofinanceraient (DVF)
   partage    docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans lien GitHub)
   dashboard  régénère dashboard/index.html depuis data/annonces.json
   run        analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé (dashboard : étape 6)
@@ -11,6 +13,7 @@ Commandes disponibles (étape 2) :
 from __future__ import annotations
 
 import sys
+from pathlib import Path
 from datetime import date
 
 import yaml
@@ -73,6 +76,20 @@ def main(argv: list[str]) -> int:
         h, pdf = gen_rapport()
         subprocess.run(["node", str(RACINE / "scripts" / "html_vers_pdf.js"), str(h), str(pdf)], check=True)
         print(f"Rapport : {pdf.relative_to(RACINE)}")
+        return 0
+    if cmd == "retraits":
+        from agent.retraits import ids_jinka, marquer
+        if len(argv) < 3:
+            print("Usage : python -m agent retraits <fichier des URL Jinka encore en ligne>")
+            return 1
+        r = marquer(ids_jinka(Path(argv[2]).read_text(encoding="utf-8")))
+        print(f"{len(r)} annonces marquées retirées : " + ", ".join(r))
+        return 0
+    if cmd == "opportunites":
+        from agent.marche.opportunites import rapport as rap_opp
+        out = RACINE / "docs" / "opportunites-dvf.md"
+        out.write_text(rap_opp(["beziers", "nimes", "lunel"], charger()), encoding="utf-8")
+        print(f"Écrit : {out.relative_to(RACINE)}")
         return 0
     if cmd == "partage":
         from agent.dashboard import generer as gen_dash

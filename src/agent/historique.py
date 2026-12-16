@@ -40,6 +40,8 @@ def enregistrer(h: dict, id_: str, f: dict, url: str | None, resultat: dict | No
         e = {"premiere_vue": jour, "evenements": [{"date": jour, "statut": NOUVELLE, "prix": f["prix"]}], "urls": []}
         h["annonces"][id_] = e
         e["statut"] = NOUVELLE
+    elif e.get("statut") == RETIREE:
+        pass  # reste retirée ; une réapparition sera traitée à l'import (nouvel identifiant)
     elif f["prix"] < e["prix"]:
         e["evenements"].append({"date": jour, "statut": BAISSE, "prix": f["prix"], "ancien_prix": e["prix"]})
         e["statut"] = BAISSE
