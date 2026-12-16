@@ -161,6 +161,10 @@ python -m agent dashboard     # régénère dashboard/index.html (publié : http
 
 - Sections : À visiter / À surveiller / **Opportunités à creuser** (badge opportunité ou ★ favori, mais écartées par
   la grille, raison affichée) / Poubelle / Non analysées / Retirées. Vignettes photo intégrées (data URI).
+- **Fiche au clic** : clic sur une vignette → fenêtre avec photos, faits de l'annonce, description, analyse
+  (loyer, travaux, DVF, stress, vigilance) et **calculateur** (prix, travaux, loyer, charges, apport, taux… modifiables).
+  Bouton « 🧮 Calculateur de cash-flow » pour un bien libre. Moteur JS `src/agent/calcul.js` = port exact des
+  scripts Python ; `tests/test_calcul_js.py` vérifie la parité (toute modif du moteur Python doit y être reportée).
 - **Favoris ★** : base de l'artefact, collection `favoris` (doc = id d'annonce), lecture pour tous, écriture
   propriétaire/éditeurs. Lisible par Claude via ArtifactData (`list` sur `favoris`).
 

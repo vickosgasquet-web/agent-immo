@@ -26,9 +26,38 @@ def details_partage(racine: Path, ids: list[str]) -> dict[str, str]:
     return out
 
 
+LIBELLES_FAITS = {"adresse_approx": "Adresse", "prix": "Prix affiché (€)", "surface": "Surface (m²)", "pieces": "Pièces",
+    "etage": "Étage", "ascenseur": "Ascenseur", "dpe": "DPE", "ges": "GES", "chauffage": "Chauffage",
+    "charges_copro_annuelles": "Charges de copro (€/an)", "taxe_fonciere": "Taxe foncière (€/an)", "nb_lots": "Lots de copro",
+    "etat": "État", "travaux_mentionnes": "Travaux mentionnés", "exposition": "Exposition", "exterieur": "Extérieur",
+    "parking": "Parking", "date_publication": "Publiée le", "occupe": "Vendu loué", "bail_connu": "Bail",
+    "annee_construction": "Année de construction", "frais_agence_inclus": "Frais d'agence inclus"}
+
+
+def fiche_data(a: dict, r: dict) -> dict:
+    """Données de la fiche détaillée + entrées du calculateur (mêmes hypothèses que l'analyse)."""
+    from dataclasses import asdict
+    an, n = r["analyse"], r["note"]
+    b = asdict(r["bien"])
+    b["travaux_haut"] = None
+    return {
+        "calc": b,
+        "regime": an.meilleur.nom, "impot": round(an.meilleur.impot_moyen), "cf_avant": round(an.meilleur.cf_avant_impot_mensuel, 1),
+        "cout": round(an.financement.cout_total), "emprunt": round(an.financement.emprunt), "mens": round(an.financement.mensualite_totale, 2),
+        "stress": [[s.nom, round(s.cf_apres_impot_mensuel)] for s in r["stress"]],
+        "ref": r["reference_dvf"] and {k: (round(v) if isinstance(v, float) else v) for k, v in r["reference_dvf"].items()},
+        "loyer_src": r["loyer"].get("source"), "loyer_fourchette": [r["loyer"].get("bas"), r["loyer"].get("central"), r["loyer"].get("haut")],
+        "travaux": r["travaux"], "alertes": n.alertes, "drapeaux": n.drapeaux_rouges, "manquantes": n.infos_manquantes,
+        "details_note": {k: round(v, 1) for k, v in n.details.items()},
+    }
+
+
 def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
     hist = json.loads((racine / "data" / "annonces.json").read_text(encoding="utf-8"))["annonces"]
     derniere = max((e.get("premiere_vue") or "") for e in hist.values()) if hist else ""
+    from agent.analyse import SansFicheMarche, analyser_annonce
+    from agent.config import charger
+    h = charger(racine)
     out = []
     for f in sorted((racine / "data" / "annonces").glob("*.yaml")):
         if f.stem == "MODELE":
@@ -37,6 +66,13 @@ def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
         fa, src = a["faits"], a.get("source") or {}
         e = hist.get(a["id"], {})
         an = e.get("analyse")
+        fd = None
+        if an:
+            try:
+                fd = fiche_data(a, analyser_annonce(a, h, racine))
+            except SansFicheMarche:
+                fd = None
+        faits = {LIBELLES_FAITS[k]: v for k, v in fa.items() if k in LIBELLES_FAITS and v not in (None, "", [])}
         out.append({
             "id": a["id"], "ville": fa["ville"], "quartier": fa.get("quartier"), "titre": fa.get("titre"),
             "prix": fa["prix"], "surface": fa["surface"], "pieces": fa["pieces"], "dpe": fa.get("dpe"),
@@ -55,6 +91,7 @@ def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
             "vue": e.get("premiere_vue"), "publiee": str(fa["date_publication"]) if fa.get("date_publication") else None,
             "nouvelle": bool(derniere) and e.get("premiere_vue") == derniere,
             "fiche": DEPOT_FICHES + a["id"] + ".md" if an and not partage else None,
+            "faits": faits, "description": fa.get("description"), "fd": fd, "sources": [u for u in [src.get("url"), *(src.get("autres_urls") or [])] if u],
         })
     if partage:
         ids = [d["id"] for d in out if d["classement"] not in ("Poubelle", "Non analysée") or "opportunité" in d["badges"]]
@@ -67,7 +104,13 @@ def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
 def generer(racine: Path = RACINE, partage: bool = False) -> Path:
     d = donnees(racine, partage)
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    from dataclasses import asdict
+    from agent.config import charger
+    hyp = asdict(charger(racine))
+    hyp.pop("mobilier_par_typo", None)
+    js = Path(__file__).with_name("calcul.js").read_text(encoding="utf-8")
     html = (Path(__file__).with_name("dashboard_modele.html").read_text(encoding="utf-8")
+            .replace("__CALCUL_JS__", js).replace("__HYP__", json.dumps(hyp))
             .replace("__DONNEES__", blob).replace("__DATE__", date.today().strftime("%d/%m/%Y")))
     if partage:
         css = (Path(__file__).with_name("rapport_pdf.css")).read_text(encoding="utf-8")
