@@ -39,7 +39,9 @@ def donnees(racine: Path = RACINE, partage: bool = False) -> list[dict]:
         out.append({
             "id": a["id"], "ville": fa["ville"], "quartier": fa.get("quartier"), "titre": fa.get("titre"),
             "prix": fa["prix"], "surface": fa["surface"], "pieces": fa["pieces"], "dpe": fa.get("dpe"),
-            "url": src.get("url"), "site": src.get("site"),
+            "url": src.get("url"), "site": (src.get("site") or "jinka").split(" (")[0],
+            "etage": fa.get("etage"), "tf": fa.get("taxe_fonciere"), "copro": fa.get("charges_copro_annuelles"),
+            "loue": bool(fa.get("occupe")),
             "classement": "Retirée" if e.get("statut") == "retirée" else (an["classement"] if an else "Non analysée"),
             "retiree_le": next((ev["date"] for ev in reversed(e.get("evenements", [])) if ev.get("statut") == "retirée"), None),
             "raison": an["raison"] if an else "Pas de fiche marché pour cette commune.",

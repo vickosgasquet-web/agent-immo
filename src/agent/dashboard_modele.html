@@ -1,106 +1,134 @@
 <title>Annonces immo triées</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work : tableau de tri d'investisseur, dense et lisible
-   IDEA la vitrine d'agence passée au crible : chaque annonce face à son prix d'autofinancement
-   PICTURE bande « remise nécessaire » : un point par annonce, zone à négocier en vermillon
-   COLOUR blanc, encre noire, vermillon #ff4a1c pour ce qui mérite l'attention ; nuit #120d0b
+/* VOICE work : tableau de tri d'investisseur, dense, calme, comparable d'un coup d'œil
+   IDEA la vitrine d'agence passée au crible : chaque bien face à son prix d'autofinancement
+   PICTURE les 3 meilleures pistes en tête + bande « remise nécessaire » ; jauge prix → prix max sur chaque carte
+   COLOUR blanc, encre noire, vermillon #e63e12 pour ce qui mérite l'attention, vert pour le positif ; nuit #120d0b
    TYPE Sofia Sans Condensed 800 (titres, chiffres) + Instrument Sans (texte)
-   LAYOUT titre + chiffres clés, bande graphique pleine largeur, barre de filtres collante, liste en cartes */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#6b6460,#a79d97);--line:light-dark(#e6e1de,#33291f);--soft:light-dark(#f6f3f1,#1d1611);--acc:light-dark(#e63e12,#ff6a40);--accbg:light-dark(#fff0eb,#2c1810);--ok:light-dark(#0a7f4f,#3ecf8e)}
+   LAYOUT titre + 4 chiffres, podium 3 colonnes, graphique, barre de filtres compacte collante, grille de cartes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#141414,#f3ece8);--mute:light-dark(#6b6460,#a79d97);--line:light-dark(#e8e3e0,#34291f);--soft:light-dark(#f6f3f1,#1d1611);--acc:light-dark(#e63e12,#ff6a40);--accbg:light-dark(#fff3ee,#2a170f);--ok:light-dark(#0a7f4f,#3ecf8e);--okbg:light-dark(#e9f6ef,#10271c)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
-.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(18px,3vw,36px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font:800 clamp(32px,5vw,52px)/1.05 "Sofia Sans Condensed",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
-.sub{color:var(--mute);margin:0 0 20px;font-size:15px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
-.kpi{border-top:2px solid var(--ink);padding-top:8px}
-.kpi b{display:block;font:800 clamp(28px,4vw,40px)/1 "Sofia Sans Condensed",sans-serif;font-variant-numeric:tabular-nums}
-.kpi.new{border-color:var(--ok)}.kpi.new b{color:var(--ok)}
+h1{font:800 clamp(30px,4.6vw,48px)/1.05 "Sofia Sans Condensed",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+h2{font:800 22px/1.15 "Sofia Sans Condensed",sans-serif;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 18px;font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{border-top:2px solid var(--line);padding-top:8px}
+.kpi b{display:block;font:800 clamp(26px,3.6vw,38px)/1 "Sofia Sans Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--mute)}
 .kpi.acc{border-color:var(--acc)}.kpi.acc b{color:var(--acc)}
-.kpi span{font-size:14px;color:var(--mute)}
-.figbox{margin-top:22px}
-.figbox h2{font:700 20px/1.2 "Sofia Sans Condensed",sans-serif;margin:0 0 4px}
-.figbox p{margin:0 0 8px;color:var(--mute);font-size:14px}
-.fig{position:relative;height:220px}
+.kpi.ok{border-color:var(--ok)}.kpi.ok b{color:var(--ok)}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.pod{border-radius:12px;background:var(--accbg);padding:16px;display:flex;flex-direction:column;gap:8px;cursor:pointer;border:1px solid transparent}
+.pod:hover{border-color:var(--acc)}
+.pod .rk{font:800 13px "Sofia Sans Condensed",sans-serif;color:var(--acc);letter-spacing:.02em}
+.pod .px{font:800 30px/1 "Sofia Sans Condensed",sans-serif}
+.pod .off{font-size:14px}.pod .off b{color:var(--acc)}
+.figbox{margin-top:26px}
+.figbox p{margin:0 0 8px;color:var(--mute);font-size:13px}
+.fig{position:relative;height:200px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font:13px "Instrument Sans",sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+svg text{font:12px "Instrument Sans",sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
 .dot{cursor:pointer}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-block:1px solid var(--line);padding-block:10px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--line);padding-block:8px}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chip{font:600 14px "Instrument Sans",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.filters{display:flex;gap:8px;align-items:center}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font:600 14px "Instrument Sans",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:7px 13px;min-height:38px;cursor:pointer;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-select,input{font:16px "Instrument Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:40px}
-input{flex:1 1 12em}
-section h3{font:800 26px/1.1 "Sofia Sans Condensed",sans-serif;margin:26px 0 4px;display:flex;gap:10px;align-items:baseline}
-section h3 small{font:400 15px "Instrument Sans",sans-serif;color:var(--mute)}
-.why{color:var(--mute);font-size:14px;margin:0 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
-.card{border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
-.card.hot{border-color:var(--acc);background:var(--accbg)}
-.card .where{font-size:13px;color:var(--mute)}
-.card .what{font:800 22px/1.1 "Sofia Sans Condensed",sans-serif}
-.nums{display:grid;grid-template-columns:repeat(4,auto);gap:4px 14px;font-size:13px;color:var(--mute)}
+select,input{font:15px "Instrument Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:38px}
+.ctrl{display:flex;gap:8px;flex:0 0 auto}
+.search{margin-top:8px;display:none}.search.on{display:block}.search input{width:100%}
+section h3{font:800 24px/1.1 "Sofia Sans Condensed",sans-serif;margin:26px 0 2px;display:flex;gap:10px;align-items:baseline}
+section h3 small{font:500 14px "Instrument Sans",sans-serif;color:var(--mute)}
+.why{color:var(--mute);font-size:13px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:9px;background:var(--bg)}
+.card.hot{border-left:4px solid var(--acc)}
+.card.opp{border-left:4px solid var(--ok)}
+.top{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute)}
+.top .src{text-transform:capitalize}
+.ttl{font:800 21px/1.1 "Sofia Sans Condensed",sans-serif}
+.ttl .p{float:right}
+.loc{font-size:13px;color:var(--mute);margin-top:-6px}
+.gauge{display:flex;flex-direction:column;gap:4px}
+.track{position:relative;height:8px;border-radius:99px;background:var(--soft);overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--mute)}
+.fill.n{background:var(--acc)}.fill.y{background:var(--ok)}
+.glab{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.glab b{color:var(--ink);font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:12px;color:var(--mute)}
 .nums b{display:block;font:700 18px/1.1 "Sofia Sans Condensed",sans-serif;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
-.nums b.neg{color:var(--ink)}.nums b.pos{color:var(--ok)}
-.badges{display:flex;flex-wrap:wrap;gap:6px}
-.bdg{font-size:12px;font-weight:600;border-radius:4px;padding:2px 7px;background:var(--soft);color:var(--ink)}
-.bdg.n{background:var(--ok);color:#fff}
-.card .when{font-size:13px;color:var(--mute);margin-top:-4px}
-.card .when b{color:var(--ink);font-weight:600}
-.card .when b.vieux{color:var(--acc)}
-.bdg.o{background:var(--acc);color:#fff}.bdg.r{border:1px solid var(--acc);background:transparent;color:var(--acc)}
-.raison{font-size:14px;margin:0}
-.links{display:flex;gap:16px;margin-top:auto;font-weight:600;font-size:15px}
-.links a{color:var(--acc);text-decoration:none}
+.nums b.pos{color:var(--ok)}.nums b.neg{color:var(--acc)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--mute)}
+.facts span::before{content:"· ";color:var(--line)}.facts span:first-child::before{content:""}
+.badges{display:flex;flex-wrap:wrap;gap:5px}
+.bdg{font-size:11.5px;font-weight:600;border-radius:4px;padding:2px 7px;background:var(--soft);color:var(--ink)}
+.bdg.o{background:var(--acc);color:#fff}.bdg.g{background:var(--ok);color:#fff}.bdg.r{border:1px solid var(--acc);background:transparent;color:var(--acc)}
+.raison{font-size:13px;margin:0;color:var(--mute)}
+.when{font-size:12px;color:var(--mute)}
+.when b{color:var(--ink);font-weight:600}.when b.vieux{color:var(--acc)}
+.links{display:flex;gap:16px;margin-top:auto;font-weight:600;font-size:14px;padding-top:4px;border-top:1px solid var(--line)}
+.links a{color:var(--acc);text-decoration:none;padding-top:8px}
 .links a:hover{text-decoration:underline}
-details.detail summary{cursor:pointer;font-weight:600;color:var(--acc)}
-.links .na{color:var(--mute);font-weight:400}
+.links .na{color:var(--mute);font-weight:400;padding-top:8px}
+details.detail summary{cursor:pointer;font-weight:600;color:var(--acc);font-size:14px}
 .more{margin-top:12px}
 .empty{color:var(--mute);font-size:15px;padding:12px 0}
 .flash{outline:3px solid var(--acc);outline-offset:2px}
-foot,.foot{display:block;color:var(--mute);font-size:13px}
-@media(max-width:600px){.nums{grid-template-columns:repeat(2,auto)}.fig{height:200px}}
-@media(prefers-reduced-motion:no-preference){.card{transition:outline-offset .2s}}
+.foot{display:block;color:var(--mute);font-size:12px;margin-top:24px}
+@media(max-width:820px){.podium{grid-template-columns:1fr}.pod{gap:4px;padding:14px}.pod .px{font-size:26px}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{height:180px}.filters{flex-wrap:wrap}.chips{flex:1 1 100%}.ctrl{flex:1 1 100%}.ctrl select{flex:1 1 0}}
 </style>
 
 <header class="band"><div class="wrap">
   <h1 id="titre">Annonces triées</h1>
   <p class="sub" id="soustitre"></p>
   <div class="kpis" id="kpis"></div>
+  <div id="podium-wrap"><h2 style="margin-top:24px">Les 3 meilleures pistes</h2><div class="podium" id="podium"></div></div>
   <div class="figbox">
-    <h2>Remise nécessaire pour que le bien s'autofinance</h2>
-    <p>Un point par annonce analysée : écart entre le prix affiché et le prix maximal qui donne un cash-flow ≥ 0. Touchez un point pour voir l'annonce.</p>
+    <h2>Remise nécessaire pour s'autofinancer</h2>
+    <p>Un point par annonce : écart entre le prix affiché et le prix maximal qui donne un cash-flow ≥ 0. Touchez un point pour voir l'annonce.</p>
     <div class="fig" id="fig"></div>
   </div>
 </div></header>
 
-<div class="bar band"><div class="wrap filters">
-  <button class="chip" data-vue="interet" aria-pressed="true">À regarder</button>
-  <button class="chip" data-vue="nouv" aria-pressed="false" id="chip-nouv">Nouvelles</button>
-  <button class="chip" data-vue="opp" aria-pressed="false">Opportunités</button>
-  <button class="chip" data-vue="tout" aria-pressed="false">Tout</button>
-  <select id="ville" aria-label="Ville"><option value="">Toutes les villes</option></select>
-  <select id="tri" aria-label="Trier par">
-    <option value="remise">Tri : remise nécessaire</option>
-    <option value="cf">Tri : cash-flow</option>
-    <option value="note">Tri : note</option>
-    <option value="rdt">Tri : rendement brut</option>
-    <option value="prix">Tri : prix</option>
-    <option value="recent">Tri : plus récentes</option>
-    <option value="ancien">Tri : en ligne depuis le plus longtemps</option>
-  </select>
-  <input id="q" type="search" placeholder="Quartier, mot du titre…" aria-label="Recherche">
+<div class="bar band"><div class="wrap">
+  <div class="filters">
+    <div class="chips">
+      <button class="chip" data-vue="interet" aria-pressed="true">À regarder</button>
+      <button class="chip" data-vue="nouv" aria-pressed="false" id="chip-nouv">Nouvelles</button>
+      <button class="chip" data-vue="opp" aria-pressed="false">Opportunités</button>
+      <button class="chip" data-vue="loue" aria-pressed="false">Déjà louées</button>
+      <button class="chip" data-vue="tout" aria-pressed="false">Tout</button>
+      <button class="chip" id="btn-search" aria-pressed="false" aria-label="Rechercher">🔍</button>
+    </div>
+    <div class="ctrl">
+      <select id="ville" aria-label="Ville"><option value="">Toutes villes</option></select>
+      <select id="tri" aria-label="Trier par">
+        <option value="remise">Remise nécessaire</option>
+        <option value="cf">Cash-flow</option>
+        <option value="note">Note</option>
+        <option value="rdt">Rendement brut</option>
+        <option value="prix">Prix</option>
+        <option value="recent">Plus récentes</option>
+        <option value="ancien">En ligne depuis longtemps</option>
+      </select>
+    </div>
+  </div>
+  <div class="search" id="search"><input id="q" type="search" placeholder="Quartier, rue, mot du titre…" aria-label="Recherche"></div>
 </div></div>
 
 <main class="band" style="padding-top:4px"><div class="wrap" id="listes"></div>
-<p class="foot wrap">Mis à jour le __DATE__ par <code>python -m agent run</code> puis <code>python -m agent dashboard</code>. Loyers = hypothèses à confiance faible ; vérifier chaque fiche avant toute décision.</p></main>
+<p class="foot wrap">Mis à jour le __DATE__ (veille automatique lundi et jeudi). Loyers = hypothèses à confiance faible : vérifier chaque fiche avant toute décision.</p></main>
 
 <script id="data" type="application/json">__DONNEES__</script>
 <script>
@@ -112,90 +140,115 @@ const pct = n => n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(0) +
 const fr = d => { const [y, m, j] = String(d).slice(0, 10).split('-'); return j ? `${j}/${m}/${y}` : esc(d); };
 const remise = a => a.pmax == null || !a.prix ? null : a.pmax / a.prix - 1;
 const ORDRE = ['À visiter', 'À surveiller', 'Poubelle', 'Non analysée', 'Retirée'];
-const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier (prix max d’autofinancement à moins de 15 % du prix) ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus dans les alertes Jinka : probablement vendue. Durée en ligne = signal de ce qui part vite.'};
+const POURQUOI = {'À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier : le bien s’autofinance avec moins de 15 % de remise — ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus en ligne : probablement vendue.'};
 const st = {vue:'interet', ville:'', tri:'remise', q:'', plus:{}};
-const analysees = D.filter(a => a.classement !== 'Non analysée');
+const actives = D.filter(a => a.classement !== 'Retirée');
+const analysees = actives.filter(a => a.classement !== 'Non analysée');
 const nb = c => D.filter(a => a.classement === c).length;
 const opp = a => a.badges.includes('opportunité');
+const nego = a => a.badges.includes('à négocier');
+const sources = [...new Set(D.map(a => a.site).filter(Boolean))];
 
-document.getElementById('soustitre').textContent = `${D.length} annonces Jinka · mise à jour le __DATE__ · profil 3,90 % sur 25 ans, apport ≤ 20 k€`;
-const nego = D.filter(a => a.badges.includes('à négocier')).length;
-document.getElementById('titre').textContent = nego ? `${nego} biens à négocier, aucun ne s'autofinance au prix affiché` : 'Aucun bien ne s’autofinance au prix affiché';
+document.getElementById('soustitre').textContent = `${actives.length} annonces suivies, issues de ${sources.length} sites et agences · mise à jour le __DATE__ · crédit 3,90 % sur 25 ans, apport ≤ 20 k€`;
+const nNego = analysees.filter(nego).length;
+document.getElementById('titre').textContent = nb('À visiter') ? `${nb('À visiter')} biens à visiter` : nNego ? `${nNego} biens à négocier, aucun ne s'autofinance au prix affiché` : 'Aucun bien ne s’autofinance au prix affiché';
 document.getElementById('kpis').innerHTML = [
-  [analysees.length, 'analysées', ''], [nb('À visiter'), 'à visiter', nb('À visiter') ? 'acc' : ''],
-  [nb('À surveiller'), 'à surveiller / négocier', 'acc'], [D.filter(opp).length, 'opportunités prix + centre', ''],
-  [D.filter(a => a.nouvelle).length, 'nouvelles (dernier import)', 'new'], [nb('Poubelle'), 'poubelle', ''], [nb('Non analysée'), 'non analysées', '']
+  [nb('À surveiller'), 'à surveiller / négocier', 'acc'], [actives.filter(opp).length, 'opportunités prix + centre', 'ok'],
+  [D.filter(a => a.nouvelle).length, 'nouvelles (dernier passage)', ''], [analysees.length, `analysées · ${nb('Poubelle')} écartées`, '']
 ].map(([v, l, c]) => `<div class="kpi ${c}"><b>${v}</b><span>${l}</span></div>`).join('');
 
-document.getElementById('chip-nouv').textContent = `Nouvelles (${D.filter(a => a.nouvelle).length})`;
-[...new Set(D.map(a => a.ville))].sort().forEach(v => {
-  const o = document.createElement('option'); o.value = v; o.textContent = v; document.getElementById('ville').appendChild(o);
-});
-
-const fig = document.getElementById('fig');
-const draw = () => {
-  const W = fig.clientWidth, H = fig.clientHeight, m = {l: W < 520 ? 60 : 76, r: 24, t: 26, b: 30};
-  const pts = analysees.filter(a => remise(a) != null);
-  const lo = Math.max(-0.8, Math.min(-0.3, ...pts.map(remise))), hi = 0.1;
-  const x = v => m.l + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - m.l - m.r);
-  const rows = ['Béziers', 'Nîmes', 'Autres'], rowOf = a => rows.includes(a.ville) ? a.ville : 'Autres';
-  const rh = (H - m.t - m.b) / rows.length;
-  let s = `<rect x="${x(-0.15)}" y="${m.t - 18}" width="${x(0) - x(-0.15)}" height="${H - m.b - m.t + 18}" fill="var(--accbg)"/>`;
-  s += `<text x="${x(-0.075)}" y="${m.t - 6}" text-anchor="middle" style="fill:var(--acc);font-weight:600">à négocier</text>`;
-  s += `<line x1="${x(0)}" x2="${x(0)}" y1="${m.t - 18}" y2="${H - m.b}" stroke="var(--ink)" stroke-width="1"/>`;
-  const step = W < 520 ? 0.2 : 0.1;
-  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) s += `<text x="${x(v)}" y="${H - 8}" text-anchor="middle">${Math.round(v * 100)} %</text>`;
-  rows.forEach((r, i) => s += `<text x="0" y="${m.t + i * rh + rh / 2 + 4}" style="fill:var(--ink)">${r}</text>`);
-  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-  pts.forEach(a => {
-    const i = rows.indexOf(rowOf(a)), cy = m.t + i * rh + rh * (0.35 + 0.5 * rnd());
-    const hot = a.badges.includes('à négocier') || opp(a);
-    s += `<circle class="dot" data-id="${esc(a.id)}" cx="${x(remise(a))}" cy="${cy}" r="${hot ? 6 : 4}" fill="${hot ? 'var(--acc)' : 'var(--mute)'}" fill-opacity="${hot ? 1 : .45}"><title>${esc(a.ville)} · ${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)} → remise ${pct(remise(a))}</title></circle>`;
-  });
-  fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Remise nécessaire par annonce">${s}</svg>`;
-};
-const ro = new ResizeObserver(draw); ro.observe(fig);
-fig.addEventListener('click', e => {
-  const id = e.target.closest('.dot')?.dataset.id; if (!id) return;
-  const a = D.find(d => d.id === id); st.vue = 'tout'; st.ville = ''; st.q = ''; st.plus[a.classement] = true;
-  document.getElementById('ville').value = ''; document.getElementById('q').value = ''; syncChips(); render();
-  const el = document.getElementById('c-' + id); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }
-});
-
-const ts = d => d ? Date.parse(d) || 0 : 0;
 const debut = a => a.publiee || a.vue;
 const jours = a => debut(a) ? Math.max(0, Math.floor((Date.now() - Date.parse(debut(a))) / 864e5)) : null;
 const anciennete = a => { const j = jours(a); if (j == null) return '';
   const txt = j === 0 ? "aujourd'hui" : j === 1 ? 'depuis 1 jour' : `depuis ${j} jours`;
-  return `<b class="${j >= 60 ? 'vieux' : ''}">En ligne ${a.publiee ? '' : 'au moins '}${txt}</b>` +
-    (a.publiee ? ` · publiée le ${fr(a.publiee)}` : ` · date de publication inconnue, vue le ${fr(a.vue)}`) +
-    (j >= 60 ? ' · traîne : levier de négociation' : ''); };
-const keyTri = {ancien: a => -(jours(a) ?? -1), recent: a => (jours(a) ?? 1e9),remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
+  return `<b class="${j >= 60 ? 'vieux' : ''}">En ligne ${a.publiee ? '' : 'au moins '}${txt}</b>${j >= 60 ? ' · traîne : levier de négociation' : ''}`; };
+
+const top3 = analysees.filter(a => a.classement === 'À surveiller' && remise(a) != null).sort((a, b) => remise(b) - remise(a)).slice(0, 3);
+document.getElementById('podium').innerHTML = top3.map((a, i) => `<div class="pod" data-go="${esc(a.id)}">
+  <span class="rk">N°${i + 1} · ${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span>
+  <span class="px">${eur(a.prix)}</span>
+  <span>${esc(a.pieces)} p · ${esc(a.surface)} m²${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}${a.loue ? ' · déjà loué' : ''}</span>
+  <span class="off">Offre max <b>${eur(a.pmax)}</b> (${pct(remise(a))}) · <span style="white-space:nowrap">${Math.round(a.cf)} €/mois au prix affiché</span></span></div>`).join('');
+if (!top3.length) document.getElementById('podium-wrap').hidden = true;
+
+[...new Set(D.map(a => a.ville))].sort().forEach(v => {
+  const o = document.createElement('option'); o.value = v; o.textContent = v; document.getElementById('ville').appendChild(o);
+});
+document.getElementById('chip-nouv').textContent = `Nouvelles (${D.filter(a => a.nouvelle).length})`;
+
+const fig = document.getElementById('fig');
+const draw = () => {
+  const W = fig.clientWidth, H = fig.clientHeight, m = {l: W < 520 ? 60 : 76, r: 24, t: 24, b: 28};
+  const pts = analysees.filter(a => remise(a) != null);
+  if (!pts.length) { fig.innerHTML = ''; return; }
+  const lo = Math.max(-0.8, Math.min(-0.3, ...pts.map(remise))), hi = 0.1;
+  const x = v => m.l + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - m.l - m.r);
+  const rows = ['Béziers', 'Nîmes', 'Autres'], rowOf = a => rows.includes(a.ville) ? a.ville : 'Autres';
+  const rh = (H - m.t - m.b) / rows.length;
+  let s = `<rect x="${x(-0.15)}" y="${m.t - 16}" width="${x(0) - x(-0.15)}" height="${H - m.b - m.t + 16}" fill="var(--accbg)"/>`;
+  s += `<text x="${x(-0.075)}" y="${m.t - 5}" text-anchor="middle" style="fill:var(--acc);font-weight:600">à négocier</text>`;
+  s += `<line x1="${x(0)}" x2="${x(0)}" y1="${m.t - 16}" y2="${H - m.b}" stroke="var(--ink)" stroke-width="1"/>`;
+  const step = W < 520 ? 0.2 : 0.1;
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) s += `<text x="${x(v)}" y="${H - 6}" text-anchor="middle">${Math.round(v * 100)} %</text>`;
+  rows.forEach((r, i) => s += `<text x="0" y="${m.t + i * rh + rh / 2 + 4}" style="fill:var(--ink)">${r}</text>`);
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  pts.forEach(a => {
+    const i = rows.indexOf(rowOf(a)), cy = m.t + i * rh + rh * (0.3 + 0.5 * rnd());
+    const c = nego(a) ? 'var(--acc)' : opp(a) ? 'var(--ok)' : 'var(--mute)', hot = nego(a) || opp(a);
+    s += `<circle class="dot" data-id="${esc(a.id)}" cx="${x(remise(a))}" cy="${cy}" r="${hot ? 5.5 : 3.5}" fill="${c}" fill-opacity="${hot ? 1 : .35}"><title>${esc(a.ville)} · ${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)} → remise ${pct(remise(a))}</title></circle>`;
+  });
+  fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Remise nécessaire par annonce">${s}</svg>`;
+};
+const ro = new ResizeObserver(draw); ro.observe(fig);
+const aller = id => {
+  const a = D.find(d => d.id === id); if (!a) return;
+  st.vue = 'tout'; st.ville = ''; st.q = ''; st.plus[a.classement] = true;
+  document.getElementById('ville').value = ''; document.getElementById('q').value = ''; syncChips(); render();
+  const el = document.getElementById('c-' + id); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }
+};
+fig.addEventListener('click', e => { const id = e.target.closest('.dot')?.dataset.id; if (id) aller(id); });
+document.getElementById('podium').addEventListener('click', e => { const id = e.target.closest('[data-go]')?.dataset.go; if (id) aller(id); });
+
+const ts = d => d ? Date.parse(d) || 0 : 0;
+const keyTri = {ancien: a => -(jours(a) ?? -1), recent: a => (jours(a) ?? 1e9), remise: a => -(remise(a) ?? -9), cf: a => -(a.cf ?? -1e9), note: a => -(a.note ?? -1), rdt: a => -(a.rdt ?? -1), prix: a => a.prix};
+const jauge = a => {
+  if (a.pmax == null || !a.prix) return '';
+  const r = Math.max(0, Math.min(1, a.pmax / a.prix)), ok = a.pmax >= a.prix;
+  return `<div class="gauge"><div class="track"><div class="fill ${ok ? 'y' : nego(a) ? 'n' : ''}" style="width:${(r * 100).toFixed(0)}%"></div></div>
+    <div class="glab"><span>Prix max autofinancé <b>${eur(a.pmax)}</b></span><span>${ok ? 'déjà rentable' : 'remise ' + pct(remise(a))}</span></div></div>`;
+};
+const BADGES_CACHES = ['info manquante'];
 const carte = a => {
-  const hot = a.badges.includes('à négocier') || opp(a);
-  const bd = (a.nouvelle ? '<span class="bdg n">nouvelle</span>' : '') + a.badges.map(b => `<span class="bdg ${b === 'opportunité' || b === 'à négocier' ? 'o' : b === 'drapeau rouge' || b === 'loyer à vérifier' ? 'r' : ''}">${esc(b)}</span>`).join('');
-  const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${eur(a.pmax)}</b>prix max CF ≥ 0</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div></div>`;
-  return `<article class="card ${hot ? 'hot' : ''}" id="c-${esc(a.id)}">
-    <div class="where">${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}</div>
-    <div class="when">${anciennete(a)}</div>
-    <div class="what">${esc(a.pieces)} p · ${esc(a.surface)} m² · ${eur(a.prix)}</div>
-    ${nums}${bd ? `<div class="badges">${bd}</div>` : ''}
+  const cls = nego(a) ? 'hot' : opp(a) ? 'opp' : '';
+  const bd = (a.nouvelle ? '<span class="bdg g">nouvelle</span>' : '') + a.badges.filter(b => !BADGES_CACHES.includes(b)).map(b =>
+    `<span class="bdg ${b === 'à négocier' ? 'o' : b === 'opportunité' ? 'g' : b === 'drapeau rouge' || b === 'loyer à vérifier' ? 'r' : ''}">${esc(b)}</span>`).join('');
+  const facts = [a.dpe ? 'DPE ' + esc(a.dpe) : 'DPE ?', a.etage != null ? `${esc(a.etage)}e ét.` : null, a.tf ? `TF ${eur(a.tf)}` : 'TF ?',
+    a.copro ? `copro ${eur(a.copro)}/an` : null, a.loue ? 'loué' : null, a.loyer ? `loyer retenu ${eur(a.loyer)}` : null].filter(Boolean);
+  const nums = a.cf == null ? '' : `<div class="nums"><div><b class="${a.cf >= 0 ? 'pos' : 'neg'}">${Math.round(a.cf)} €</b>cash-flow/mois</div><div><b>${a.rdt == null ? '—' : (a.rdt * 100).toFixed(1).replace('.', ',') + ' %'}</b>rdt brut</div><div><b>${a.note == null ? '—' : Math.round(a.note)}</b>note /100</div></div>`;
+  return `<article class="card ${cls}" id="c-${esc(a.id)}">
+    <div class="top"><span>${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span><span class="src">${esc(a.site || '')}</span></div>
+    <div class="ttl">${esc(a.pieces)} p · ${esc(a.surface)} m²<span class="p">${eur(a.prix)}</span></div>
+    <div class="when">${anciennete(a)}${a.publiee ? ' · publiée le ' + fr(a.publiee) : ''}</div>
+    ${jauge(a)}${nums}
+    <div class="facts">${facts.map(f => `<span>${f}</span>`).join('')}</div>
+    ${bd ? `<div class="badges">${bd}</div>` : ''}
     <p class="raison">${esc(a.raison)}</p>
-    <div class="links">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">Voir l'annonce ↗</a>` : '<span class="na">lien absent</span>'}${a.fiche ? `<a href="${esc(a.fiche)}" target="_blank" rel="noopener">Fiche d'analyse</a>` : ''}</div>
     ${a.detail ? `<details class="detail"><summary>Fiche d'analyse détaillée</summary>${a.detail}</details>` : ''}
+    <div class="links">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">Voir l'annonce ↗</a>` : '<span class="na">lien absent</span>'}${a.fiche ? `<a href="${esc(a.fiche)}" target="_blank" rel="noopener">Fiche d'analyse</a>` : ''}</div>
   </article>`;
 };
 const render = () => {
   const q = st.q.toLowerCase();
-  let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id].join(' ').toLowerCase().includes(q)));
+  let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id, a.raison].join(' ').toLowerCase().includes(q)));
   if (st.vue === 'opp') L = L.filter(opp);
   if (st.vue === 'nouv') L = L.filter(a => a.nouvelle);
+  if (st.vue === 'loue') L = L.filter(a => a.loue && a.classement !== 'Retirée');
   if (st.vue === 'interet') L = L.filter(a => a.classement !== 'Retirée').filter(a => a.classement !== 'Poubelle' || opp(a) || a.badges.includes('prix bas') || a.nouvelle);
   L.sort((a, b) => keyTri[st.tri](a) - keyTri[st.tri](b));
   const html = ORDRE.map(c => {
     const G = L.filter(a => a.classement === c); if (!G.length) return '';
-    const lim = c === 'Poubelle' && !st.plus[c] ? 24 : 1e9;
-    return `<section><h3>${c} <small>${G.length}</small></h3><p class="why">${POURQUOI[c]}${st.vue === 'interet' && c === 'Poubelle' ? ' Ici : seulement celles au prix bas.' : ''}</p>
+    const lim = (c === 'Poubelle' || c === 'Retirée' || c === 'Non analysée') && !st.plus[c] ? 12 : 1e9;
+    return `<section><h3>${c} <small>${G.length}</small></h3><p class="why">${POURQUOI[c]}${st.vue === 'interet' && c === 'Poubelle' ? ' Ici : seulement les prix bas et les nouvelles.' : ''}</p>
       <div class="grid">${G.slice(0, lim).map(carte).join('')}</div>
       ${G.length > lim ? `<button class="chip more" data-plus="${c}">Afficher les ${G.length - lim} autres</button>` : ''}</section>`;
   }).join('');
@@ -203,6 +256,7 @@ const render = () => {
 };
 const syncChips = () => document.querySelectorAll('[data-vue]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vue === st.vue));
 document.querySelectorAll('[data-vue]').forEach(b => b.addEventListener('click', () => { st.vue = b.dataset.vue; syncChips(); render(); }));
+document.getElementById('btn-search').addEventListener('click', e => { const s = document.getElementById('search'); const on = !s.classList.contains('on'); s.classList.toggle('on', on); e.currentTarget.setAttribute('aria-pressed', on); if (on) document.getElementById('q').focus(); });
 document.getElementById('ville').addEventListener('change', e => { st.ville = e.target.value; render(); });
 document.getElementById('tri').addEventListener('change', e => { st.tri = e.target.value; render(); });
 document.getElementById('q').addEventListener('input', e => { st.q = e.target.value; render(); });
