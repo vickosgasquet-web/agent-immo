@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-68
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110598735.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/Wtg2YMUdOCVaWu-c_wYE3UP77zOrJjIatkiXfgkPZkfDSlbHxpA0MmipCc537ELv-6wCdEOQgPDtBT_e2diMLQ_x0090bgvqbRG5=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 21 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 69000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 21.0
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Venez découvrir ce charmant studio situé centre port, parfait pour
+    un premier achat ou un investissement locatif. Ce petit bijou vous attend au premier
+    étage d''une résidence avec piscine et ascenseur. Les atouts de ce studio : -
+    Superficie habitable de 21 m², idéale pour une utilisation optimisée de'
+hypotheses: {}
+evaluation: {}

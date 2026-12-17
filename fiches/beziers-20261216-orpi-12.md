@@ -1,13 +1,13 @@
 # Appartement 1 pièces 18 m² - Béziers — Béziers
 
-> **Poubelle** · Note **14/100** · Cash-flow après impôt **-121 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **Poubelle** · Note **19/100** · Cash-flow après impôt **-121 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t1-beziers-34500-779b0d58-fb30-4cee-8a86-2ef8cb3f8433/ · id `beziers-20261216-orpi-12`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-orpi-12.jpg)
 
 ## Résumé
 
-1. 1 pièce(s), 18.0 m², 35 000 € (1 944 €/m²), DPE inconnu, quartier inconnu.
+1. 1 pièce(s), 18.0 m², 35 000 € (1 944 €/m²), DPE D, quartier inconnu.
 2. Loyer retenu 252 €/mois → rendement brut 8,64 %, cash-flow -121 €/mois après impôt.
 3. Verdict : **Poubelle** — Bien occupé sans information sur le bail.
 
@@ -19,12 +19,12 @@
 | Stress | 0.0 |
 | Prix vs DVF | 0.0 |
 | Demande locative | 6.0 |
-| DPE et travaux | 0.0 |
+| DPE et travaux | 5.0 |
 | Dynamique ville | 6.0 |
 | Copropriété | 0.0 |
 | Liquidité | 2.0 |
 | Pénalités | 0.0 |
-| **Total** | **14.0 / 100** |
+| **Total** | **19.0 / 100** |
 
 ## Faits (annonce et sources)
 
@@ -42,7 +42,7 @@
 - pieces : 1
 - etage : **inconnu**
 - ascenseur : **inconnu**
-- dpe : **inconnu**
+- dpe : D
 - ges : **inconnu**
 - chauffage : individuel électrique
 - charges_copro_annuelles : **inconnu**
@@ -143,7 +143,6 @@ Meilleur régime : **LMNP réel** → cash-flow après impôt **-121,04 €/mois
 ## Questions à poser à l'agence / au vendeur
 - **Taxe foncière inconnue** : montant du dernier avis.
 - **Charges de copro inconnues** : montant annuel exact.
-- **DPE manquant** : classe énergie et GES, date du diagnostic.
 - Procès-verbaux des 3 dernières assemblées générales (travaux votés ou envisagés, impayés, procédures).
 - Montant réel des charges de copropriété (appel de fonds annuel) et part récupérable.
 - Montant de la dernière taxe foncière.

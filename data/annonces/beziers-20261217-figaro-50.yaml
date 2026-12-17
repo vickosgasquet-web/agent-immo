@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-50
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109425497.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/5rQbmgZSdt7JhdN4Y2pfWgmSsYCt2sXMC7aSFjsVDC-H8JYlNcZKMuRj9_gK1d8EC6JZBJgfYzqELhTU1DRxYMCpsfprm0laiYMNPA=rw-w940-h605-l80
+faits:
+  titre: Appartement 3 pièces 59 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 59.0
+  pieces: 3
+  etage: 1
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Fiche N°Id-EXP182565 : Cet appartement composé de 3 pièces et situé
+    au premier étage d''une copropriété n''attend que Vous ! - un grand hall d''accueil
+    - une chambre spacieuse - une belle pièce de vie - une cuisine fermée Quelques
+    rafraichissements sont à prévoir pour redonner un éclat à ce logement ag'
+hypotheses: {}
+evaluation: {}

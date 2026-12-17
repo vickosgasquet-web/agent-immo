@@ -1,0 +1,45 @@
+id: beziers-20261217-figaro-55
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-105727571.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/NBzOSkET3JNdnbvufsYFLCLt7xuAswkOZEpPbhST_ZtDloj9rHPuTMdtSbCicS3llQ2Bptz6CfCDTpct_k-psay_MHi7C8jSIkXb1g=rw-w940-h605-l80
+faits:
+  titre: Appartement 3 pièces 67 m² - Cazouls-lès-Béziers
+  ville: Cazouls-lès-Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 85000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 67.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. Iad France - Marion Aydin vous propose : EXCLUSIVITE
+    / APPARTEMENT / T3 AVEC GARAGE ET CELLIER | CAZOULS-LÈS-BÉZIERS Découvrez au cOEur
+    du village, cet appartement T3 de 67 m², idéalement situé dans un petit immeuble
+    de seulement deux logements. Ce bien conjugue le charme de la vie de village et
+    d'
+hypotheses: {}
+evaluation: {}

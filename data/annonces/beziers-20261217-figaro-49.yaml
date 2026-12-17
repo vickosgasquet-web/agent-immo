@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-49
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109444101.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/HYE5ZsOgs79HwkeNlrbFQ4QVgaAaiZQeQQ0k0R5mE8FaCt1TeyMgvATi5JYMbfda-m3hdgLHxnVxRUbnf2lWSTizI4qs_FDCALLAEUE=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 25.8 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 50000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 25.8
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 552.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Exclusivité. Vendu Loué Laissez-vous séduire par cet appartement T2
+    de 25,80 m2 Carrez, idéalement niché au premier étage d'un immeuble de caractère
+    situé à l'angle stratégique du 2B boulevard de la Liberté et du 46 avenue Saint-Saëns.
+    Grace à son emplacement d'angle traversant, ce bien bénéficie d'une belle l
+hypotheses: {}
+evaluation: {}

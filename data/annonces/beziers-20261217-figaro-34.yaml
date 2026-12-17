@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-34
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107860455.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/N2MtIxq_OmSW4XKzYAS5w8x-1-fUBeN57EbeosMI2EFbEEaEs-68ccAJyxN8CceENRuRWkJEaQa7ft_pRquBhDICy5C0m6tphZ2wVXhjsAFtvlxfGwE=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 24.76 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 77690.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 24.76
+  pieces: 1
+  etage: 1
+  ascenseur: false
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 555.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '1000% IMMOBILIER vous propose en BAISSE DE PRIX un appartement 4 couchages
+    de 24.76m2 à 450 mètres du centre-ville, des plages et 200 mètres du port. Au
+    1ème étage (sans ascenseur), comprenant : une entrée, une salle d''eau/wc, un
+    séjour/cuisine/loggia. Résidence entièrement sécurisée, au calme avec'
+hypotheses: {}
+evaluation: {}

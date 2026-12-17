@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-32
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108702759.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/23xUtG_5Lp3-cxD7d1gL4GAs80vK_Zij_dS2ApZcaFLForHPCmw1aL94-ypcz1lPyxyUCyADUjUjrGHKwVX6RIkmDqlzUhy4jfZWrQ=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 25.31 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 83000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 25.31
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 800.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: SUR CAP D'AGDE - QUARTIER VIEUX PORT - STUDIO CABINE - Surface habitable
+    de 25,31 m2 loi carrez + loggia de 4,48 m2 annexée au séjour, à proximité de la
+    plagette, des restaurants et commerces et des falaises. QUARTIER CALME. Appartement
+    rénové avec goût, très lumineux, composé d'une entrée, d'un séj
+hypotheses: {}
+evaluation: {}

@@ -295,7 +295,8 @@
    "doublons_possibles": [
     "beziers-20261201-018",
     "beziers-20261201-065",
-    "beziers-20261201-084"
+    "beziers-20261201-084",
+    "beziers-20261217-figaro-27"
    ],
    "evenements": [
     {
@@ -1594,7 +1595,10 @@
     58
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-12",
+    "beziers-20261217-figaro-56"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -1643,7 +1647,10 @@
     58
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-50",
+    "beziers-20261217-figaro-53"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -2198,7 +2205,8 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261201-043"
+    "beziers-20261201-043",
+    "beziers-20261217-figaro-29"
    ],
    "evenements": [
     {
@@ -2351,7 +2359,8 @@
     "beziers-20261204-012",
     "beziers-20261214-044",
     "beziers-20261214-059",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -2398,7 +2407,9 @@
     47
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-60"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -2553,7 +2564,8 @@
     "beziers-20261204-012",
     "beziers-20261214-015",
     "beziers-20261214-044",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -2910,7 +2922,10 @@
     60
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-50",
+    "beziers-20261217-figaro-53"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -3056,7 +3071,8 @@
     "beziers-20261204-014",
     "beziers-20261214-019",
     "beziers-20261214-044",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -3251,7 +3267,9 @@
     55
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-27"
+   ],
    "evenements": [
     {
      "date": "2026-12-01",
@@ -3494,7 +3512,8 @@
     "beziers-20261201-088",
     "beziers-20261204-038",
     "beziers-20261214-019",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -3597,7 +3616,8 @@
     "beziers-20261214-019",
     "beziers-20261214-044",
     "beziers-20261214-059",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -3828,7 +3848,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261201-053",
-    "beziers-20261214-031"
+    "beziers-20261214-031",
+    "beziers-20261217-figaro-65"
    ],
    "evenements": [
     {
@@ -3922,7 +3943,8 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261204-025"
+    "beziers-20261204-025",
+    "beziers-20261217-figaro-11"
    ],
    "evenements": [
     {
@@ -4020,7 +4042,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261201-082",
-    "beziers-20261216-figaro-82"
+    "beziers-20261216-figaro-82",
+    "beziers-20261217-figaro-01"
    ],
    "evenements": [
     {
@@ -4067,7 +4090,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261201-081",
-    "beziers-20261216-figaro-82"
+    "beziers-20261216-figaro-82",
+    "beziers-20261217-figaro-01"
    ],
    "evenements": [
     {
@@ -4369,7 +4393,8 @@
     "beziers-20261214-019",
     "beziers-20261214-044",
     "beziers-20261214-059",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -4471,7 +4496,8 @@
     "beziers-20261204-012",
     "beziers-20261214-015",
     "beziers-20261214-044",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -5576,7 +5602,9 @@
     "beziers-20261202-002",
     "beziers-20261214-015",
     "beziers-20261216-figaro-31",
-    "beziers-20261216-figaro-82"
+    "beziers-20261216-figaro-82",
+    "beziers-20261217-figaro-01",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -6082,7 +6110,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261204-024",
-    "beziers-20261216-figaro-17"
+    "beziers-20261216-figaro-17",
+    "beziers-20261217-figaro-45"
    ],
    "evenements": [
     {
@@ -6235,7 +6264,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261201-079",
-    "beziers-20261216-figaro-76"
+    "beziers-20261216-figaro-76",
+    "beziers-20261217-figaro-11"
    ],
    "evenements": [
     {
@@ -7085,7 +7115,8 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261216-figaro-82"
+    "beziers-20261216-figaro-82",
+    "beziers-20261217-figaro-01"
    ],
    "evenements": [
     {
@@ -7642,7 +7673,8 @@
     "beziers-20261201-082",
     "beziers-20261202-002",
     "beziers-20261204-012",
-    "beziers-20261216-figaro-82"
+    "beziers-20261216-figaro-82",
+    "beziers-20261217-figaro-01"
    ],
    "evenements": [
     {
@@ -7845,7 +7877,8 @@
     "beziers-20261201-088",
     "beziers-20261204-038",
     "beziers-20261214-059",
-    "beziers-20261214-061"
+    "beziers-20261214-061",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -9086,7 +9119,8 @@
     "beziers-20261201-088",
     "beziers-20261202-002",
     "beziers-20261214-059",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -9184,7 +9218,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261204-001",
-    "beziers-20261204-020"
+    "beziers-20261204-020",
+    "beziers-20261217-figaro-55"
    ],
    "evenements": [
     {
@@ -9230,7 +9265,9 @@
     35
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-58"
+   ],
    "evenements": [
     {
      "date": "2026-12-14",
@@ -9821,7 +9858,8 @@
     "beziers-20261202-002",
     "beziers-20261214-019",
     "beziers-20261214-044",
-    "beziers-20261216-figaro-31"
+    "beziers-20261216-figaro-31",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -10074,7 +10112,14 @@
    "doublons_possibles": [
     "beziers-20261216-figaro-110",
     "beziers-20261216-figaro-12",
-    "beziers-20261216-figaro-73"
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-31",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-67"
    ],
    "evenements": [
     {
@@ -10121,7 +10166,10 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261216-figaro-113"
+    "beziers-20261216-figaro-113",
+    "beziers-20261217-figaro-28",
+    "beziers-20261217-figaro-57",
+    "beziers-20261217-figaro-69"
    ],
    "evenements": [
     {
@@ -10220,7 +10268,12 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261216-figaro-110",
-    "beziers-20261216-figaro-12"
+    "beziers-20261216-figaro-12",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-37",
+    "beziers-20261217-figaro-54",
+    "beziers-20261217-figaro-66",
+    "beziers-20261217-figaro-68"
    ],
    "evenements": [
     {
@@ -10269,7 +10322,8 @@
    "doublons_possibles": [
     "beziers-20261216-figaro-104",
     "beziers-20261216-figaro-111",
-    "beziers-20261216-figaro-32"
+    "beziers-20261216-figaro-32",
+    "beziers-20261217-figaro-59"
    ],
    "evenements": [
     {
@@ -10366,7 +10420,8 @@
    "doublons_possibles": [
     "beziers-20261216-figaro-102",
     "beziers-20261216-figaro-111",
-    "beziers-20261216-figaro-32"
+    "beziers-20261216-figaro-32",
+    "beziers-20261217-figaro-59"
    ],
    "evenements": [
     {
@@ -10417,7 +10472,9 @@
     20
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-30"
+   ],
    "evenements": [
     {
      "date": "2026-12-16",
@@ -10464,7 +10521,10 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261216-figaro-12"
+    "beziers-20261216-figaro-12",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-61",
+    "beziers-20261217-figaro-67"
    ],
    "evenements": [
     {
@@ -10565,7 +10625,10 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261202-003",
-    "beziers-20261216-figaro-73"
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-61",
+    "beziers-20261217-figaro-63"
    ],
    "evenements": [
     {
@@ -10616,7 +10679,13 @@
     "beziers-20261216-figaro-07",
     "beziers-20261216-figaro-101",
     "beziers-20261216-figaro-106",
-    "beziers-20261216-figaro-12"
+    "beziers-20261216-figaro-12",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-37",
+    "beziers-20261217-figaro-54",
+    "beziers-20261217-figaro-67"
    ],
    "evenements": [
     {
@@ -10665,7 +10734,9 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261216-figaro-102",
-    "beziers-20261216-figaro-104"
+    "beziers-20261216-figaro-104",
+    "beziers-20261217-figaro-59",
+    "beziers-20261217-figaro-63"
    ],
    "evenements": [
     {
@@ -10713,7 +10784,8 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261216-figaro-08"
+    "beziers-20261216-figaro-08",
+    "beziers-20261217-figaro-28"
    ],
    "evenements": [
     {
@@ -10759,7 +10831,9 @@
     28
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-63"
+   ],
    "evenements": [
     {
      "date": "2026-12-16",
@@ -10854,7 +10928,11 @@
     "beziers-20261216-figaro-07",
     "beziers-20261216-figaro-101",
     "beziers-20261216-figaro-106",
-    "beziers-20261216-figaro-110"
+    "beziers-20261216-figaro-110",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-54",
+    "beziers-20261217-figaro-67"
    ],
    "evenements": [
     {
@@ -11304,7 +11382,8 @@
     "beziers-20261204-012",
     "beziers-20261214-015",
     "beziers-20261214-044",
-    "beziers-20261214-059"
+    "beziers-20261214-059",
+    "beziers-20261217-figaro-48"
    ],
    "evenements": [
     {
@@ -11882,7 +11961,9 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261216-figaro-63"
+    "beziers-20261216-figaro-63",
+    "beziers-20261217-figaro-13",
+    "beziers-20261217-figaro-49"
    ],
    "evenements": [
     {
@@ -11936,7 +12017,8 @@
    "doublons_possibles": [
     "beziers-20261216-figaro-59",
     "beziers-20261216-figaro-67",
-    "beziers-20261216-figaro-83"
+    "beziers-20261216-figaro-83",
+    "beziers-20261217-figaro-13"
    ],
    "evenements": [
     {
@@ -12032,7 +12114,9 @@
     29
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-41"
+   ],
    "evenements": [
     {
      "date": "2026-12-16",
@@ -12078,7 +12162,8 @@
    ],
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
-    "beziers-20261216-figaro-59"
+    "beziers-20261216-figaro-59",
+    "beziers-20261217-figaro-49"
    ],
    "evenements": [
     {
@@ -12175,7 +12260,8 @@
    "doublons_possibles": [
     "beziers-20261201-085",
     "beziers-20261204-021",
-    "beziers-20261216-orpi-01"
+    "beziers-20261216-orpi-01",
+    "beziers-20261217-figaro-65"
    ],
    "evenements": [
     {
@@ -12225,7 +12311,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261216-figaro-60",
-    "beziers-20261216-figaro-83"
+    "beziers-20261216-figaro-83",
+    "beziers-20261217-figaro-13"
    ],
    "evenements": [
     {
@@ -12275,7 +12362,8 @@
    "doublons_possibles": [
     "beziers-20261216-figaro-74",
     "beziers-20261216-figaro-88",
-    "beziers-20261216-orpi-12"
+    "beziers-20261216-orpi-12",
+    "beziers-20261217-figaro-20"
    ],
    "evenements": [
     {
@@ -12422,7 +12510,14 @@
    "doublons_possibles": [
     "beziers-20261216-figaro-07",
     "beziers-20261216-figaro-106",
-    "beziers-20261216-figaro-108"
+    "beziers-20261216-figaro-108",
+    "beziers-20261217-figaro-31",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-61",
+    "beziers-20261217-figaro-67"
    ],
    "evenements": [
     {
@@ -12518,7 +12613,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261201-079",
-    "beziers-20261204-025"
+    "beziers-20261204-025",
+    "beziers-20261217-figaro-11"
    ],
    "evenements": [
     {
@@ -12820,7 +12916,8 @@
     "beziers-20261201-081",
     "beziers-20261201-082",
     "beziers-20261214-004",
-    "beziers-20261214-015"
+    "beziers-20261214-015",
+    "beziers-20261217-figaro-01"
    ],
    "evenements": [
     {
@@ -12870,7 +12967,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261216-figaro-60",
-    "beziers-20261216-figaro-67"
+    "beziers-20261216-figaro-67",
+    "beziers-20261217-figaro-13"
    ],
    "evenements": [
     {
@@ -12964,7 +13062,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261216-figaro-68",
-    "beziers-20261216-figaro-74"
+    "beziers-20261216-figaro-74",
+    "beziers-20261217-figaro-20"
    ],
    "evenements": [
     {
@@ -13013,7 +13112,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261214-040",
-    "beziers-20261216-figaro-17"
+    "beziers-20261216-figaro-17",
+    "beziers-20261217-figaro-64"
    ],
    "evenements": [
     {
@@ -13395,11 +13495,10 @@
     "ecart_dvf": 0.18,
     "infos_manquantes": [
      "charges de copropriété",
-     "DPE",
      "taxe foncière"
     ],
     "loyer_retenu": 252,
-    "note": 14.0,
+    "note": 19.0,
     "prix_max_cf0": 13144,
     "raison": "Bien occupé sans information sur le bail.",
     "rendement_brut": 0.0864
@@ -13553,7 +13652,9 @@
     17
    ],
    "derniere_vue": "2026-12-17",
-   "doublons_possibles": [],
+   "doublons_possibles": [
+    "beziers-20261217-figaro-21"
+   ],
    "evenements": [
     {
      "date": "2026-12-17",
@@ -13753,7 +13854,8 @@
     "beziers-20261216-figaro-59",
     "beziers-20261216-figaro-60",
     "beziers-20261216-figaro-67",
-    "beziers-20261216-figaro-83"
+    "beziers-20261216-figaro-83",
+    "beziers-20261217-figaro-49"
    ],
    "evenements": [
     {
@@ -13848,7 +13950,8 @@
    "derniere_vue": "2026-12-17",
    "doublons_possibles": [
     "beziers-20261216-figaro-68",
-    "beziers-20261216-figaro-88"
+    "beziers-20261216-figaro-88",
+    "beziers-20261217-figaro-21"
    ],
    "evenements": [
     {
@@ -14104,6 +14207,2096 @@
     "https://immobilier.lefigaro.fr/annonces/annonce-111664585.html"
    ],
    "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-26": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -362.3,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.09,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 322,
+    "note": 20.0,
+    "prix_max_cf0": 17596,
+    "raison": "Cash-flow -362 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0466
+   },
+   "cle": [
+    "34032",
+    1,
+    23
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-101",
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-37",
+    "beziers-20261217-figaro-67"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 83000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 83000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109840043.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-27": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -242.74,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.062,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 522,
+    "note": 29.7,
+    "prix_max_cf0": 36077,
+    "raison": "Cash-flow -243 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0785
+   },
+   "cle": [
+    "34032",
+    3,
+    55
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-006",
+    "beziers-20261201-065"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 79900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 79900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110834917.html"
+   ],
+   "ville": "Vias"
+  },
+  "beziers-20261217-figaro-28": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -373.13,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.477,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 256,
+    "note": 21.0,
+    "prix_max_cf0": 10644,
+    "raison": "Cash-flow -373 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0394
+   },
+   "cle": [
+    "34032",
+    1,
+    18
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-08",
+    "beziers-20261216-figaro-113"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 78000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 78000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107647743.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261217-figaro-29": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -359.76,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 36.0 m² incohérente avec 3 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 0.556,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 342,
+    "note": 20.0,
+    "prix_max_cf0": 22054,
+    "raison": "Cash-flow -360 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0472
+   },
+   "cle": [
+    "34032",
+    3,
+    36
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-044"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 87000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 87000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107537767.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261217-figaro-30": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -428.37,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "surface 21.18 m² incohérente avec 2 pièce(s) : vérifier la surface Carrez"
+    ],
+    "ecart_dvf": 1.206,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 238,
+    "note": 21.0,
+    "prix_max_cf0": 7670,
+    "raison": "Cash-flow -428 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0336
+   },
+   "cle": [
+    "34032",
+    2,
+    21
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-105"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 85000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 85000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109607415.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-31": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -368.31,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.079,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 350,
+    "note": 21.0,
+    "prix_max_cf0": 23511,
+    "raison": "Cash-flow -368 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0467
+   },
+   "cle": [
+    "34032",
+    1,
+    25
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-36"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 90000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 90000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110302653.html"
+   ],
+   "ville": "Serignan"
+  },
+  "beziers-20261217-figaro-32": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -348.79,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.899,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 354,
+    "note": 21.0,
+    "prix_max_cf0": 20039,
+    "raison": "Cash-flow -349 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0513
+   },
+   "cle": [
+    "34032",
+    1,
+    25
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-31",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-67"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 83000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 83000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-108702759.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-33": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -262.45,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.81,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 294,
+    "note": 15.0,
+    "prix_max_cf0": 17625,
+    "raison": "Cash-flow -262 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0543
+   },
+   "cle": [
+    "34032",
+    1,
+    21
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261217-figaro-54",
+    "beziers-20261217-figaro-57",
+    "beziers-20261217-figaro-68"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 65000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 65000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110173407.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-34": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -304.72,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.822,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 346,
+    "note": 21.0,
+    "prix_max_cf0": 22681,
+    "raison": "Cash-flow -305 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0535
+   },
+   "cle": [
+    "34032",
+    1,
+    25
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-108",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-61",
+    "beziers-20261217-figaro-67"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 77690.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 77690.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107860455.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261217-figaro-35": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -396.65,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.166,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 336,
+    "note": 19.0,
+    "prix_max_cf0": 18394,
+    "raison": "Cash-flow -397 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0448
+   },
+   "cle": [
+    "34032",
+    1,
+    24
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-31",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-36"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 90000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 90000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110834517.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261217-figaro-36": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -316.36,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.877,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 342,
+    "note": 20.0,
+    "prix_max_cf0": 22126,
+    "raison": "Cash-flow -316 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0519
+   },
+   "cle": [
+    "34032",
+    1,
+    24
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-31",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-35",
+    "beziers-20261217-figaro-61",
+    "beziers-20261217-figaro-67"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 79240.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 79240.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-106576993.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-37": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -404.43,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.401,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 303,
+    "note": 20.0,
+    "prix_max_cf0": 16992,
+    "raison": "Cash-flow -404 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0404
+   },
+   "cle": [
+    "34032",
+    1,
+    22
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-101",
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-66"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 90000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 90000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-106943869.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261217-figaro-38": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -88.46,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.3,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 380,
+    "note": 35.0,
+    "prix_max_cf0": 26029,
+    "raison": "Cash-flow -88 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1086
+   },
+   "cle": [
+    "34032",
+    3,
+    40
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 42000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 42000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-112087233.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-39": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -48.62,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 830,
+    "drapeaux_rouges": [
+     "DPE G : location interdite depuis 2025"
+    ],
+    "ecart_dvf": -0.231,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 276,
+    "note": 29.3,
+    "prix_max_cf0": 16932,
+    "raison": "DPE G : décote vs DVF insuffisante (ou travaux pour atteindre E non chiffrés).",
+    "rendement_brut": 0.1286
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261217-figaro-24",
+    "beziers-20261217-figaro-40"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 25709.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 25709.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-112071759.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-40": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -61.61,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 724,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.092,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 274,
+    "note": 31.5,
+    "prix_max_cf0": 15530,
+    "raison": "Résidence de services en bail commercial : hors stratégie.",
+    "rendement_brut": 0.1236
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261217-figaro-39"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 26653.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 26653.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111806745.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-41": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -99.45,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.031,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 420,
+    "note": 22.9,
+    "prix_max_cf0": 31047,
+    "raison": "Cash-flow -99 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1029
+   },
+   "cle": [
+    "34032",
+    1,
+    30
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-62"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 49000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 49000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-100864289.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-42": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": 30.84,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 248,
+    "drapeaux_rouges": [
+     "Rénovation complète annoncée : hors stratégie (travaux légers uniquement).",
+     "prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)"
+    ],
+    "ecart_dvf": -0.35,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 489,
+    "note": 52.6,
+    "prix_max_cf0": 27151,
+    "raison": "Note 53/100 < 55.",
+    "rendement_brut": 0.2667
+   },
+   "cle": [
+    "34032",
+    3,
+    51
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 22000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 22000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111664577.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-44": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "à négocier",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -16.78,
+    "classement": "À surveiller",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [
+     "prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)"
+    ],
+    "ecart_dvf": -0.478,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 613,
+    "note": 40.0,
+    "prix_max_cf0": 51968,
+    "raison": "À négocier : cash-flow ≥ 0 si achat ≤ 51 968 € (-6% vs affiché) ; note 40/100 ; infos manquantes : charges de copropriété, DPE, taxe foncière.",
+    "rendement_brut": 0.1337
+   },
+   "cle": [
+    "34032",
+    2,
+    59
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 55000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 55000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-105783793.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-45": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -187.56,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 852,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.234,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 338,
+    "note": 22.0,
+    "prix_max_cf0": 21138,
+    "raison": "Cash-flow -188 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0739
+   },
+   "cle": [
+    "34032",
+    2,
+    30
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261204-022"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 55000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 55000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-72171646.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-46": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr).",
+     "Opportunité : 26% sous la médiane DVF, 0.4 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante",
+     "drapeau rouge"
+    ],
+    "cashflow": -148.35,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 412,
+    "drapeaux_rouges": [
+     "surface 68.0 m² incohérente avec 2 pièce(s) : vérifier la surface Carrez",
+     "prix/m² < 50 % de la médiane DVF : vérifier (arnaque, état, occupation, viager ?)"
+    ],
+    "ecart_dvf": -0.259,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 664,
+    "note": 35.0,
+    "prix_max_cf0": 24203,
+    "raison": "Cash-flow -148 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1626
+   },
+   "cle": [
+    "34032",
+    2,
+    68
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 49000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 49000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107007303.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-48": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -302.72,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.122,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 495,
+    "note": 21.0,
+    "prix_max_cf0": 35353,
+    "raison": "Cash-flow -303 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.066
+   },
+   "cle": [
+    "34032",
+    2,
+    44
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-047",
+    "beziers-20261201-051",
+    "beziers-20261201-070",
+    "beziers-20261201-072",
+    "beziers-20261201-088",
+    "beziers-20261202-002",
+    "beziers-20261204-012",
+    "beziers-20261214-019",
+    "beziers-20261214-044",
+    "beziers-20261214-059",
+    "beziers-20261216-figaro-31"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 90000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 90000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109081861.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-49": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -186.74,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.091,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 290,
+    "note": 22.6,
+    "prix_max_cf0": 16289,
+    "raison": "Bien occupé sans information sur le bail.",
+    "rendement_brut": 0.0697
+   },
+   "cle": [
+    "34032",
+    2,
+    26
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-59",
+    "beziers-20261216-figaro-63",
+    "beziers-20261217-figaro-13"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 50000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 50000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109444101.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-50": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -83.64,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.335,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 560,
+    "note": 31.0,
+    "prix_max_cf0": 44897,
+    "raison": "Cash-flow -84 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1121
+   },
+   "cle": [
+    "34032",
+    3,
+    59
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-033",
+    "beziers-20261201-058"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 60000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 60000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109425497.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-52": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Opportunité : 33% sous la médiane DVF, 1.4 km du centre, peu de travaux annoncés (QPV et état à vérifier)."
+    ],
+    "badges": [
+     "opportunité",
+     "info manquante"
+    ],
+    "cashflow": -142.02,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 1406,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.327,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 712,
+    "note": 30.0,
+    "prix_max_cf0": 59360,
+    "raison": "Cash-flow -142 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1006
+   },
+   "cle": [
+    "34032",
+    3,
+    80
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 85000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 85000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109651809.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-53": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -234.54,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.007,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 560,
+    "note": 27.4,
+    "prix_max_cf0": 31296,
+    "raison": "Cash-flow -235 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0954
+   },
+   "cle": [
+    "34032",
+    3,
+    59
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-033",
+    "beziers-20261201-058",
+    "beziers-20261217-figaro-50"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 70500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 70500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-108415299.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-54": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -270.8,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.804,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 308,
+    "note": 18.0,
+    "prix_max_cf0": 19116,
+    "raison": "Cash-flow -271 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0544
+   },
+   "cle": [
+    "34032",
+    1,
+    22
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-12",
+    "beziers-20261217-figaro-33",
+    "beziers-20261217-figaro-68"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 68000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 68000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107844945.html"
+   ],
+   "ville": "Pezenas"
+  },
+  "beziers-20261217-figaro-55": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -178.12,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.182,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 636,
+    "note": 35.0,
+    "prix_max_cf0": 52844,
+    "raison": "Cash-flow -178 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0899
+   },
+   "cle": [
+    "34032",
+    3,
+    67
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 85000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 85000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-105727571.html"
+   ],
+   "ville": "Cazouls-lès-Béziers"
+  },
+  "beziers-20261217-figaro-56": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "prix bas",
+     "info manquante"
+    ],
+    "cashflow": -106.71,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.203,
+    "infos_manquantes": [
+     "charges de copropriété"
+    ],
+    "loyer_retenu": 613,
+    "note": 33.0,
+    "prix_max_cf0": 47164,
+    "raison": "Cash-flow -107 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.1132
+   },
+   "cle": [
+    "34032",
+    2,
+    59
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-032"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 65000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 65000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-107525533.html"
+   ],
+   "ville": "Pezenas"
+  },
+  "beziers-20261217-figaro-57": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -294.28,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.99,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 287,
+    "note": 21.0,
+    "prix_max_cf0": 16877,
+    "raison": "Cash-flow -294 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0492
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-08",
+    "beziers-20261216-figaro-58",
+    "beziers-20261217-figaro-33",
+    "beziers-20261217-figaro-68",
+    "beziers-20261217-figaro-69"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 70000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 70000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110107579.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261217-figaro-58": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -280.56,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.259,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 394,
+    "note": 15.0,
+    "prix_max_cf0": 29339,
+    "raison": "Cash-flow -281 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0591
+   },
+   "cle": [
+    "34032",
+    2,
+    35
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261214-047"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 79990.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 79990.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-104771661.html"
+   ],
+   "ville": "Pezenas"
+  },
+  "beziers-20261217-figaro-59": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -254.47,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.537,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 392,
+    "note": 17.0,
+    "prix_max_cf0": 28063,
+    "raison": "Cash-flow -254 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0636
+   },
+   "cle": [
+    "34032",
+    1,
+    28
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-102",
+    "beziers-20261216-figaro-104",
+    "beziers-20261216-figaro-111",
+    "beziers-20261217-figaro-63"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 74000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 74000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111987581.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-60": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -300.79,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.275,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 446,
+    "note": 15.0,
+    "prix_max_cf0": 27222,
+    "raison": "Cash-flow -301 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0691
+   },
+   "cle": [
+    "34032",
+    3,
+    47
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261201-048"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 77500.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 77500.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-111762727.html"
+   ],
+   "ville": "Agde"
+  },
+  "beziers-20261217-figaro-61": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -251.56,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.61,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 350,
+    "note": 18.0,
+    "prix_max_cf0": 23586,
+    "raison": "Cash-flow -252 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0609
+   },
+   "cle": [
+    "34032",
+    1,
+    25
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-108",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-67"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110806361.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-62": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -376.82,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.397,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 287,
+    "note": 14.0,
+    "prix_max_cf0": 16875,
+    "raison": "Cash-flow -377 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0406
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261217-figaro-66",
+    "beziers-20261217-figaro-69"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 84900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 84900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109202283.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261217-figaro-63": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -284.89,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.677,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 378,
+    "note": 15.0,
+    "prix_max_cf0": 26566,
+    "raison": "Cash-flow -285 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0582
+   },
+   "cle": [
+    "34032",
+    1,
+    27
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-108",
+    "beziers-20261216-figaro-111",
+    "beziers-20261217-figaro-59"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 78000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 78000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110941233.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-64": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -383.85,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.763,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 315,
+    "note": 20.0,
+    "prix_max_cf0": 20708,
+    "raison": "Cash-flow -384 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.042
+   },
+   "cle": [
+    "34032",
+    2,
+    28
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-92"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 90000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 90000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110471223.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-65": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut.",
+     "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -138.05,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": 723,
+    "drapeaux_rouges": [],
+    "ecart_dvf": -0.027,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE"
+    ],
+    "loyer_retenu": 450,
+    "note": 22.6,
+    "prix_max_cf0": 35073,
+    "raison": "Cash-flow -138 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.09
+   },
+   "cle": [
+    "34032",
+    2,
+    40
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-65"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 60000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 60000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-94665747.html"
+   ],
+   "ville": "Béziers"
+  },
+  "beziers-20261217-figaro-66": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -372.69,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.34,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 294,
+    "note": 15.0,
+    "prix_max_cf0": 17622,
+    "raison": "Cash-flow -373 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0416
+   },
+   "cle": [
+    "34032",
+    1,
+    21
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-101",
+    "beziers-20261217-figaro-37",
+    "beziers-20261217-figaro-62",
+    "beziers-20261217-figaro-69"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 84900.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 84900.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-109589743.html"
+   ],
+   "ville": "Valras-Plage"
+  },
+  "beziers-20261217-figaro-67": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -293.06,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.817,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "DPE",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 336,
+    "note": 15.0,
+    "prix_max_cf0": 22093,
+    "raison": "Cash-flow -293 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0538
+   },
+   "cle": [
+    "34032",
+    1,
+    24
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-07",
+    "beziers-20261216-figaro-106",
+    "beziers-20261216-figaro-110",
+    "beziers-20261216-figaro-12",
+    "beziers-20261216-figaro-73",
+    "beziers-20261217-figaro-26",
+    "beziers-20261217-figaro-32",
+    "beziers-20261217-figaro-34",
+    "beziers-20261217-figaro-36",
+    "beziers-20261217-figaro-61"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 75000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 75000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110941235.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-68": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -284.61,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 0.916,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 294,
+    "note": 21.0,
+    "prix_max_cf0": 17618,
+    "raison": "Cash-flow -285 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0511
+   },
+   "cle": [
+    "34032",
+    1,
+    21
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-101",
+    "beziers-20261217-figaro-33",
+    "beziers-20261217-figaro-54",
+    "beziers-20261217-figaro-57",
+    "beziers-20261217-figaro-69"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 69000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 69000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-110598735.html"
+   ],
+   "ville": "Le cap d'agde"
+  },
+  "beziers-20261217-figaro-69": {
+   "analyse": {
+    "alertes": [
+     "Demande quartier non évaluée : 1/5 par défaut."
+    ],
+    "badges": [
+     "info manquante"
+    ],
+    "cashflow": -348.27,
+    "classement": "Poubelle",
+    "date": "2026-12-17",
+    "distance_centre_m": null,
+    "drapeaux_rouges": [],
+    "ecart_dvf": 1.292,
+    "infos_manquantes": [
+     "charges de copropriété",
+     "taxe foncière"
+    ],
+    "loyer_retenu": 280,
+    "note": 20.0,
+    "prix_max_cf0": 16130,
+    "raison": "Cash-flow -348 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0425
+   },
+   "cle": [
+    "34032",
+    1,
+    20
+   ],
+   "derniere_vue": "2026-12-17",
+   "doublons_possibles": [
+    "beziers-20261216-figaro-08",
+    "beziers-20261217-figaro-57",
+    "beziers-20261217-figaro-62",
+    "beziers-20261217-figaro-66",
+    "beziers-20261217-figaro-68"
+   ],
+   "evenements": [
+    {
+     "date": "2026-12-17",
+     "prix": 79000.0,
+     "statut": "nouvelle"
+    }
+   ],
+   "premiere_vue": "2026-12-17",
+   "prix": 79000.0,
+   "statut": "nouvelle",
+   "urls": [
+    "https://immobilier.lefigaro.fr/annonces/annonce-108132735.html"
+   ],
+   "ville": "Agde"
   },
   "lattes-20261201-001": {
    "analyse": {

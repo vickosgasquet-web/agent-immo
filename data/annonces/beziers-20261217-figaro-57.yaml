@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-57
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110107579.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/9VjOlBJeuulE0dvUsas6SZwUIxGWmwOnFx3dIVcp3mFvaYnoMaWuuItmbERX14SUPZealdvWXwFxeP9ZIQKkW0UvIQjJt6Pae_gF=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 20.5 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 70000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.5
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'CAP D''AGDE : À seulement 200 m de la plage, quartier calme et recherché
+    ! Découvrez ce studio cabine de 20,5 m² au 1er étage avec ascenseur dans une résidence
+    avec jardin et piscine. Il propose d''une pièce de vie avec cuisine équipée, un
+    coin nuit et une salle d''eau avec WC. Idéal pour un pied-à-ter'
+hypotheses: {}
+evaluation: {}

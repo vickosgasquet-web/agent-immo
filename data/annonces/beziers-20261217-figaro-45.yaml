@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-45
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-72171646.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/RtKaCd8ae0u8sy6Q7vp-m94StHYCKVVDDM1_bx9qeZjL5ys7jvHSuWs7JGWSzh8QK2pHOznQ-9Lsk4zF6HZV7EHs2gOpocJ6KD5qag=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 30.07 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.348344
+  lon: 3.21975
+  prix: 55000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30.07
+  pieces: 2
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 650.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Votre agence Laforêt Béziers vous propose cet appartement, d''une
+    superficie de 30,07m², situé au sein d''une résidence séniors, avenue Clémenceau,
+    à deux pas du centre-ville de Béziers. Caractéristiques de l''appartement : -1
+    Place de parking privée en souterrain - Terrasse de 7m² - Résidence sécu'
+hypotheses: {}
+evaluation: {}

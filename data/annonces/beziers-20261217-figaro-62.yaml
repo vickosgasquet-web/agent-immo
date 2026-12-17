@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-62
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109202283.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/Kj9PANQY6nqj358nYfnLvcFEmIsaLoOidDKBTZQ6Gw7U3YKsDvHM49v_tjRKggTg9dvyLyBerjz5dnwFJ0G6-7LAsH1kLCpfKzgU=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 20.5 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 84900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.5
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Face au port, dans une copropriété. Joli studio d'environ 20m2 avec
+    loggia. Sa situation centrale permet de profiter de tous les avantages de Valras
+    à pieds. Entre plage, restaurants et commerces. Ce studio a été rénové il y a
+    peu de temps et est vendu avec une partie des meubles. Idéal pied-à-terre
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-63
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110941233.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/oty-TMO-L2N9lMGtzmz-xSA7N1YCYQmFFt5wsMLguAiX6EQI2N5UPdu0hbtUK9m5lEy77y-V0RzOC1ei1mqfIHpQWBQfYiTb6c6qcw=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 27 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 78000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 27.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: SITUE au Centre Port AGREABLE STUDIO CABINE loggia femée, dans une
+    résidence de STANDING, avec PISCINE et ASCENSEUR. Le port se trouve au pied de
+    la résidence et la PLAGE à 5 mn, ideal pour les VACANCES. !!.Spécialiste de biens
+    sur le CAP D'AGDE, Carlos est à votre disposition pour la visite de cet
+hypotheses: {}
+evaluation: {}

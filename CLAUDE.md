@@ -156,6 +156,8 @@ python -m agent dashboard     # régénère dashboard/index.html + partage.html 
 - [x] Étape 7 — automatisation (2026-12-16) : veille Béziers lundi et jeudi 7 h 43 (Paris) — Figaro Immobilier +
   Orpi + vérification des annonces retirées + fusion des doublons + analyse + page + commit. Jinka abandonné
   (facultatif, manuel via Chrome). Leboncoin/SeLoger/PAP/Logic-Immo bloquent les robots : non couverts.
+  - 2026-12-17 : 1ʳᵉ veille OK mais push refusé (dépôt absent des sources de la tâche planifiée) → relancée à la main ;
+    défaut corrigé : la numérotation des nouvelles annonces réutilisait des numéros après une fusion (écrasement), testé.
 
 ## Tableau de bord
 

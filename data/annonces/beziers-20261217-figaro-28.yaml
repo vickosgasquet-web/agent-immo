@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-28
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107647743.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/GO5LwsqtHmHZuekwuhyoMgH6qfCONl8eKKIsNjcFHNLWKpbSV0nNC2b9iXO8iwy4eq6Neqh1Sjk1o024trmke1Xq6yKIBzIUz4az=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 18.28 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 78000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 18.28
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 579.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Studio-cabine rénové avec loggia - Proche plage du Môle Découvrez ce
+    studio-cabine rénové, situé au 2? étage d'une résidence, à environ trois minutes
+    à pied de la plage du Môle. Commerces, restaurants et animations se trouvent à
+    proximité immédiate. L'entrée dessert un véritable coin cabine aménag
+hypotheses: {}
+evaluation: {}

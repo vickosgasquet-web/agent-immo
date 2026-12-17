@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-64
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110471223.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/2GI9qIXLVNWOTrCNfouP3It7cWVMQ-1JkPB9LAzO8YKmQoK3lgvA7x6qOio90IQqvglZVeQzm5fP_MMVgwD3LOMunFgHszCgcyLxbA=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 28 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 90000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 28.0
+  pieces: 2
+  etage: null
+  ascenseur: false
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Idéalement situé dans le secteur de Saint-Martin, à seulement 20 minutes
+    des plages et 5 minutes du port, ce T2 constitue une belle opportunité pour profiter
+    des vacances en bord de mer. Situé au 2ᵉ étage d’une résidence avec piscine (sans
+    ascenseur), cet appartement offre un cadre idéal pour les s
+hypotheses: {}
+evaluation: {}

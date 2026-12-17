@@ -114,7 +114,7 @@ def importer(racine, slug: str = "beziers+34500", ville: str = "beziers", code_i
         src = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("source") or {}
         connues |= {src.get("url")} | set(src.get("autres_urls") or [])
     jour = date.today().strftime("%Y%m%d")
-    n = len(list(dossier.glob(f"{ville}-{jour}-figaro-*.yaml")))
+    n = max((int(f.stem.rsplit("-", 1)[1]) for f in dossier.glob(f"{ville}-{jour}-figaro-*.yaml")), default=0)  # jamais réutiliser un numéro
     ecrits = []
     for url, meta in liste(slug, prix_max, pause=pause).items():
         if url in connues:

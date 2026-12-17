@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-66
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109589743.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/6QhHmemH7V8PpkDeUa8ShuRTYVl_a9ahE0dh6yiXfZOqjVopbzCQGvfFd6UAz4rTss7_hO_wxFOERpWfgb71W451WkCH2ZSpE2daUA=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 21 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 84900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 21.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: SUPERBE STUDIO RENOVé A NEUF QUI VOUS PERMET DE DISPOSER D'UN PETIT
+    COIN DE PARADIS A LA MER, ET DE QUOI PASSER DES VACANCES HEUREUSES A 50 METRES
+    DE LA PLAGE, ET FACE AU CHARMANT PETIT PORT DE PLAISANCE DE LA STATION BALNEAIRE
+    DE VALRAS-PLAGE.SITUé DANS UNE RESIDENCE DES ANNEES 80 AU SECOND ETAGE D
+hypotheses: {}
+evaluation: {}

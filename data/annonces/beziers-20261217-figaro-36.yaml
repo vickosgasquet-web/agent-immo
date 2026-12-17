@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-36
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-106576993.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/e_DoMdiJUNPzhkxxOTou4k5JMJZ_9iV6-oifgt9K_4JQ1UwM02kbKctf7nxmojKzNZ24Mc-epSf1tRS9nX9gz3i-oMu25-TatCEAHQ=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 24.49 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79240.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 24.49
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: B
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 557.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. SPECIAL PLACEMENT IMMOBILIER AU STATUT LMNP AVEC REPRISE
+    DU BAIL COMMERCIAL EN COURS DU GESTIONNAIRE ODALYS. RENTABILITE LOCATIVE DE 5,53%.
+    Opportunité d'investissement locatif avec loyers fixes, gestion externalisée par
+    un professionnel, tout en bénéficiant des avantages du statuts LMNP. Loyer
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-69
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108132735.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/AZ7G6iG4sOzPsSVMZfjZsaoKeKhRrETpS3mykt4ZZwQ-DZSny8eYgeU4nNR8yFIJVgbnRAi1XIBx95GW6mJzzmBMMj_9QGZDUMCzCgY=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 20 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 79000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.0
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Justine vous propose au Cap d’Agde, ce studio meublé de 20 m², situé
+    au 1er étage et bénéficiant d’une exposition EST.Il se compose d’une pièce de
+    vie, d’une loggia aménagée en coin repas, d’une cuisine semi-ouverte avec passe-plat
+    ainsi que d’une salle d’eau avec douche et WC. Le logement dispose é
+hypotheses: {}
+evaluation: {}

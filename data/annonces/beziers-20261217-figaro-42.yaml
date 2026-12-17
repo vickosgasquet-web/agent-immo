@@ -1,0 +1,46 @@
+id: beziers-20261217-figaro-42
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111664577.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/VzzIC_7sbKQWXeYWHKTPCSfDg4OfwNxinvUjMUFtEKMbt3TdknfGoWbwQOwIxnRxEiR-HaL3coJLRnrgSs-0tWUCEg94UECfSbic8A=rw-w940-h605-l80
+faits:
+  titre: Appartement 3 pièces 40 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: 8 rue Barthès
+  lat: 43.340483
+  lon: 3.217736
+  prix: 22000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 51.49
+  pieces: 3
+  etage: 3
+  ascenseur: false
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: rénovation complète annoncée
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. EXCLUSIVITÉ - Appartement T3 de 51,49 m² (loi Carrez) situé 8 rue Barthès
+    à Béziers, au 3e étage sans ascenseur, offrant un beau potentiel de rénovation. Il séduira les investisseurs
+    ou les acquéreurs souhaitant créer un logement à leur image. Le bien nécessite une rénovation complète
+    (menuiserie
+hypotheses: {}
+evaluation:
+  drapeaux_rouges:
+  - 'Rénovation complète annoncée : hors stratégie (travaux légers uniquement).'

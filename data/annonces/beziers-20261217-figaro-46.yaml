@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-46
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107007303.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/v9PScWmHI3PVmsS1zHzZeOGMti-w5m8HdcKTXQzxXZ9nxjKkzlePckMYjjlrILZ5k-9dft-695sbFr8PqCr62BqUjfm9Q-aI35afWQ=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 68 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34518102181027
+  lon: 3.2144169829801315
+  prix: 49000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 68.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 2121.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. BÉZIERS CENTRE-VILLE A DEUX PAS DES HALLES, FORT POTENTIEL
+    Situé au 3 et dernier étage d'une petite copropriété à syndic bénévole, cet appartement
+    de type 2 offre un beau potentiel pour un projet de rénovation complète. D'une
+    configuration fonctionnelle, il se compose d'un séjour, d'une cuisine ind
+hypotheses: {}
+evaluation: {}

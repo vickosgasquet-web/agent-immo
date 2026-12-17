@@ -3,6 +3,8 @@
 > **À surveiller** · Note **68/100** · Cash-flow après impôt **125 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-111664585.html · id `beziers-20261217-figaro-25`
 
+![Photo de l'annonce](../data/photos/beziers-20261217-figaro-25.jpg)
+
 ## Résumé
 
 1. 3 pièce(s), 64.0 m², 34 000 € (531 €/m²), DPE E, quartier inconnu.

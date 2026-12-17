@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-40
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111806745.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/G0iJRTAGSMe0LsMAawcqBUlmmUkqJuf5Io2pDJLIj0z-SDyRdZthj_RU5fgx35xiPmrY1i65mo6sIDpJLrIgzMtwkt_s27HGUef-aA=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 19.6 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34591
+  lon: 3.2215905
+  prix: 26653.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 19.6
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 413.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Spécial Investissement locatif par bail commercial. Fiscalité LMNP.
+    « Aucune possibilité d'acquisition en résidence principale ou secondaire » A Beziers,
+    au sein d'une résidence étudiante, appartement - studio, meublé, d'une surface
+    de 19.6 m², bénéficiant d'un emplacement privilégié. Gestion locat
+hypotheses: {}
+evaluation: {}

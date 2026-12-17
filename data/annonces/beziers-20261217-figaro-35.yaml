@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-35
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-110834517.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/0TjJCyu8O-mtQVHacyZULornsJyRfVGdIYH8Mq7m8AxQ8769dWfP32JFQsF2A9tw8QRutdgE6R3Kg-ceFG123CfZd6_ufbagm1pC=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 24 m² - Valras-Plage
+  ville: Valras-Plage
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 90000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 24.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 750.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: '**VALRAS-PLAGE – À 100 M DE LA PLAGE – CLIMATISATION – CAVE – GARAGE
+    POSSIBLE !** **Envie d''un pied-à-terre au bord de la Méditerranée ou d''un investissement
+    pour de la location saisonnière ? Découvrez cette opportunité idéalement située
+    à Valras-Plage !** À seulement **100 mètres de la plage et 2'
+hypotheses: {}
+evaluation: {}

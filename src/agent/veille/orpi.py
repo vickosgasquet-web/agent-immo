@@ -120,7 +120,7 @@ def importer(racine, slug_ville: str = "beziers", cp: str = "34500", code_insee:
         src = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("source") or {}
         connues |= {src.get("url")} | set(src.get("autres_urls") or [])
     jour = date.today().strftime("%Y%m%d")
-    n = len(list(dossier.glob(f"{slug_ville}-{jour}-orpi-*.yaml")))
+    n = max((int(f.stem.rsplit("-", 1)[1]) for f in dossier.glob(f"{slug_ville}-{jour}-orpi-*.yaml")), default=0)  # jamais réutiliser un numéro
     ecrits = []
     for url in liens(slug_ville, cp, pages, pause):
         if url in connues:

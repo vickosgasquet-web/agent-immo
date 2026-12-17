@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-59
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111987581.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/pMqlMRegsjAITiqw-ShbBZqsF7e78mlTvNlja7PEv3H4d-WiXgNz2EiA_jdKwlcnWc9BGtMrK7A5B7ohytlyGidM177cqi34SuTJkg=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 28 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 74000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 28.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: E
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Au sein d'une copropriété sécurisée et paisible en plein coeur du Centre
+    Port, découvrez ce studio de 28 m2 de surface totale (24 m2 Loi Carrez + 4 m2
+    de loggia), entièrement rénové, meublé et prêt à vivre. Baigné de lumière naturelle
+    grâce à ses larges ouvertures vitrées, ce bien situé au deuxième
+hypotheses: {}
+evaluation: {}

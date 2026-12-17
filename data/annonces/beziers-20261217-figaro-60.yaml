@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-60
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111762727.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/HFEVtRvbhJUaCQbEc5SoeDL0wzAPMJCAEMJ2TAueDqLDPM7sgIAE2uqqVJzZA8jn7tAYAsl0Wd3cKvVeeWK0zPLO9YpNl9bcR6_L=rw-w940-h605-l80
+faits:
+  titre: Appartement 3 pièces 47 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 77500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 47.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 489.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: PLATEAU À RÉNOVER ENTIÈREMENT – PLUS DE 95 M² DE POTENTIEL APRÈS AMÉNAGEMENT
+    ! Situé au cœur du centre-ville d'Agde, à proximité immédiate des commodités,
+    découvrez ce plateau d'environ 49 m² offrant un potentiel d'aménagement exceptionnel.
+    Entièrement à rénover, il représente une belle opportunit
+hypotheses: {}
+evaluation: {}

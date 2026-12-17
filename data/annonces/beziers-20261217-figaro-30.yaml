@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-30
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109607415.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/Li9bgSR5Feuod3KhS3-2593jU4eNfQd5gbmxepIdua-wHQoWmVN3vMkzHCxGMBokE-JSYTHKkZ3zoqNa5DSy_CirqWwBD5xVJu_0=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 21.18 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 85000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 21.18
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 664.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: À seulement quelques minutes à pied de la mer, découvrez ce charmant
+    studio cabine en excellent état, situé au 1er étage d'une résidence sécurisée
+    au Cap d'Agde. L'appartement se compose d'une agréable pièce de vie lumineuse
+    avec kitchenette équipée, d'un coin cabine fonctionnel, ainsi que d'une sal
+hypotheses: {}
+evaluation: {}
