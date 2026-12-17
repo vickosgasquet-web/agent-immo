@@ -158,6 +158,9 @@ python -m agent dashboard     # régénère dashboard/index.html + partage.html 
   (facultatif, manuel via Chrome). Leboncoin/SeLoger/PAP/Logic-Immo bloquent les robots : non couverts.
   - 2026-12-17 : 1ʳᵉ veille OK mais push refusé (dépôt absent des sources de la tâche planifiée) → relancée à la main ;
     défaut corrigé : la numérotation des nouvelles annonces réutilisait des numéros après une fusion (écrasement), testé.
+  - 2026-12-17 : la veille tourne désormais dans une session dédiée « Veille immo Béziers (session automatique) »
+    (dépôt attaché, droit de push), réveillée lun + jeu 7 h 43 par la tâche planifiée `trig_016hikuN7drHatSCzzbb6iNV` ;
+    l'ancienne tâche (`trig_01TWTedArBnwxrFNAvejwf6u`, sessions neuves sans droit de push) est désactivée.
 
 ## Tableau de bord
 
