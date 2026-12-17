@@ -1,7 +1,9 @@
 # Appartement 4 pièces 52 m² - Agde — Agde
 
-> **Poubelle** · Note **17/100** · Cash-flow après impôt **-325 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **17/100** · Cash-flow après impôt **-325 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-104152861.html · id `beziers-20261216-figaro-100`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-100.jpg)
 
 ## Résumé
 

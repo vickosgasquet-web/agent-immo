@@ -6,6 +6,7 @@ source:
   autres_urls:
   - https://www.jinka.fr/ad/4c65c93d-b1ae-4972-869e-427799b27d3a
   - https://immobilier.lefigaro.fr/annonces/annonce-107696739.html
+  - https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-18db34d2-6014-48f1-80d4-74e136236b75/
   photo: https://lh3.googleusercontent.com/yFd-bPK64rKZm2FyIuBtkHeRle4AI8_wPAMATodIW-H_xxLoqjLNytlKe_URR9elRzZCbUQRSSIFgEgTh17QqU8NT_MNswmRrlXv=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 41 m² - Béziers
@@ -25,9 +26,9 @@ faits:
   dpe: A
   ges: A
   chauffage: null
-  charges_copro_annuelles: null
+  charges_copro_annuelles: 1260.0
   taxe_fonciere: 1008.0
-  nb_lots: null
+  nb_lots: 157
   etat: null
   travaux_mentionnes: null
   exposition: null

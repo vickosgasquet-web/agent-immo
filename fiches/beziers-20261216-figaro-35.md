@@ -1,7 +1,9 @@
 # Appartement 3 pièces 72 m² - Beziers — Béziers
 
-> **Poubelle** · Note **31/100** · Cash-flow après impôt **-190 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **31/100** · Cash-flow après impôt **-190 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-110000693.html · id `beziers-20261216-figaro-35`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-35.jpg)
 
 ## Résumé
 

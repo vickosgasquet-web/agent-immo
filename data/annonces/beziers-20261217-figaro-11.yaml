@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-11
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111142761.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/bz7nJe8_ZCYNiOPOXPxrMr4qpsdWk2BiVar0Ywjue8oBx6_zOtOZfk1Q4RUBrQ2dkEO46C65FSSp8sfjfNLl_rXokzHe33UxgHYELg=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 33.47 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.347819
+  lon: 3.216906
+  prix: 60000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33.47
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: F
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. SpÃ©cial investisseur : BÃ©ziers, Boulevard de Strasbourg
+    - TrÃšs bel appartement d''angle de 33mÂ² - lumineux. Au centre de BÃ©ziers vous
+    trouverez cet appartement T2 au 3Ãšme Ã©tage. Il se compose d''un salon, un sÃ©jour
+    avec un coin cuisine et une chambre, salle d''eau et WC. Stationnement grat'
+hypotheses: {}
+evaluation: {}

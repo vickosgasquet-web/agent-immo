@@ -6,6 +6,7 @@ source:
   autres_urls:
   - https://www.jinka.fr/ad/ade4e60c-644a-4253-8e5f-e63a9a4b3bc5
   - https://immobilier.lefigaro.fr/annonces/annonce-95755135.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-97970167.html
   photo: https://lh3.googleusercontent.com/0V0FEcCL8raFo_tszFioAhQFo4r9s8wX8NhwQaBaGNlu1pxx4rOunrh7bukXGbJ3vAX34hoKcDOvHouFj_gTQRdn7GZUEbqEbp1YzEo=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 42 m² - Béziers
@@ -15,7 +16,7 @@ faits:
   adresse_approx: null
   lat: null
   lon: null
-  prix: 89000
+  prix: 88000.0
   frais_agence_inclus: true
   frais_agence: null
   surface: 42
@@ -34,7 +35,9 @@ faits:
   exterieur: null
   parking: null
   date_publication: '2026-12-02'
-  historique_prix: []
+  historique_prix:
+  - date: '2026-12-17'
+    prix: 88000.0
   type_vente: classique
   occupe: true
   bail_connu: loué 555 €/mois provisions de charges comprises, bail meublé d'un an

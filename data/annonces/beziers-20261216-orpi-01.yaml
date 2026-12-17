@@ -3,7 +3,8 @@ source:
   url: https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-e6a8b0c7-3c38-4317-8ee3-3a28f4075f78/
   site: orpi (veille web)
   date_vue: '2026-12-16'
-  autres_urls: []
+  autres_urls:
+  - https://immobilier.lefigaro.fr/annonces/annonce-103509453.html
   photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e6a8b0c7-3c38-4317-8ee3-3a28f4075f78--5e5ff76f-debb-457f-aa9b-77d2238bd457.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=aef6e39230aa758d09a919d321972561c7516cee
 faits:
   titre: Appartement 2 pièces 38.29 m² - Béziers
@@ -11,8 +12,8 @@ faits:
   code_insee: '34032'
   quartier: null
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.350701
+  lon: 3.218641
   prix: 60000.0
   frais_agence_inclus: true
   frais_agence: null
@@ -24,7 +25,7 @@ faits:
   ges: null
   chauffage: individuel électrique
   charges_copro_annuelles: 700.0
-  taxe_fonciere: null
+  taxe_fonciere: 897.0
   nb_lots: 6
   etat: À rafraîchir
   travaux_mentionnes: null

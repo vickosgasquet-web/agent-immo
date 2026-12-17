@@ -1,7 +1,9 @@
 # Appartement 1 pièces 18 m² - Béziers — Béziers
 
-> **Poubelle** · Note **14/100** · Cash-flow après impôt **-121 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **14/100** · Cash-flow après impôt **-121 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t1-beziers-34500-779b0d58-fb30-4cee-8a86-2ef8cb3f8433/ · id `beziers-20261216-orpi-12`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-orpi-12.jpg)
 
 ## Résumé
 

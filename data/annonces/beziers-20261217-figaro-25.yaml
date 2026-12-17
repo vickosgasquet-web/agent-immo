@@ -1,0 +1,48 @@
+id: beziers-20261217-figaro-25
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111664585.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/q2yFRTQVeEJCl-iWY_fVXwgNOYZ2YaTd0hT8FxX3Q01j5S25SftpC_3XVk_eWJuvE15aQ7aJjCBxjllgEwXHpbuY_a5KArbWoh_YGG4=rw-w940-h605-l80
+faits:
+  titre: Appartement 3 pièces 64 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 34000.0
+  frais_agence_inclus: true
+  frais_agence: 6000
+  surface: 64.0
+  pieces: 3
+  etage: 3
+  ascenseur: false
+  dpe: E
+  ges: null
+  chauffage: gaz
+  charges_copro_annuelles: 960
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. **EXCLUSIVITÉ - Appartement T3 de 63,43 m² avec cave
+    et deux greniers - Béziers, avenue Maréchal Joffre** Situé sur l''avenue Maréchal
+    Joffre à Béziers, au 3e étage d''un immeuble sans ascenseur, cet appartement T3
+    de 63,43 m² offre un beau potentiel pour un projet de résidence principale ou
+    d''inve […] Vérifié sur Figaro le 2026-12-17 : prix hors honoraires 28 000 €,
+    honoraires 6 000 € TTC charge acquéreur (inclus dans les 34 000 €), copropriété
+    : charges courantes 960 €/an, procédure en cours : non ; état intérieur et occupation
+    non précisés.'
+hypotheses: {}
+evaluation: {}

@@ -7,6 +7,7 @@ source:
   - https://www.jinka.fr/ad/e08b9032-0d7b-4bc9-a74a-1180cbee4cc4
   - https://immobilier.lefigaro.fr/annonces/annonce-108818033.html
   - https://immobilier.lefigaro.fr/annonces/annonce-111270871.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-96659145.html
   photo: https://lh3.googleusercontent.com/WHfe7lThaHD57pUrHhCQyD1Zr21fi5UBU_Ws_Vshl56gj_vBMBI7iCTQwroOjHDd2pnIaY--3efewFpato_s-sS1kONYoIGlkroRFeC9BclTooToyfg=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 37 m² - Béziers
@@ -16,7 +17,7 @@ faits:
   adresse_approx: null
   lat: 43.460313
   lon: 3.421942
-  prix: 80625
+  prix: 79900.0
   frais_agence_inclus: true
   frais_agence: null
   surface: 37
@@ -35,7 +36,9 @@ faits:
   exterieur: terrasse
   parking: parking
   date_publication: '2026-12-04'
-  historique_prix: []
+  historique_prix:
+  - date: '2026-12-17'
+    prix: 79900.0
   type_vente: classique
   occupe: false
   bail_connu: null

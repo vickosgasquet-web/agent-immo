@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/42d8e48b-c651-41f2-92ec-4083cb9b58cf
+  - https://www.orpi.com/annonce-vente-appartement-t4-beziers-34500-87b877f0-4f52-4130-8fc3-8d405f95a24f/
+  photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/87b877f0-4f52-4130-8fc3-8d405f95a24f--60517a9e-379f-4010-af38-3d9d18a8404e.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=53746b9e56e701251df6f154a3386787a5eb5d12
 faits:
   titre: Appartement 4 pièces 78 m² - Béziers
   ville: Béziers
@@ -19,7 +21,7 @@ faits:
   surface: 78
   pieces: 4
   etage: 4
-  ascenseur: null
+  ascenseur: false
   dpe: D
   ges: D
   chauffage: null

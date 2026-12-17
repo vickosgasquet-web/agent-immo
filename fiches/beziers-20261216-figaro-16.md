@@ -1,7 +1,9 @@
 # Appartement 3 pièces 66 m² - Beziers — Béziers
 
-> **Poubelle** · Note **31/100** · Cash-flow après impôt **-95 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **31/100** · Cash-flow après impôt **-95 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-111378885.html · id `beziers-20261216-figaro-16`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-16.jpg)
 
 ## Résumé
 

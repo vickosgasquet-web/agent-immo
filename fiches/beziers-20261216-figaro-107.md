@@ -1,7 +1,9 @@
 # Appartement 3 pièces 50 m² - Saint-Geniès-de-Fontedit — Saint-Geniès-de-Fontedit
 
-> **Poubelle** · Note **20/100** · Cash-flow après impôt **-266 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **20/100** · Cash-flow après impôt **-266 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-103762085.html · id `beziers-20261216-figaro-107`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-107.jpg)
 
 ## Résumé
 

@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-20
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-85803118.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/9r3MQN9Ybht5bzN-mPhoI565odgpiACsKhMZhEQLYDOLk5NjwL12yLkjaXBPOLJvczrrxmpTuLj5aVzgt3MoajukoJUeiOyf_BRdSw=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 19.14 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 44300.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 19.14
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: A deux pas de la place Jean Jaurès, dans un immeuble en copropriété,
+    appartement de type studio actuellement loué 350+5 EUR/mois (à jour des loyers).
+    Appartement rénové. Double vitrage + climatisation reversible récente. Possibilité
+    d'acquérir 3 lots d'appartement ensemble. Resnsignements en agence
+hypotheses: {}
+evaluation: {}

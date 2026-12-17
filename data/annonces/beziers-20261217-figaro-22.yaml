@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-22
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-95719427.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/OHXcQCpcCP82aAQGH0hMPL-QaPVbRm5Ibk9rmqC5de0sQS7qvk7-iVcAETh68pWiaewDf_runIlwmCXLn5my6zVkvoIHvvGwT-NFKoc=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 30.32 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.34072498557765
+  lon: 3.213441987830565
+  prix: 33000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30.32
+  pieces: 2
+  etage: 1
+  ascenseur: false
+  dpe: F
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 604.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Dans une petite impasse à proximité de la place des Chaudronniers,
+    au 1er étage sans ascenseur, venez découvrir ce T2 loué 270EURHC/ Mois soit 8.3%
+    brut de rentabilité! Il se compose d'un hall d'entrée, un séjour, un coin cuisine,
+    une chambre, une salle d'eau et un WC séparé. Une cave voutée en so
+hypotheses: {}
+evaluation: {}

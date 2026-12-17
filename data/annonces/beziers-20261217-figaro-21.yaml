@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-21
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-85803114.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/SCs02RLo-yo7VibfViPlRqGpkeh2jcdXkV70PSS9FQO3YxM0LmQy06vh7Y8CgfUWYNtxpDG2EIZk8jP4knUoHc2zUuUkj1O8PDf3zA=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 17.94 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 49700.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 17.94
+  pieces: 1
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: 'Proche de la place Jean Jaurès dans un immeuble en copropriété, au
+    1er étage, appartement - studio de 17,94 m2 (libre), loué 350+5 EUR/mois. Double
+    vitrage + chauffage électrique. Bon état. service vente: contactez l''annonceur
+    // [email protected] location: contactez l''annonceur // [email protected]'
+hypotheses: {}
+evaluation: {}

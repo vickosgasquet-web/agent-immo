@@ -1,0 +1,45 @@
+id: beziers-20261217-figaro-12
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-101623525.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/QYBdmn16gt58ei1-XggnDL7oKD7K0XCr4fTQoTbnllSPx5RhwDT2vlPI-Qrx4VKACWdxtR4MpvgBs83lw3fKv7wn79e-nbxOsdjwR5s=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 56.86 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 65000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 56.86
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 997.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Charmant Appartement 1 Chambre Proche du Parc de Poètes
+    ! Découvrez ce charmant appartement 1 chambre situé dans le quartier en plein
+    essor du Théâtre de Variétés, à quelques pas du pittoresque Parc de Poètes et
+    des vibrantes Allées Paul Riquet. Cet espace offre un potentiel incroyable pour
+    la re-d
+hypotheses: {}
+evaluation: {}

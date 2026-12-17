@@ -1,7 +1,9 @@
 # Appartement 2 pièces 20 m² - Le cap d'agde — Le cap d'agde
 
-> **Poubelle** · Note **15/100** · Cash-flow après impôt **-380 €/mois** (micro_bic) · Analyse du 2026-12-16
+> **Poubelle** · Note **15/100** · Cash-flow après impôt **-380 €/mois** (micro_bic) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-103899599.html · id `beziers-20261216-figaro-105`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-105.jpg)
 
 ## Résumé
 

@@ -1,13 +1,15 @@
 # Appartement 2 pièces 38.29 m² - Béziers — Béziers
 
-> **Poubelle** · Note **29/100** · Cash-flow après impôt **-124 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **20/100** · Cash-flow après impôt **-145 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-e6a8b0c7-3c38-4317-8ee3-3a28f4075f78/ · id `beziers-20261216-orpi-01`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-orpi-01.jpg)
 
 ## Résumé
 
 1. 2 pièce(s), 38.29 m², 60 000 € (1 567 €/m²), DPE F, quartier inconnu.
-2. Loyer retenu 430 €/mois → rendement brut 8,61 %, cash-flow -124 €/mois après impôt.
-3. Verdict : **Poubelle** — Cash-flow -124 €/mois après impôt (< −50 €/mois).
+2. Loyer retenu 430 €/mois → rendement brut 8,61 %, cash-flow -145 €/mois après impôt.
+3. Verdict : **Poubelle** — Cash-flow -145 €/mois après impôt (< −50 €/mois).
 
 ## Note détaillée
 
@@ -15,14 +17,14 @@
 |---|---:|
 | Cash-flow | 0.0 |
 | Stress | 0.0 |
-| Prix vs DVF | 11.3 |
+| Prix vs DVF | 1.6 |
 | Demande locative | 6.0 |
 | DPE et travaux | 1.0 |
 | Dynamique ville | 6.0 |
 | Copropriété | 2.0 |
 | Liquidité | 3.0 |
 | Pénalités | 0.0 |
-| **Total** | **29.3 / 100** |
+| **Total** | **19.6 / 100** |
 
 ## Faits (annonce et sources)
 
@@ -31,8 +33,8 @@
 - code_insee : 34032
 - quartier : **inconnu**
 - adresse_approx : **inconnu**
-- lat : **inconnu**
-- lon : **inconnu**
+- lat : 43.350701
+- lon : 3.218641
 - prix : 60000.0
 - frais_agence_inclus : True
 - frais_agence : **inconnu**
@@ -44,7 +46,7 @@
 - ges : **inconnu**
 - chauffage : individuel électrique
 - charges_copro_annuelles : 700.0
-- taxe_fonciere : **inconnu**
+- taxe_fonciere : 897.0
 - nb_lots : 6
 - etat : À rafraîchir
 - travaux_mentionnes : **inconnu**
@@ -59,13 +61,13 @@
 
 > [Orpi : prix revisité] APPARTEMENT T2 CENTRE VILLE. BEZIERS-Avenue Foch-Idéalement situé à quelques pas des Allées Paul Riquet, ORPI vous invite à découvrir un appartement T2 situé au 3ième et dernier étage d'un immeuble sans ascenseur. Ses points forts : un appartement lumineux et une pièce de vie agréable. Vendu avec un grenier. Idéal investissement locatif grâce à son emplacement recherché à proximité des commerces. Une opportunité dans le centre-ville de Béziers, parfaite pour un premier achat ou un projet locatif. Quelques travaux sont à prévoir pour révéler son potentiel. Classe énergie F.
 
-- Référence DVF : T2 commune, ventes 2024–2025 (adresse inconnue) — médiane 1 884 €/m² (547 ventes) ; écart (prix + travaux)/m² : -8,85 %.
+- Référence DVF : T2 à moins de 500 m, ventes 2023+ — médiane 1 600 €/m² (125 ventes) ; écart (prix + travaux)/m² : 7,31 %.
 
 ## Hypothèses
 
 - Loyer meublé HC : bas 402 € / central 459 € / haut 517 € → **retenu 430 €** (hypothèse fiche marché Béziers (T2, €/m² × 38.29 m² pondérés), confiance faible).
 - Travaux : bas 3 063 € / **probable 5 744 €** / haut 11 487 € — confiance faible (estimation par défaut 150 €/m² : annonce « à rafraîchir »).
-- Copro retenue : 700 €/an ; taxe foncière retenue : 646 €/an (**hypothèse 1,5 mois de loyer**).
+- Copro retenue : 700 €/an ; taxe foncière retenue : 897 €/an.
 
 ## Analyse financière
 
@@ -98,32 +100,32 @@
 |---|---:|---:|
 | Copro non récupérable | 420 € | 420 € |
 | Copro récupérable payée pendant la vacance | 23 € | 23 € |
-| Taxe foncière | 646 € | 646 € |
+| Taxe foncière | 897 € | 897 € |
 | Assurance PNO | 144 € | 144 € |
 | Entretien (5 % loyers encaissés) | 237 € | 237 € |
 | CFE | 300 € | 300 € |
 | Expert-comptable (réel) | 0 € | 400 € |
-| **Total charges** | **1 770 €** | **2 170 €** |
+| **Total charges** | **2 021 €** | **2 421 €** |
 | Crédit + assurance (an) | 4 055 € | 4 055 € |
-| **Cash-flow avant impôt /mois** | **-90,79 €** | **-124,12 €** |
+| **Cash-flow avant impôt /mois** | **-111,73 €** | **-145,06 €** |
 | Impôt + PS année 1 | 739 € | 0 € |
 | Impôt + PS moyen (10 ans) | 739 € | 0 € |
-| **Cash-flow après impôt /mois** | **-152,36 €** | **-124,12 €** |
-| Rendement net (avant impôt / coût total) | 3,79 % | 3,28 % |
-| Rendement net-net | 2,84 % | 3,28 % |
+| **Cash-flow après impôt /mois** | **-173,30 €** | **-145,06 €** |
+| Rendement net (avant impôt / coût total) | 3,47 % | 2,96 % |
+| Rendement net-net | 2,52 % | 2,96 % |
 
-Meilleur régime : **LMNP réel** → cash-flow après impôt **-124,12 €/mois**.
+Meilleur régime : **LMNP réel** → cash-flow après impôt **-145,06 €/mois**.
 
-**Prix d'achat maximal pour un cash-flow ≥ 0** (tout le reste inchangé) : **37 594 €** (-37,34 % vs prix affiché) — rendement brut correspondant 13,74 %.
+**Prix d'achat maximal pour un cash-flow ≥ 0** (tout le reste inchangé) : **33 813 €** (-43,65 % vs prix affiché) — rendement brut correspondant 15,28 %.
 
 #### Tests de résistance (chacun seul, meilleur régime, après impôt)
 
 | Test | Cash-flow /mois | Tient (≥ 0) ? |
 |---|---:|:---:|
-| Taux +1 pt | -158,97 € | ❌ |
-| Loyer -10 % | -161,61 € | ❌ |
-| Vacance 2 mois/an | -160,15 € | ❌ |
-| Travaux niveau haut | -155,94 € | ❌ |
+| Taux +1 pt | -179,91 € | ❌ |
+| Loyer -10 % | -182,55 € | ❌ |
+| Vacance 2 mois/an | -181,09 € | ❌ |
+| Travaux niveau haut | -176,88 € | ❌ |
 
 #### Impact sur la capacité d'emprunt
 
@@ -140,7 +142,6 @@ Meilleur régime : **LMNP réel** → cash-flow après impôt **-124,12 €/mois
 - ⚠️ Demande quartier non évaluée : 1/5 par défaut.
 
 ## Questions à poser à l'agence / au vendeur
-- **Taxe foncière inconnue** : montant du dernier avis.
 - Procès-verbaux des 3 dernières assemblées générales (travaux votés ou envisagés, impayés, procédures).
 - Montant réel des charges de copropriété (appel de fonds annuel) et part récupérable.
 - Montant de la dernière taxe foncière.
@@ -161,6 +162,6 @@ Meilleur régime : **LMNP réel** → cash-flow après impôt **-124,12 €/mois
 
 ## Prix d'offre
 - Prix affiché : 60 000 € (1 567 €/m²).
-- Référence DVF (T2 commune, ventes 2024–2025 (adresse inconnue), 547 ventes) : médiane 1 884 €/m², 1er quartile 1 364 €/m² → valeur médiane du bien ≈ 72 128 €.
-- Prix maximal pour un cash-flow ≥ 0 : **37 594 €** (-37,34 % vs affiché).
-- Écart de 37,34 % : une offre à 37 594 € n'est crédible que si le vendeur est pressé (succession, bien qui traîne, travaux lourds à négocier).
+- Référence DVF (T2 à moins de 500 m, ventes 2023+, 125 ventes) : médiane 1 600 €/m², 1er quartile 1 228 €/m² → valeur médiane du bien ≈ 61 264 €.
+- Prix maximal pour un cash-flow ≥ 0 : **33 813 €** (-43,65 % vs affiché).
+- Écart de 43,65 % : une offre à 33 813 € n'est crédible que si le vendeur est pressé (succession, bien qui traîne, travaux lourds à négocier).

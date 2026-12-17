@@ -1,7 +1,9 @@
 # Appartement 3 pièces 35 m² - Beziers — Béziers
 
-> **Poubelle** · Note **27/100** · Cash-flow après impôt **-155 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **27/100** · Cash-flow après impôt **-155 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-107761345.html · id `beziers-20261216-figaro-71`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-71.jpg)
 
 ## Résumé
 

@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-06
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111482107.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/6VRkAxZ62YGKGvtHNGiNT4WVhR3BXnaac2q2ALlhJjn9o0IPmP6wONxVxevPNS75ORAjpur-OVyWxscWZspMQ8X3Z21TVgXrAE-v2r0=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 37 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 37.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Béziers, située dans le département de l'Hérault, est une ville dynamique
+    alliant patrimoine historique et modernité. Connue pour son climat méditerranéen
+    agréable, elle offre une riche culture ainsi que diverses commodités, notamment
+    des commerces, des restaurants et des transports en commun facili
+hypotheses: {}
+evaluation: {}

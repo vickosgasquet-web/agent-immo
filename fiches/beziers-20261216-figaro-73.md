@@ -1,7 +1,9 @@
 # Appartement 1 pièces 25 m² - Beziers — Béziers
 
-> **Poubelle** · Note **15/100** · Cash-flow après impôt **-307 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **15/100** · Cash-flow après impôt **-307 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-110671111.html · id `beziers-20261216-figaro-73`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-73.jpg)
 
 ## Résumé
 

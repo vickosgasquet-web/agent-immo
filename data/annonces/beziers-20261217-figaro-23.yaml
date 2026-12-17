@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-23
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-83442712.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/xjYQNZ_tTmDS__p69LqYZYDci_3Eb0E744a5JC2TAHZHp2LsGi0mii1cjvToZXOUH-monhHe5O9dsnEtyIoO0YPwclR5XmjT5KiQIg=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 23 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 55000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 23.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 620.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. ARTHURIMMO Béziers Les Arènes vous propose en EXCLUSIVITÉ
+    ce charmant studio de 23 m² avec terrasse privative de 7m² idéalement situé dans
+    une résidence senior sécurisée et conviviale, à seulement quelques pas du centre-ville
+    de Béziers. Ce studio lumineux et bien agencé se compose d’une pièce p
+hypotheses: {}
+evaluation: {}

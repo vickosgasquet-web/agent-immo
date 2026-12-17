@@ -1,0 +1,45 @@
+id: beziers-20261217-figaro-07
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111142591.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/K8TKkbq2Qf0A-gpnTu504pI8ZYn8h1dEwlBihcIuGPEDLYytP4aW1Cwj1PlYwkOmNqGD2HVKy_jLl_A7KDh2zqEdy9UbzwuUGsXiVJU=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 16.76 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 49000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 16.76
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 480.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: "Exclusivité. BÃ©ziers - Studio en centre ville, quartier ClÃ©menceau\
+    \ proche MÃ©diathÃšque, UniversitÃ© Bonne rentabilitÃ© sans travaux Ã prÃ©voir\
+    \ DÃ©couvrez ce studio refait Ã neuf, actuellement louÃ© 340 â\x82¬ HC/mensuel\
+    \ et faibles charges locatives (180â\x82¬/an) - Bail 22 nov. 2024 . Avec une surface\
+    \ habitable"
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-13
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109444127.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/WSLc2MIavEMjnFFKyHZhogZaYQTTROEsbB4qlzECMylAlKmZnkyhYc3cvxuSOLPKJrn5KZcuSHD2QbsnkRs20ce-qFLv7M4CiD-B8Yo=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 26.51 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.342359025854215
+  lon: 3.221316995018283
+  prix: 55000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 26.51
+  pieces: 2
+  etage: 1
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 567.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. Découvrez le charme d'un T2 idéalement placé au coeur
+    de Béziers Laissez-vous séduire par cet agréable appartement T2 de 26,51 m2 Carrez,
+    idéalement niché au premier étage d'un immeuble de caractère situé à l'angle stratégique
+    du 2B boulevard de la Liberté et du 46 avenue Saint-Saëns. Grace à son e
+hypotheses: {}
+evaluation: {}

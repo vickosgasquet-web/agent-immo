@@ -1,7 +1,9 @@
 # Appartement 2 pièces 33 m² - Agde — Agde
 
-> **Poubelle** · Note **18/100** · Cash-flow après impôt **-328 €/mois** (LMNP réel) · Analyse du 2026-12-16
+> **Poubelle** · Note **18/100** · Cash-flow après impôt **-328 €/mois** (LMNP réel) · Analyse du 2026-12-17
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-107305921.html · id `beziers-20261216-figaro-115`
+
+![Photo de l'annonce](../data/photos/beziers-20261216-figaro-115.jpg)
 
 ## Résumé
 

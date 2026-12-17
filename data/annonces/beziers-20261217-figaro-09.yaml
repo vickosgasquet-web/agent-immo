@@ -1,0 +1,44 @@
+id: beziers-20261217-figaro-09
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-85803116.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-17'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/hor7k9naKQbpXOLe55s-6-uuTWVSWZXshTkjbfhjdiIOgM6ndH6YXwCh_UhLvhzCS2d_7yEd1tXb5xyx13-RHPV-ANAM8QAJBtp8=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 23.56 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 60500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 23.56
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: A deux pas des Allées Paul Riquet et de la place Jean Jaurès, appartement
+    rénové de type T1bis, composé d'une pièce de vie, d'un coin chambre séparé et
+    d'une salle d'eau. Actuellement loué 440 + 10EUR par mois. Dans un immeuble en
+    copropriété. Possibilité d'acquérir 3 lots d'appartements ensemble.
+hypotheses: {}
+evaluation: {}
