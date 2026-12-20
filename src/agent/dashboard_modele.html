@@ -92,7 +92,13 @@ section h3 small{font:500 14px "Instrument Sans",sans-serif;color:var(--mute)}
 .star{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:99px;min-width:36px;height:32px;font-size:17px;cursor:pointer;line-height:1}
 .star[aria-pressed=true]{background:#f5b700;border-color:#f5b700;color:#141414}
 .star[disabled]{opacity:.5;cursor:default}
-.nodb .star,.nodb [data-vue=fav]{display:none}
+.acts{display:flex;gap:6px;flex:none}
+.bin{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:99px;min-width:36px;height:32px;font-size:15px;cursor:pointer;line-height:1}
+.bin[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bin[disabled]{opacity:.5;cursor:default}
+.acts.long .star,.acts.long .bin{padding:0 12px;font-size:14px;font-weight:600}
+.nodb .star,.nodb .bin,.nodb [data-vue=fav],.nodb [data-vue=masq]{display:none}
+.card.masq{opacity:.8}
 .card.fav{border-left:4px solid #f5b700}
 .toprow{display:flex;justify-content:space-between;align-items:center;gap:8px}
 details.detail summary{cursor:pointer;font-weight:600;color:var(--acc);font-size:14px}
@@ -165,6 +171,7 @@ details.detail summary{cursor:pointer;font-weight:600;color:var(--acc);font-size
       <button class="chip" data-vue="fav" aria-pressed="false" id="chip-fav">★ Mes favoris</button>
       <button class="chip" data-vue="loue" aria-pressed="false">Déjà louées</button>
       <button class="chip" data-vue="tout" aria-pressed="false">Tout</button>
+      <button class="chip" data-vue="masq" aria-pressed="false" id="chip-masq">🗑 Masquées</button>
       <button class="chip" id="btn-search" aria-pressed="false" aria-label="Rechercher">🔍</button>
     </div>
     <div class="ctrl">
@@ -198,12 +205,14 @@ const eur = n => n == null ? '—' : Math.round(n).toLocaleString('fr-FR') + ' �
 const pct = n => n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(0) + ' %';
 const fr = d => { const [y, m, j] = String(d).slice(0, 10).split('-'); return j ? `${j}/${m}/${y}` : esc(d); };
 const remise = a => a.pmax == null || !a.prix ? null : a.pmax / a.prix - 1;
-const ORDRE = ['À visiter', 'À surveiller', 'Opportunités à creuser', 'Poubelle', 'Non analysée', 'Retirée'];
-const POURQUOI = {'Opportunités à creuser':'Prix bas, bien placé et peu de travaux — ou marqué ★ par toi — mais écarté par la grille : la raison est indiquée sur la carte, à vérifier avant de jeter.','À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier : le bien s’autofinance avec moins de 15 % de remise — ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus en ligne : probablement vendue.'};
+const ORDRE = ['À visiter', 'À surveiller', 'Opportunités à creuser', 'Poubelle', 'Non analysée', 'Retirée', 'Masquées'];
+const POURQUOI = {'Opportunités à creuser':'Prix bas, bien placé et peu de travaux — ou marqué ★ par toi — mais écarté par la grille : la raison est indiquée sur la carte, à vérifier avant de jeter.','À visiter':'Note ≥ 70, aucun drapeau rouge, infos clés connues.','À surveiller':'À négocier : le bien s’autofinance avec moins de 15 % de remise — ou note 55–69 / infos manquantes.','Poubelle':'Cash-flow < −50 €/mois, note < 55 ou filtre éliminatoire.','Non analysée':'Commune sans fiche marché : loyer inconnu.','Retirée':'N’apparaît plus en ligne : probablement vendue.','Masquées':'Mises à la poubelle à la main : elles n’apparaissent plus ailleurs. ↩ pour en remettre une.'};
 const st = {vue:'interet', ville:'', tri:'remise', q:'', plus:{}};
-let favs = new Set(), dbRef = null;
-const fav = a => favs.has(a.id);
-const groupe = a => a.classement === 'Poubelle' && (opp(a) || fav(a)) ? 'Opportunités à creuser' : a.classement;
+// Sélection : favoris ★ et masquées 🗑 (base claude.ai, page Google ou, à défaut, ce navigateur).
+const sel = {fav: new Set(), masq: new Set()};
+let store = null;
+const fav = a => sel.fav.has(a.id), cache = a => sel.masq.has(a.id);
+const groupe = a => cache(a) ? 'Masquées' : a.classement === 'Poubelle' && (opp(a) || fav(a)) ? 'Opportunités à creuser' : a.classement;
 const actives = D.filter(a => a.classement !== 'Retirée');
 const analysees = actives.filter(a => a.classement !== 'Non analysée');
 const nb = c => D.filter(a => a.classement === c).length;
@@ -212,12 +221,23 @@ const nego = a => a.badges.includes('à négocier');
 const sources = [...new Set(D.map(a => a.site).filter(Boolean))];
 
 document.getElementById('soustitre').textContent = `${actives.length} annonces suivies, issues de ${sources.length} sites et agences · mise à jour le __DATE__ · crédit 3,90 % sur 25 ans, apport ≤ 20 k€`;
-const nNego = analysees.filter(nego).length;
+const entete = () => {
+const V = D.filter(a => !cache(a)), Va = analysees.filter(a => !cache(a)), nb = c => V.filter(a => a.classement === c).length;
+const nNego = Va.filter(nego).length;
 document.getElementById('titre').textContent = nb('À visiter') ? `${nb('À visiter')} biens à visiter` : nNego ? `${nNego} biens à négocier, aucun ne s'autofinance au prix affiché` : 'Aucun bien ne s’autofinance au prix affiché';
 document.getElementById('kpis').innerHTML = [
-  [nb('À surveiller'), 'à surveiller / négocier', 'acc'], [actives.filter(opp).length, 'opportunités prix + centre', 'ok'],
-  [D.filter(a => a.nouvelle).length, 'nouvelles (dernier passage)', ''], [analysees.length, `analysées · ${nb('Poubelle')} écartées`, '']
+  [nb('À surveiller'), 'à surveiller / négocier', 'acc'], [V.filter(a => a.classement !== 'Retirée' && opp(a)).length, 'opportunités prix + centre', 'ok'],
+  [V.filter(a => a.nouvelle).length, 'nouvelles (dernier passage)', ''], [Va.length, `analysées · ${nb('Poubelle')} écartées`, '']
 ].map(([v, l, c]) => `<div class="kpi ${c}"><b>${v}</b><span>${l}</span></div>`).join('');
+const top3 = Va.filter(a => a.classement === 'À surveiller' && remise(a) != null).sort((a, b) => remise(b) - remise(a)).slice(0, 3);
+document.getElementById('podium').innerHTML = top3.map((a, i) => `<div class="pod" data-go="${esc(a.id)}">
+  ${a.photos.length ? `<img src="${a.photos[0]}" alt="">` : ''}
+  <span class="rk">N°${i + 1} · ${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span>
+  <span class="px">${eur(a.prix)}</span>
+  <span>${esc(a.pieces)} p · ${esc(a.surface)} m²${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}${a.loue ? ' · déjà loué' : ''}</span>
+  <span class="off">Offre max <b>${eur(a.pmax)}</b> (${pct(remise(a))}) · <span style="white-space:nowrap">${Math.round(a.cf)} €/mois au prix affiché</span></span></div>`).join('');
+document.getElementById('podium-wrap').hidden = !top3.length;
+};
 
 const debut = a => a.publiee || a.vue;
 const jours = a => debut(a) ? Math.max(0, Math.floor((Date.now() - Date.parse(debut(a))) / 864e5)) : null;
@@ -225,14 +245,6 @@ const anciennete = a => { const j = jours(a); if (j == null) return '';
   const txt = j === 0 ? "aujourd'hui" : j === 1 ? 'depuis 1 jour' : `depuis ${j} jours`;
   return `<b class="${j >= 60 ? 'vieux' : ''}">En ligne ${a.publiee ? '' : 'au moins '}${txt}</b>${j >= 60 ? ' · traîne : levier de négociation' : ''}`; };
 
-const top3 = analysees.filter(a => a.classement === 'À surveiller' && remise(a) != null).sort((a, b) => remise(b) - remise(a)).slice(0, 3);
-document.getElementById('podium').innerHTML = top3.map((a, i) => `<div class="pod" data-go="${esc(a.id)}">
-  ${a.photos.length ? `<img src="${a.photos[0]}" alt="">` : ''}
-  <span class="rk">N°${i + 1} · ${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span>
-  <span class="px">${eur(a.prix)}</span>
-  <span>${esc(a.pieces)} p · ${esc(a.surface)} m²${a.dpe ? ' · DPE ' + esc(a.dpe) : ''}${a.loue ? ' · déjà loué' : ''}</span>
-  <span class="off">Offre max <b>${eur(a.pmax)}</b> (${pct(remise(a))}) · <span style="white-space:nowrap">${Math.round(a.cf)} €/mois au prix affiché</span></span></div>`).join('');
-if (!top3.length) document.getElementById('podium-wrap').hidden = true;
 
 [...new Set(D.map(a => a.ville))].sort().forEach(v => {
   const o = document.createElement('option'); o.value = v; o.textContent = v; document.getElementById('ville').appendChild(o);
@@ -242,7 +254,7 @@ document.getElementById('chip-nouv').textContent = `Nouvelles (${D.filter(a => a
 const fig = document.getElementById('fig');
 const draw = () => {
   const W = fig.clientWidth, H = fig.clientHeight, m = {l: W < 520 ? 60 : 76, r: 24, t: 24, b: 28};
-  const pts = analysees.filter(a => remise(a) != null);
+  const pts = analysees.filter(a => remise(a) != null && !cache(a));
   if (!pts.length) { fig.innerHTML = ''; return; }
   const lo = Math.max(-0.8, Math.min(-0.3, ...pts.map(remise))), hi = 0.1;
   const x = v => m.l + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - m.l - m.r);
@@ -265,7 +277,7 @@ const draw = () => {
 const ro = new ResizeObserver(draw); ro.observe(fig);
 const aller = id => {
   const a = D.find(d => d.id === id); if (!a) return;
-  st.vue = 'tout'; st.ville = ''; st.q = ''; st.plus[a.classement] = true;
+  st.vue = cache(a) ? 'masq' : 'tout'; st.ville = ''; st.q = ''; st.plus[groupe(a)] = true;
   document.getElementById('ville').value = ''; document.getElementById('q').value = ''; syncChips(); render();
   const el = document.getElementById('c-' + id); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600); }
 };
@@ -281,8 +293,9 @@ const jauge = a => {
     <div class="glab"><span>Prix max autofinancé <b>${eur(a.pmax)}</b></span><span>${ok ? 'déjà rentable' : 'remise ' + pct(remise(a))}</span></div></div>`;
 };
 const BADGES_CACHES = ['info manquante'];
+const actes = (a, long) => `<button class="star" data-sel="fav" data-id="${esc(a.id)}" aria-pressed="${fav(a)}" title="${fav(a) ? 'Retirer des favoris' : 'Ajouter aux favoris'}">${fav(a) ? '★' : '☆'}${long ? (fav(a) ? ' Favori' : ' Ajouter aux favoris') : ''}</button><button class="bin" data-sel="masq" data-id="${esc(a.id)}" aria-pressed="${cache(a)}" title="${cache(a) ? 'Remettre dans la liste' : 'Mettre à la poubelle (masquer)'}">${cache(a) ? '↩' : '🗑'}${long ? (cache(a) ? ' Remettre dans la liste' : ' Masquer') : ''}</button>`;
 const carte = a => {
-  const cls = fav(a) ? 'fav' : nego(a) ? 'hot' : opp(a) ? 'opp' : '';
+  const cls = cache(a) ? 'masq' : fav(a) ? 'fav' : nego(a) ? 'hot' : opp(a) ? 'opp' : '';
   const bd = (fav(a) ? '<span class="bdg" style="background:#f5b700;color:#141414">★ favori</span>' : '') + (a.nouvelle ? '<span class="bdg g">nouvelle</span>' : '') + a.badges.filter(b => !BADGES_CACHES.includes(b)).map(b =>
     `<span class="bdg ${b === 'à négocier' ? 'o' : b === 'opportunité' ? 'g' : b === 'drapeau rouge' || b === 'loyer à vérifier' ? 'r' : ''}">${esc(b)}</span>`).join('');
   const facts = [a.dpe ? 'DPE ' + esc(a.dpe) : 'DPE ?', a.etage != null ? `${esc(a.etage)}e ét.` : null, a.tf ? `TF ${eur(a.tf)}` : 'TF ?',
@@ -291,7 +304,7 @@ const carte = a => {
   return `<article class="card ${cls}" id="c-${esc(a.id)}">
     ${a.photos.length ? `<div class="gal" data-gal="${esc(a.id)}"><img class="ph" src="${a.photos[0]}" alt="Photo 1 de l'annonce" loading="lazy">${a.photos.length > 1 ? `<button class="nav prev" data-nav="-1" aria-label="Photo précédente">‹</button><button class="nav next" data-nav="1" aria-label="Photo suivante">›</button><span class="cpt">1 / ${a.photos.length}</span>` : ''}</div>` : ''}
     <div class="toprow"><div class="top" style="flex:1"><span>${esc(a.ville)}${a.quartier ? ' · ' + esc(a.quartier) : ''}</span><span class="src">${esc(a.site || '')}</span></div>
-    <button class="star" data-star="${esc(a.id)}" aria-pressed="${fav(a)}" title="${fav(a) ? 'Retirer de mes favoris' : 'Marquer comme opportunité'}">${fav(a) ? '★' : '☆'}</button></div>
+    <div class="acts" data-acts="${esc(a.id)}">${actes(a)}</div></div>
     <div class="ttl">${esc(a.pieces)} p · ${esc(a.surface)} m²<span class="p">${eur(a.prix)}</span></div>
     <div class="when">${anciennete(a)}${a.publiee ? ' · publiée le ' + fr(a.publiee) : ''}</div>
     ${jauge(a)}${nums}
@@ -305,6 +318,7 @@ const carte = a => {
 const render = () => {
   const q = st.q.toLowerCase();
   let L = D.filter(a => (!st.ville || a.ville === st.ville) && (!q || [a.quartier, a.titre, a.ville, a.id, a.raison].join(' ').toLowerCase().includes(q)));
+  L = st.vue === 'masq' ? L.filter(cache) : L.filter(a => !cache(a));
   if (st.vue === 'opp') L = L.filter(a => opp(a) || fav(a));
   if (st.vue === 'fav') L = L.filter(fav);
   if (st.vue === 'nouv') L = L.filter(a => a.nouvelle);
@@ -318,7 +332,13 @@ const render = () => {
       <div class="grid">${G.slice(0, lim).map(carte).join('')}</div>
       ${G.length > lim ? `<button class="chip more" data-plus="${c}">Afficher les ${G.length - lim} autres</button>` : ''}</section>`;
   }).join('');
-  document.getElementById('listes').innerHTML = html || '<p class="empty">Aucune annonce pour ces filtres.</p>';
+  document.getElementById('listes').innerHTML = html || `<p class="empty">${st.vue === 'masq' ? 'Aucune annonce masquée : le bouton 🗑 d’une vignette la range ici.' : 'Aucune annonce pour ces filtres.'}</p>`;
+};
+const maj = () => {
+  document.getElementById('chip-fav').textContent = `★ Mes favoris (${sel.fav.size})`;
+  document.getElementById('chip-masq').textContent = `🗑 Masquées (${sel.masq.size})`;
+  entete(); render(); draw();
+  const fa = panel.querySelector('[data-acts]'); if (fa && !modal.hidden) fa.innerHTML = actes(D.find(d => d.id === fa.dataset.acts) || {}, true);
 };
 const syncChips = () => document.querySelectorAll('[data-vue]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vue === st.vue));
 document.querySelectorAll('[data-vue]').forEach(b => b.addEventListener('click', () => { st.vue = b.dataset.vue; syncChips(); render(); }));
@@ -335,24 +355,17 @@ document.getElementById('listes').addEventListener('click', async e => {
     const img = g.querySelector('img'); img.src = a.photos[i]; img.alt = `Photo ${i + 1} de l'annonce`;
     g.querySelector('.cpt').textContent = `${i + 1} / ${n}`; return;
   }
-  const b = e.target.closest('[data-star]'); if (!b || !dbRef || b.disabled) return;
-  const id = b.dataset.star, on = !favs.has(id); b.disabled = true;
-  const avant = new Set(favs); on ? favs.add(id) : favs.delete(id); render();
-  try { const ref = dbRef.collection('favoris').doc(id); on ? await ref.set({le: new Date().toISOString()}) : await ref.delete(); }
-  catch (err) { favs = avant; render(); alerte('Impossible d’enregistrer : seul le propriétaire de la page peut marquer des favoris.'); }
+  const b = e.target.closest('[data-sel]'); if (b) basculer(b.dataset.sel, b.dataset.id);
 });
+const basculer = async (t, id) => {
+  if (!store || !id) return;
+  const on = !sel[t].has(id);
+  on ? sel[t].add(id) : sel[t].delete(id); maj();
+  if (t === 'masq' && on) alerte('Annonce masquée : retrouve-la dans l’onglet « 🗑 Masquées ».');
+  try { await store.basculer(t, id, on); }
+  catch (err) { on ? sel[t].delete(id) : sel[t].add(id); maj(); alerte(store.refus); }
+};
 const alerte = t => { let n = document.getElementById('toast'); if (!n) { n = document.createElement('div'); n.id = 'toast'; n.style.cssText = 'position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-size:14px;z-index:9;max-width:90vw'; document.body.appendChild(n); } n.textContent = t; n.hidden = false; setTimeout(() => n.hidden = true, 4000); };
-document.body.classList.add('nodb');
-(async () => {
-  try {
-    const db = await window.claude?.use?.('db'); if (!db) return;
-    dbRef = db; document.body.classList.remove('nodb');
-    db.collection('favoris').onSnapshot(snap => {
-      favs = new Set(snap.docs.filter(d => d.exists).map(d => d.id));
-      document.getElementById('chip-fav').textContent = `★ Mes favoris (${favs.size})`; render();
-    }, () => {});
-  } catch (e) { /* sans base : pas d'étoiles */ }
-})();
 
 const HYP = JSON.parse(document.getElementById('hyp').textContent);
 const modal = document.getElementById('modal'), panel = document.getElementById('panel');
@@ -415,6 +428,7 @@ const ficheHTML = a => {
     ${(f.drapeaux.length || f.alertes.length || f.manquantes.length) ? `<h4>Points de vigilance</h4><ul class="alist">${[...f.drapeaux.map(x => '🚩 ' + esc(x)), ...f.alertes.map(x => '⚠️ ' + esc(x)), ...(f.manquantes.length ? ['❓ Infos manquantes : ' + esc(f.manquantes.join(', '))] : [])].map(x => `<li>${x}</li>`).join('')}</ul>` : ''}` : '<p>Pas d’analyse (commune sans fiche marché).</p>';
   return `${gal}<div class="mh"><h2>${esc(a.pieces)} p · ${esc(a.surface)} m² · ${esc(a.ville)}</h2><span class="px">${eur(a.prix)}</span></div>
     <div class="loc">${esc(a.quartier || '')}${a.site ? ' · source : ' + esc(a.site) : ''}</div>
+    <div class="acts long" data-acts="${esc(a.id)}" style="margin-top:8px">${actes(a, true)}</div>
     <p style="margin:8px 0 0">${liens}${a.fiche ? ` · <a href="${esc(a.fiche)}" target="_blank" rel="noopener">Fiche d’analyse (GitHub)</a>` : ''}</p>
     <div class="mgrid"><div><h4>Ce que dit l’annonce</h4><table class="kv">${faits}</table>
       ${a.description ? `<h4>Description</h4><div class="desc">${esc(a.description)}</div>` : ''}</div>
@@ -429,6 +443,7 @@ document.getElementById('listes').addEventListener('click', e => {
 document.getElementById('open-calc').addEventListener('click', () => ouvrir(ouvrirCalc({prix: 60000, frais_agence: 0, travaux: 5000, mobilier: 6000, loyer_mensuel: 500, vacance_mois: 1, charges_copro_annuelles: 900, taxe_fonciere_annuelle: 750, apport: null, meuble: true}, 'Calculateur de cash-flow — exemple à modifier')));
 modal.addEventListener('click', e => {
   if (e.target === modal || e.target.closest('#close')) return fermer();
+  const sb = e.target.closest('[data-sel]'); if (sb) return basculer(sb.dataset.sel, sb.dataset.id);
   if (e.target.closest('#reset-calc')) { const c = document.getElementById('calc'); c.outerHTML = calcHTML(calcB, c.querySelector('h4').textContent); recalc(); return; }
   const nv = e.target.closest('[data-nav]');
   if (nv) { const g = nv.closest('[data-gal]'), a = D.find(d => d.id === g.dataset.gal), n = a.photos.length;
@@ -436,6 +451,29 @@ modal.addEventListener('click', e => {
 });
 modal.addEventListener('input', e => { if (!e.target.closest('#calc')) return; if (e.target.dataset.k === 'apport') e.target.dataset.auto = e.target.value === '' ? '1' : '0'; recalc(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) fermer(); });
-render();
+entete(); render();
+document.body.classList.add('nodb');
+const actif = s => { store = s; document.body.classList.remove('nodb'); maj(); };
+const CLE_LOCALE = 'immo-selection';
+const local = () => {
+  try { const s = JSON.parse(localStorage.getItem(CLE_LOCALE) || '{}'); sel.fav = new Set(s.fav || []); sel.masq = new Set(s.masq || []); } catch (e) {}
+  actif({refus: 'Impossible d’enregistrer dans ce navigateur.', basculer: async () => localStorage.setItem(CLE_LOCALE, JSON.stringify({fav: [...sel.fav], masq: [...sel.masq]}))});
+};
+const gsr = window.google && google.script && google.script.run;
+const gs = (fn, ...args) => new Promise((ok, ko) => google.script.run.withSuccessHandler(ok).withFailureHandler(ko)[fn](...args));
+if (gsr) {
+  // Page Google : sélection partagée, gardée par le script (google/page/Code.gs).
+  actif({refus: 'Impossible d’enregistrer : réessaie dans un instant.', basculer: (t, id, on) => gs('basculerSelection', t, id, on)});
+  gs('etatSelection').then(r => { sel.fav = new Set(r.fav || []); sel.masq = new Set(r.masq || []); maj(); }).catch(() => {});
+} else if (window.claude && window.claude.use) {
+  (async () => {
+    let db = null; try { db = await window.claude.use('db'); } catch (e) {}
+    if (!db) return local();
+    const COL = {fav: 'favoris', masq: 'masquees'};
+    actif({refus: 'Impossible d’enregistrer : seul le propriétaire de la page peut modifier la sélection.',
+      basculer: (t, id, on) => { const ref = db.collection(COL[t]).doc(id); return on ? ref.set({le: new Date().toISOString()}) : ref.delete(); }});
+    Object.entries(COL).forEach(([t, c]) => db.collection(c).onSnapshot(snap => { sel[t] = new Set(snap.docs.filter(d => d.exists).map(d => d.id)); maj(); }, () => {}));
+  })();
+} else local();
 }
 </script>

@@ -37,6 +37,18 @@ Google. Elle lit à chaque ouverture la dernière version produite par la veille
 Il n'y a **rien à redéployer** quand les annonces changent : la page relit GitHub à chaque ouverture.
 Seule une modification du script lui-même demande **Déployer → Gérer les déploiements → ✏️ → Nouvelle version**.
 
+## Favoris ★ et annonces masquées 🗑
+
+Chaque vignette (et chaque fiche) a deux boutons : ★ met l'annonce en favori, 🗑 la masque — elle disparaît
+de toutes les listes et ne reste visible que dans l'onglet « 🗑 Masquées » (↩ pour la remettre).
+La sélection est gardée par le script (Propriétés du script, clés `fav:…` et `masq:…`) : elle est **la même
+pour tous ceux qui ouvrent la page** (toi et ton père). L'agent la recopie dans le dépôt à chaque veille
+(`python -m agent selection` → `data/favoris.txt`, `data/masquees.txt`).
+
+**Mettre à jour le script** (à faire une fois quand `Code.gs` change, l'adresse ne change pas) :
+1. script.google.com → le projet → remplacer tout le contenu de `Code.gs` par la nouvelle version → 💾.
+2. **Déployer → Gérer les déploiements** → ✏️ (modifier) → Version : **Nouvelle version** → **Déployer**.
+
 ## « Impossible d'ouvrir le fichier » (Google Drive)
 
 - Adresse d'un déploiement **archivé** : n'utiliser que l'URL du déploiement **Actif** (Gérer les déploiements).

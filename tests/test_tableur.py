@@ -45,3 +45,8 @@ def test_page_sans_revenu_de_l_utilisateur():
     h = hypotheses_page(charger())
     assert "revenu_net_mensuel" not in h and "credits_en_cours_mensuels" not in h
     assert h["taux_credit"] > 0 and "apport_max_par_bien" in h
+
+
+def test_section_masquee_prioritaire():
+    assert section(_a("x", "À visiter"), {"x"}, {"x"}) == "Masquées"
+    assert section(_a("y", "À visiter"), set(), {"x"}) == "À visiter"

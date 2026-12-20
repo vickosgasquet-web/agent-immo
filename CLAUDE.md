@@ -121,6 +121,7 @@ python -m agent verifier-liens  # annonces Orpi/agences disparues (404 ou redire
 python -m agent retraits data/jinka_actives.txt  # marque « retirées » les annonces absentes de la liste Jinka active
 python -m agent partage       # docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans GitHub)
 python -m agent photos        # vignettes data/photos/<id>.jpg (og:image Figaro/Orpi), faites aussi à chaque veille
+python -m agent selection     # recopie favoris ★ / masquées 🗑 de la page Google → data/favoris.txt, data/masquees.txt
 python -m agent dashboard     # régénère dashboard/index.html + partage.html (page Google) + exports sheet.json/tableur.json (publié : https://claude.ai/artifact/J7zQxpa3JyBuAsBvijmzBj)
 ```
 
@@ -176,8 +177,14 @@ python -m agent dashboard     # régénère dashboard/index.html + partage.html 
   sert `dashboard/partage.html` (version sans liens GitHub, régénérée par `run`/`dashboard`) lue sur GitHub à chaque
   visite avec une clé lecture seule (propriété `GITHUB_TOKEN`). Guide : `google/page/LISEZMOI.md`. Les pages ne doivent
   jamais contenir le revenu ni les crédits (`hypotheses_page`, testé).
-- **Favoris ★** : base de l'artefact, collection `favoris` (doc = id d'annonce), lecture pour tous, écriture
-  propriétaire/éditeurs. Lisible par Claude via ArtifactData (`list` sur `favoris`).
+- **Favoris ★ et masquées 🗑** (2026-12-20) : boutons sur chaque vignette et dans la fiche ; une annonce masquée
+  n'apparaît plus que dans l'onglet « 🗑 Masquées » (exclue des KPI, du podium et du graphique). Trois mémoires :
+  artefact claude.ai = base, collections `favoris` et `masquees` (doc = id d'annonce ; lecture pour tous, écriture
+  propriétaire/éditeurs ; lisibles via ArtifactData `list`) ; page Google = propriétés du script (`fav:<id>`,
+  `masq:<id>`, partagées par tous les visiteurs ; `?format=json` les renvoie) ; fichier hors ligne = ce navigateur.
+  `python -m agent selection` recopie la sélection Google dans `data/favoris.txt` et `data/masquees.txt`
+  (adresse dans `config/page_google.txt`) ; l'export tableur range les masquées à part. La veille ne modifie jamais
+  ces sélections.
 
 ## Décisions validées
 

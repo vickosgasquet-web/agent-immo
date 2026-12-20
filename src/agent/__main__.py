@@ -10,6 +10,7 @@ Commandes disponibles (étape 2) :
   retraits   <fichier> : marque retirées les annonces Jinka absentes de la liste active
   opportunites docs/opportunites-dvf.md : où se vendent les biens qui s'autofinanceraient (DVF)
   partage    docs/partage/annonces-<date>.html : page autonome à envoyer (fiches intégrées, sans lien GitHub)
+  selection  recopie favoris ★ / masquées 🗑 de la page Google → data/favoris.txt, data/masquees.txt
   dashboard  régénère dashboard/index.html (+ partage.html pour la page Google) depuis data/annonces.json
   run        analyse data/annonces/*.yaml → fiches/ + data/annonces.json + résumé (dashboard : étape 6)
 """
@@ -124,6 +125,11 @@ def main(argv: list[str]) -> int:
         out = RACINE / "docs" / "opportunites-dvf.md"
         out.write_text(rap_opp(["beziers", "nimes", "lunel"], charger()), encoding="utf-8")
         print(f"Écrit : {out.relative_to(RACINE)}")
+        return 0
+    if cmd == "selection":
+        from agent.selection import synchroniser
+        e = synchroniser()
+        print(f"Page Google : {len(e['fav'])} favoris, {len(e['masq'])} masquées → data/favoris.txt, data/masquees.txt")
         return 0
     if cmd == "partage":
         from agent.dashboard import generer as gen_dash

@@ -137,11 +137,18 @@ def generer(racine: Path = RACINE, partage: bool = False, sortie: Path | None = 
     return out
 
 
-ORDRE_TABLEUR = ["À visiter", "À surveiller", "Opportunités à creuser", "Poubelle", "Non analysée", "Retirée"]
+ORDRE_TABLEUR = ["À visiter", "À surveiller", "Opportunités à creuser", "Poubelle", "Non analysée", "Retirée", "Masquées"]
 
 
-def section(a: dict, favoris: set[str]) -> str:
+def lire_ids(f: Path) -> set[str]:
+    """Liste d'identifiants (un par ligne ou séparés par des blancs) ; fichier absent → vide."""
+    return set(f.read_text(encoding="utf-8").split()) if f.exists() else set()
+
+
+def section(a: dict, favoris: set[str], masquees: set[str] = frozenset()) -> str:
     """Même regroupement que le tableau de bord (fonction groupe du modèle HTML)."""
+    if a["id"] in masquees:
+        return "Masquées"
     c = a["classement"]
     if c == "Poubelle" and ("opportunité" in a["badges"] or a["id"] in favoris):
         return "Opportunités à creuser"
@@ -150,14 +157,14 @@ def section(a: dict, favoris: set[str]) -> str:
 
 def exporter_tableur(d: list[dict], racine: Path = RACINE) -> Path:
     """dashboard/tableur.json : une ligne par annonce, lu par le Google Script (google/Code.gs)."""
-    f = racine / "data" / "favoris.txt"
-    favoris = set(f.read_text(encoding="utf-8").split()) if f.exists() else set()
+    favoris = lire_ids(racine / "data" / "favoris.txt")
+    masquees = lire_ids(racine / "data" / "masquees.txt")
     lignes = []
     for a in d:
         fd = a.get("fd") or {}
         pmax, prix = a.get("pmax"), a["prix"]
         lignes.append({
-            "id": a["id"], "section": section(a, favoris), "favori": a["id"] in favoris,
+            "id": a["id"], "section": section(a, favoris, masquees), "favori": a["id"] in favoris,
             "note": a.get("note"), "ville": a["ville"], "quartier": a.get("quartier"), "titre": a.get("titre"),
             "pieces": a["pieces"], "surface": a["surface"], "prix": prix, "prix_max_cf0": pmax,
             "remise": round(1 - pmax / prix, 3) if pmax and prix else None,
