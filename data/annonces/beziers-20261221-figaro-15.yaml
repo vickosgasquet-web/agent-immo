@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-15
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-105849589.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/OqK0yjOLB7J_d0zHmy-7sC6f6XgKAgMYZifHQ5eA1xkxfdDWBFEhMpRVJduu_0ZOx4VSmXGjPmUzRjOkrNwH6BnRstDsUIlf7OvF=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 34 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 34.0
+  pieces: 2
+  etage: null
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: CAP D'AGDE, Richelieu - Appartement T2 avec loggia dans résidence sécurisée
+    au Cap d'Agde À proximité immédiate de la plage, du port et des commerces, découvrez
+    cet appartement de type 2 d'environ 30 m² situé dans la résidence Les Tenilles
+    au Cap d'Agde. Situé dans une résidence sécurisée avec a
+hypotheses: {}
+evaluation: {}

@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-19
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108806623.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/7ss1RFRhpxSo19ZXTBJLGOLqN9MD-FFYTNlQ831dPVJhA-bKZZJHWaIsZeepANObCpYnY4WYiespkUeMn0Ip9BJbLRg-OlUhi984IA=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 26.4 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89500.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 26.4
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 608.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé au 3ᵉ étage d'une résidence sécurisée sur l'Île des Pêcheurs,
+    découvrez ce charmant studio cabine idéalement agencé pour accueillir confortablement
+    jusqu'à 4 personnes. Laissez-vous séduire par un cadre de vie privilégié entre
+    eau et douceur méditerranéenne, offrant un panorama féerique sur l
+hypotheses: {}
+evaluation: {}

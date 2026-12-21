@@ -1,6 +1,6 @@
 # Appartement 3 pièces 64 m² - Beziers — Béziers
 
-> **À surveiller** · Note **68/100** · Cash-flow après impôt **125 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **À surveiller** · Note **68/100** · Cash-flow après impôt **125 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-111664585.html · id `beziers-20261217-figaro-25`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-25.jpg)

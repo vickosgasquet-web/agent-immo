@@ -1,6 +1,6 @@
 # Appartement 3 pièces 64.28 m² - Béziers — Béziers
 
-> **Poubelle** · Note **32/100** · Cash-flow après impôt **-202 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **Poubelle** · Note **32/100** · Cash-flow après impôt **-202 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t3-beziers-34500-0db7e033-34d0-4f1d-8a1e-c83c9426e679/ · id `beziers-20261216-orpi-07`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-orpi-07.jpg)

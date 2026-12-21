@@ -8,6 +8,7 @@ source:
   - https://immobilier.lefigaro.fr/annonces/annonce-110202567.html
   - https://immobilier.lefigaro.fr/annonces/annonce-110283665.html
   - https://immobilier.lefigaro.fr/annonces/annonce-110704481.html
+  - https://immobilier.lefigaro.fr/annonces/annonce-101737455.html
   photo: https://lh3.googleusercontent.com/RXNimSkuHmtR0fznLUKa4l95VXFvSPutSdz3G9JY1jWSxBvQIKGuoqQ0RlapvA2Fj3ucc0-Qt-y5sJOzkIAGkKQ4tM1T0jJFkugPjg=rw-w940-h605-l80
 faits:
   titre: T2 41,62 m² – proche cathédrale
@@ -15,8 +16,8 @@ faits:
   code_insee: '34032'
   quartier: Cathédrale
   adresse_approx: null
-  lat: null
-  lon: null
+  lat: 43.460754
+  lon: 3.4227753
   prix: 78000.0
   frais_agence_inclus: true
   frais_agence: null

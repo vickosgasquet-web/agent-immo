@@ -1,6 +1,6 @@
 # Appartement 2 pièces 59 m² - Beziers — Béziers
 
-> **À surveiller** · Note **40/100** · Cash-flow après impôt **-17 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **À surveiller** · Note **40/100** · Cash-flow après impôt **-17 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-105783793.html · id `beziers-20261217-figaro-44`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-44.jpg)

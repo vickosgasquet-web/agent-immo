@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-17
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-98361011.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/pVkF-sa6Wa6zujtT8li7h4sJ1V98mv5FyADDcHblEgJkBP0tk_YhvfWXXzJcM-7vQCn31mPqtu1yDydGHBqdIksc-Pb5j_47UqBX9w=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 25 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 65000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 25.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. EXCLUSIVITÉ SOGEPRO – LE CAP D’AGDE – SECTEUR DU MÔLE
+    Idéalement situé au Cap d’Agde, à moins de 5 minutes à pied de la plage du Môle
+    et à deux pas des commerces, découvrez cet agréable STUDIO d’environ 26 m², bénéficiant
+    d’une LOGGIA VITRÉE ET FERMÉE et d’une exposition PLEIN EST. Situé au troi
+hypotheses: {}
+evaluation: {}

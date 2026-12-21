@@ -1,6 +1,6 @@
 # Appartement 2 pièces 48.83 m² - Béziers — Béziers
 
-> **Poubelle** · Note **37/100** · Cash-flow après impôt **-197 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **Poubelle** · Note **37/100** · Cash-flow après impôt **-197 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-93baf5b3-959f-4cbe-aaed-675249e1bb25/ · id `beziers-20261216-orpi-08`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-orpi-08.jpg)

@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-11
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-101219415.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/Qyz7QxSuL0xFZGnlpJdm5bLK3-20gVBHl1djcHdMROF7RZAXSdj3EQpQEj-zhIbFo5Hm976G69iuqJu1dbeQFJusqLXcan_BOvwAZg=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 20.36 m² - Grau d'Agde
+  ville: Grau d'Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.28507
+  lon: 3.4559689
+  prix: 89900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.36
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 529.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Exclusivité. LE GRAU D'AGDE – À 400 M DE LA PLAGE SAINT-VINCENT – STUDIO
+    CABINE AVEC TERRASSE, PARKING PRIVATIF ET PISCINES Venez découvrir ce charmant
+    studio cabine avec terrasse et parking privatif, idéal pour vos vacances en bord
+    de mer ou un investissement locatif ! Situé au 2ᵉ et dernier étage dans la rési
+hypotheses: {}
+evaluation: {}

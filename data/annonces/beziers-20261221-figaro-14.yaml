@@ -1,0 +1,45 @@
+id: beziers-20261221-figaro-14
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107652741.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/kPSDZkNly7EJMqfxqbYmQwGKzq0-4Iku3LhQkDiU5i9cALI2lN25CI6JAtfLNuUXNaPLuUu9zBDqOqvJEXBwJi3MPIo6mHlXnhpamQ=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 33 m² - Portiragnes
+  ville: Portiragnes
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.278164
+  lon: 3.3609376
+  prix: 89000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 33.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: F
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. Iad France - Floriane Couraly vous propose : Coup de
+    cOEur à Portiragnes Plage ! À seulement 200 mètres de la plage, venez découvrir
+    ce superbe T2 de 33 m² situé au 1er et dernier étage d''une petite copropriété
+    calme de 8 lots seulement. Idéalement placé en plein cOEur de la station, ce bien
+    allie c'
+hypotheses: {}
+evaluation: {}

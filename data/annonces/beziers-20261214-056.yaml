@@ -7,6 +7,8 @@ source:
   - https://www.jinka.fr/ad/08b01e92-9bb0-4719-8d7a-63cdcd0a4464
   - https://www.bienici.com/annonce/adapt-immo-340127877
   - https://www.jinka.fr/ad/c8577f98-2aa2-4ad7-ab05-5306d80e8821
+  - https://immobilier.lefigaro.fr/annonces/annonce-107566567.html
+  photo: https://lh3.googleusercontent.com/dTylIQQE4PYwI3kBBoQoff-PFyj4D5DoP7JHc-XFU_RwAt4FtbIdFSG7iWHC78g0UPySgsyzCM-Ella63rrxuLfS87FOUz-of9Cw=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 38 m² - Béziers
   ville: Béziers
@@ -20,7 +22,7 @@ faits:
   frais_agence: null
   surface: 38
   pieces: 2
-  etage: null
+  etage: 2
   ascenseur: true
   dpe: C
   ges: A
@@ -38,8 +40,8 @@ faits:
   type_vente: classique
   occupe: false
   bail_connu: null
-  description: 'T2 au 4e et dernier étage avec ascenseur, résidence de 2009 Annonce d''origine (bienici) : 87 lots,
-    charges annuelles 765 €.'
+  description: 'T2 au 4e et dernier étage avec ascenseur, résidence de 2009 Annonce
+    d''origine (bienici) : 87 lots, charges annuelles 765 €.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

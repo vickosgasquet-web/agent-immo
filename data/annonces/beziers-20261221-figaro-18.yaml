@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-18
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107481081.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/pXCvg9xvIxv-WNoolb7a_OMG_9tAHjrp_KZjZ6jt1d-v3FDRF3tNi5TuXBXc2MLDfswJVFGZWfPDjv6OV0DlGj2fKnZYRbep2RAw4-w=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 26.87 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 87000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 26.87
+  pieces: 2
+  etage: 2
+  ascenseur: null
+  dpe: D
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 767.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Dans le secteur du Centre Port, à deux pas des bateaux, découvrez ce
+    studio avec chambre cabine et loggia intégrée, entièrement rénové. Situé au 2ème
+    étage d'une résidence sécurisée, il vous séduira par sa vue sur le port, offrant
+    un véritable dépaysement. Vous apprécierez la proximité des commerce
+hypotheses: {}
+evaluation: {}

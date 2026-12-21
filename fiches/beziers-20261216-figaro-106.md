@@ -1,6 +1,6 @@
 # Appartement 1 pièces 24 m² - Pezenas — Pezenas
 
-> **Poubelle** · Note **18/100** · Cash-flow après impôt **-254 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **Poubelle** · Note **18/100** · Cash-flow après impôt **-254 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-109098915.html · id `beziers-20261216-figaro-106`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-106.jpg)

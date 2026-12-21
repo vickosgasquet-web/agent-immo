@@ -1,6 +1,6 @@
 # Appartement 2 pièces 59 m² - Pezenas — Pezenas
 
-> **Poubelle** · Note **33/100** · Cash-flow après impôt **-107 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **Poubelle** · Note **33/100** · Cash-flow après impôt **-107 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-107525533.html · id `beziers-20261217-figaro-56`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-56.jpg)

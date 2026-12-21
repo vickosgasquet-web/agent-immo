@@ -1,6 +1,6 @@
 # Appartement 1 pièces 20.5 m² - Valras-Plage — Valras-Plage
 
-> **Poubelle** · Note **14/100** · Cash-flow après impôt **-377 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **Poubelle** · Note **14/100** · Cash-flow après impôt **-377 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-109202283.html · id `beziers-20261217-figaro-62`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-62.jpg)

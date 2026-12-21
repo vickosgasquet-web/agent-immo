@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/b9044481-bebe-4bda-8201-394551076efb
+  - https://immobilier.lefigaro.fr/annonces/annonce-112208985.html
+  photo: https://lh3.googleusercontent.com/kbQvSZibyedgq6yYy8Q-IpebOFlWUhkv3ON1gN_yo5IAJ15HgyaTEHEbl59qM9iXB8uisdodstmlLcPoqFwXbxw4ieYozvBl9dAz=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 48 m² - Béziers
   ville: Béziers
@@ -35,9 +37,10 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
-  bail_connu: locataire en place, loyer 470 € hors charges + 67 € de provisions pour charges
-  description: 'Investissement locatif, bien vendu loué Annonce d''origine (bienici) : vendu loué, loyer 470 € HC
-    + 67 € de provisions, 80 lots.'
+  bail_connu: locataire en place, loyer 470 € hors charges + 67 € de provisions pour
+    charges
+  description: 'Investissement locatif, bien vendu loué Annonce d''origine (bienici)
+    : vendu loué, loyer 470 € HC + 67 € de provisions, 80 lots.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-16
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-102327511.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/ow-6QJD-UBbQfx2eitoeBoahJ8vDqlYvG0AbplnOvXlbvicF1d8t_dYE2aEjP5_RVEIb8LEqz5SRr9eaiesqOnadtvXkqHd9JFFo=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 25 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 84000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 25.0
+  pieces: 1
+  etage: 1
+  ascenseur: true
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: 704.0
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Studio 23 m² – Cap d'Agde – Résidence sécurisée avec piscine Idéalement
+    situé au Cap d'Agde, ce studio de 23 m² se trouve au 1er étage d'une résidence
+    sécurisée avec ascenseur, offrant un cadre de vie agréable et recherché. Vous
+    profiterez d'un emplacement privilégié, à proximité immédiate du port
+hypotheses: {}
+evaluation: {}

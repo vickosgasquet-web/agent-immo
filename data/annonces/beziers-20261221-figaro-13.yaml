@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-13
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-107545755.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/hFExQUhgZBzen-Gg5p2zGTJFIQa6vEwphT0tBkBOtiXaZmzkmUQGXGpmDWyxZpy02-chGjKoQemhhGJBXCQ6AHUkc5JZdQVJeMTXfw=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 24.74 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 85000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 24.74
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Découvrez cet appartement de type studio avec parking collectif sous
+    bail commercial. Composé d''une entrée avec un coin cuisine, un coin salon/chambre
+    donnant sur un balcon et une salle de bains avec WC. Résidence bâtie en 2014,
+    la résidence offre des prestations 4* : piscine, salle de fitness, sa'
+hypotheses: {}
+evaluation: {}

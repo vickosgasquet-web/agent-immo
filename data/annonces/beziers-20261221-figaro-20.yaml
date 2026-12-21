@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-20
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-99486407.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/VsYBwdrY6EbrZjquOk9WpfVKN2te5pIDBgJS_en_v54kjiQuaITrxKD1VOkQk3lWUuzQsaeYVR4j-fv6O5OXSZ8vj4q7P1meV2b7xXw=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 25 m² - Le cap d'agde
+  ville: Le cap d'agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 65900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 25.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'UNIQUEMENT CHEZ SOGEPRO Au cœur du Cap d''Agde, secteur Centre Port,
+    à deux pas des commerces ouverts à l''année. Dans une résidence calme et sécurisée.
+    Au rez-de-chaussée, un STUDIO LOGGIA d''environ 26 m² habitables, exposé SUD-OUEST
+    avec vue sur les jardins. En bon état général, il comprend : - Une'
+hypotheses: {}
+evaluation: {}

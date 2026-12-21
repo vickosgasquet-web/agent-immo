@@ -1,6 +1,6 @@
 # Appartement 4 pièces 102.35 m² - Beziers — Béziers
 
-> **À surveiller** · Note **35/100** · Cash-flow après impôt **-60 €/mois** (LMNP réel) · Analyse du 2026-12-17
+> **À surveiller** · Note **35/100** · Cash-flow après impôt **-60 €/mois** (LMNP réel) · Analyse du 2026-12-21
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-111029549.html · id `beziers-20261216-figaro-36`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-36.jpg)

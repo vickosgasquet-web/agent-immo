@@ -1,0 +1,44 @@
+id: beziers-20261221-figaro-05
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-104557415.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-21'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/yIF7g0Au99qfk8AwQYyhybVqlsu7UrzH-5UdPoXPcyDLkgY4Y82FHR6UdUjr90i86uwt5VYc9SWB-XAgJzwVa7d2joChZUuy4zeD_A=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 30.07 m² - Beziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 55000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 30.07
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Vente Appartement dans la ville de Béziers pour la somme de 55000€.
+    :Immo Fusion vous propose à la vente un appartement au centre-ville,de Béziers
+    pour la somme de 55 000€ Découvrez ce charmant appartement de type T2 offrant
+    un cadre de vie pratique et agréable, idéal pour profiter pleinement de
+hypotheses: {}
+evaluation: {}
