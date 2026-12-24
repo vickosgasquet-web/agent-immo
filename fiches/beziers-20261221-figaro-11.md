@@ -1,6 +1,6 @@
 # Appartement 2 pièces 20.36 m² - Grau d'Agde — Grau d'Agde
 
-> **Poubelle** · Note **20/100** · Cash-flow après impôt **-451 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **20/100** · Cash-flow après impôt **-451 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-101219415.html · id `beziers-20261221-figaro-11`
 
 ![Photo de l'annonce](../data/photos/beziers-20261221-figaro-11.jpg)

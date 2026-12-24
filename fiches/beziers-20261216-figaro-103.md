@@ -1,6 +1,6 @@
 # Appartement 3 pièces 43 m² - Valras-Plage — Valras-Plage
 
-> **Poubelle** · Note **15/100** · Cash-flow après impôt **-310 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **15/100** · Cash-flow après impôt **-310 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-105806167.html · id `beziers-20261216-figaro-103`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-103.jpg)

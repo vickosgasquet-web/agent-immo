@@ -35,6 +35,7 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 413.23
   bail_connu: loyer actuel 413,23 € HC + 55 €/mois de charges locatives
   description: 'T2 de 50,09 m² en rez-de-chaussée d''une résidence sécurisée de 2011 entre centre-ville et Polygone,
     séjour 21,84 m². Annonce d''origine (bienici) : vendu loué 413,23 € HC ; taxe foncière 1 086 € ; charges 768

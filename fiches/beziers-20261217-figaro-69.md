@@ -1,6 +1,6 @@
 # Appartement 1 pièces 20 m² - Agde — Agde
 
-> **Poubelle** · Note **20/100** · Cash-flow après impôt **-348 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **20/100** · Cash-flow après impôt **-348 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-108132735.html · id `beziers-20261217-figaro-69`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-69.jpg)

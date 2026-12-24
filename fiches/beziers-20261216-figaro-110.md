@@ -1,6 +1,6 @@
 # Appartement 1 pièces 23 m² - Le cap d'agde — Le cap d'agde
 
-> **Poubelle** · Note **19/100** · Cash-flow après impôt **-329 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **19/100** · Cash-flow après impôt **-329 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-103407159.html · id `beziers-20261216-figaro-110`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-110.jpg)

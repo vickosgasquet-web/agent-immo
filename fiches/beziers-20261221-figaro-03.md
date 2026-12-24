@@ -1,6 +1,6 @@
 # Appartement 2 pièces 48.93 m² - Beziers — Béziers
 
-> **Poubelle** · Note **24/100** · Cash-flow après impôt **-161 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **24/100** · Cash-flow après impôt **-161 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-112174713.html · id `beziers-20261221-figaro-03`
 
 ![Photo de l'annonce](../data/photos/beziers-20261221-figaro-03.jpg)

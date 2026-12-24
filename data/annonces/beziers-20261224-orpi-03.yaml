@@ -1,0 +1,49 @@
+id: beziers-20261224-orpi-03
+source:
+  url: https://www.orpi.com/annonce-vente-appartement-t1-beziers-34500-545d5566-e115-4ef6-8997-a2cb40787094/
+  site: orpi (veille web)
+  date_vue: '2026-12-24'
+  autres_urls: []
+  photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/545d5566-e115-4ef6-8997-a2cb40787094--35fbd64a-3be4-44df-bd9e-9d68b03a0e57.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=96fe566deb43c07e2c32a06e8eb6cde04a577c0d
+faits:
+  titre: Appartement 1 pièces 20.3 m² - Béziers
+  ville: Béziers
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 15000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 20.3
+  pieces: 1
+  etage: 3
+  ascenseur: false
+  dpe: F
+  ges: null
+  chauffage: individuel électrique
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: 8
+  etat: À rénover
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Appartement À Vendre. Petit studio à rénover – Dernier étage Situé
+    au dernier étage d’une copropriété ancienne sans ascenseur, ce petit studio de
+    20 m² environ offre un potentiel d’aménagement intéressant. Entièrement à rénover,
+    il se compose d’une pièce de vie et d’un espace équipé d’une douche et d’un point
+    d’eau. Les WC sont indépendants et situés sur le palier. Des travaux de rénovation
+    complète sont à prévoir afin d’optimiser les espaces et de créer un intérieur
+    fonctionnel et agréable. Un bien idéal pour la création d’un pied-à-terre ou pour
+    un projet d’investissement, sous réserve de sa conformité aux conditions de mise
+    en location.
+hypotheses: {}
+evaluation: {}

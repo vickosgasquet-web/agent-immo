@@ -1,6 +1,6 @@
 # Appartement 4 pièces 70 m² - Beziers — Béziers
 
-> **Poubelle** · Note **28/100** · Cash-flow après impôt **-189 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **28/100** · Cash-flow après impôt **-189 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-94665743.html · id `beziers-20261216-figaro-79`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-79.jpg)

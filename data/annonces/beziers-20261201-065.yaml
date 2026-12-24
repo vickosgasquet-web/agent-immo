@@ -37,6 +37,7 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 534.18
   bail_connu: loyer mensuel 534,18 € HC (6 410,16 €/an)
   description: 1er étage avec ascenseur ; taxe foncière 1 210 € ; charges 907 €/an ; copropriété de 94 lots.
 hypotheses:

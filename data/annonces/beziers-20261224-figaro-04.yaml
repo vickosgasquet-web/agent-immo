@@ -1,0 +1,45 @@
+id: beziers-20261224-figaro-04
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-111501803.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-24'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/FImdEcmcSNHIhNzceaMDNpZz_DVTmzOjmvpZjPe-10GqbD1fRVSqV4KvknxT4lO5l64bRptPhG-PXPqeKHuqK-7h24Ei9awIo_s_0w=rw-w940-h605-l80
+faits:
+  titre: Appartement 3 pièces 27 m² - Fleury
+  ville: Fleury
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: 43.18614
+  lon: 3.189644
+  prix: 89000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 27.0
+  pieces: 3
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Exclusivité. Iad France - Jérémy Poncelet vous propose : EXCLUSIVITÉ
+    A SAINT PIERRE LA MER - APPARTEMENT - TRÈS BON ÉTAT - LUMINEUX Bénéficiant d''une
+    exposition plein sud, cet appartement à saint pierre la mer, situé en résidence
+    de 2 niveaux, séduit par sa luminosité et sa vue panoramique sur la mer et son
+    tr'
+hypotheses: {}
+evaluation: {}

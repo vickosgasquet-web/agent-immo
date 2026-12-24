@@ -5,6 +5,8 @@ source:
   date_vue: '2026-12-14'
   autres_urls:
   - https://www.jinka.fr/ad/7cc54393-1adf-48b2-b9e4-064cb166e10f
+  - https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-305db576-7873-431a-80c4-df4517920632/
+  photo: https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/305db576-7873-431a-80c4-df4517920632--7447d0c6-402a-4b7f-8afd-799a9e265ae1.jpg?p=estate-v2&ci_url_encoded=1&ci_sign=7ae57baa2ffb4b23870234554ad670c0ab37507d
 faits:
   titre: Appartement 2 pièces 36 m² - Béziers
   ville: Béziers
@@ -13,7 +15,7 @@ faits:
   adresse_approx: null
   lat: 43.3362
   lon: 3.27474
-  prix: 99900
+  prix: 97000.0
   frais_agence_inclus: true
   frais_agence: null
   surface: 36
@@ -32,12 +34,15 @@ faits:
   exterieur: terrasse
   parking: parking
   date_publication: '2026-12-14'
-  historique_prix: []
+  historique_prix:
+  - date: '2026-12-24'
+    prix: 97000.0
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 401.83
   bail_connu: locataire en place, loyer 401,83 € hors charges par mois
-  description: 'Résidence Les Bastides, 1er étage avec ascenseur Annonce d''origine (bienici) : charges annuelles
-    548 €, 89 lots, loyer 401,83 € HC.'
+  description: 'Résidence Les Bastides, 1er étage avec ascenseur Annonce d''origine
+    (bienici) : charges annuelles 548 €, 89 lots, loyer 401,83 € HC.'
 hypotheses:
   loyer: null
   loyer_reference_majore_mensuel: null

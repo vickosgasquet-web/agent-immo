@@ -1,6 +1,6 @@
 # Appartement 4 pièces 80 m² - Beziers — Béziers
 
-> **Poubelle** · Note **29/100** · Cash-flow après impôt **-147 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **29/100** · Cash-flow après impôt **-147 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-94665741.html · id `beziers-20261216-figaro-81`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-81.jpg)

@@ -1,6 +1,6 @@
 # Appartement 3 pièces 33 m² - Le cap d'agde — Le cap d'agde
 
-> **Poubelle** · Note **15/100** · Cash-flow après impôt **-382 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **15/100** · Cash-flow après impôt **-382 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-108926219.html · id `beziers-20261221-figaro-09`
 
 ![Photo de l'annonce](../data/photos/beziers-20261221-figaro-09.jpg)

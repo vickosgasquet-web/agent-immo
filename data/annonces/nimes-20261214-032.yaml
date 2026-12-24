@@ -35,6 +35,7 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 449.74
   bail_connu: loyer hors charges 449,74 € + 40 € de provisions sur charges
   description: 'Deux pièces dans l''Écusson, passage des Marchands Annonce d''origine (bienici) : 43 lots, charges
     annuelles 556 €.'

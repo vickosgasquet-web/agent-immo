@@ -1,6 +1,6 @@
 # Appartement 4 pièces 47 m² - Beziers — Béziers
 
-> **Poubelle** · Note **21/100** · Cash-flow après impôt **-332 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **21/100** · Cash-flow après impôt **-332 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-110128453.html · id `beziers-20261216-figaro-20`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-20.jpg)

@@ -35,6 +35,7 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 534.62
   bail_connu: bail meublé à effet du 15/01/2025, loyer hors charges 534,62 €
   description: 'P2 meublé de 35,68 m² vendu loué, 1er étage sans ascenseur, secteur Hoche : séjour avec cuisine,
     chambre, salle d''eau-WC. Annonce d''origine (courdil) : loyer HC 534,62 €, bail du 15/01/2025 ; petite copropriété

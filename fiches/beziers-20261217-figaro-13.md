@@ -1,6 +1,6 @@
 # Appartement 2 pièces 26.51 m² - Beziers — Béziers
 
-> **Poubelle** · Note **22/100** · Cash-flow après impôt **-210 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **22/100** · Cash-flow après impôt **-210 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-109444127.html · id `beziers-20261217-figaro-13`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-13.jpg)

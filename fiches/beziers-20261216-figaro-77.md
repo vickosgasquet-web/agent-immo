@@ -1,6 +1,6 @@
 # Appartement 3 pièces 45 m² - Beziers — Béziers
 
-> **Poubelle** · Note **19/100** · Cash-flow après impôt **-259 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **19/100** · Cash-flow après impôt **-259 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-94826165.html · id `beziers-20261216-figaro-77`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-77.jpg)

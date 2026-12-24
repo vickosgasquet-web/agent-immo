@@ -3,7 +3,8 @@ source:
   url: https://immobilier.lefigaro.fr/annonces/annonce-112174713.html
   site: figaro immobilier (veille web)
   date_vue: '2026-12-21'
-  autres_urls: []
+  autres_urls:
+  - https://www.orpi.com/annonce-vente-appartement-t2-beziers-34500-0766ccfe-ab5f-4012-ad46-a34aafadd844/
   photo: https://lh3.googleusercontent.com/H3NU0jkEpLyZppdhZojAo3xRXENDhD2Bu2GzGN-lNCDqMJCybHd4DGSe-NspedKw1UO7iSfzzZ9cjXBD8FJ0GC_xoNWyo3oAo1eH2Q=rw-w940-h605-l80
 faits:
   titre: Appartement 2 pièces 48.93 m² - Beziers

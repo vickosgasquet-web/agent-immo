@@ -1,6 +1,6 @@
 # Appartement 3 pièces 27 m² - Béziers — Béziers
 
-> **Poubelle** · Note **27/100** · Cash-flow après impôt **-121 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **27/100** · Cash-flow après impôt **-121 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://www.orpi.com/annonce-vente-appartement-t3-beziers-34500-a089d3a5-7e65-438e-bb23-07fe033927c0/ · id `beziers-20261216-orpi-05`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-orpi-05.jpg)

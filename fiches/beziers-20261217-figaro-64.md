@@ -1,6 +1,6 @@
 # Appartement 2 pièces 28 m² - Le cap d'agde — Le cap d'agde
 
-> **Poubelle** · Note **20/100** · Cash-flow après impôt **-384 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **20/100** · Cash-flow après impôt **-384 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-110471223.html · id `beziers-20261217-figaro-64`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-64.jpg)

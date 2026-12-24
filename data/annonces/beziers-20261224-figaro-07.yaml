@@ -1,0 +1,44 @@
+id: beziers-20261224-figaro-07
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-109721621.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-24'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/28CJGY7vVkDox8ifipDD8hadLNDrudERahZr00PK1Zi8_eU_RTpmY3nHQwvNIl5zasSozjE0l-G1ZXWS6xuyXiCDaTzkLZQZAvU2=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 28 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 89900.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 28.0
+  pieces: 1
+  etage: null
+  ascenseur: true
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: Terrasse
+  parking: true
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: Situé au cœur du secteur très recherché du Capiscol à Agde, découvrez
+    ce studio fonctionnel, prolongé par une agréable terrasse privative. Implanté
+    dans une résidence moderne et sécurisée édifiée en 2012 (normes récentes, parties
+    communes soignées, copropriété saine et bien gérée), ce bien bénéfici
+hypotheses: {}
+evaluation: {}

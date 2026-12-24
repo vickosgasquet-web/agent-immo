@@ -35,6 +35,7 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 698.33
   bail_connu: locataire en place, bail du 07/07/2017, loyer hors charges 698,33 €
   description: 'Deux pièces de 38 m² avec extérieur, résidence Les Hauts de Nîmes Annonce d''origine (courdil) :
     charges de copropriété indiquées 924 €, 876 € et 996 € selon les rubriques (non tranché, laissé null) ; provision

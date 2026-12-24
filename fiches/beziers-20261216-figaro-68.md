@@ -1,6 +1,6 @@
 # Appartement 1 pièces 19.41 m² - Beziers — Béziers
 
-> **Poubelle** · Note **19/100** · Cash-flow après impôt **-144 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **19/100** · Cash-flow après impôt **-144 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-109766137.html · id `beziers-20261216-figaro-68`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-68.jpg)

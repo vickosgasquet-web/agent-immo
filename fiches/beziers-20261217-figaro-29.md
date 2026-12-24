@@ -1,6 +1,6 @@
 # Appartement 3 pièces 36 m² - Agde — Agde
 
-> **Poubelle** · Note **20/100** · Cash-flow après impôt **-360 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **20/100** · Cash-flow après impôt **-360 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-107537767.html · id `beziers-20261217-figaro-29`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-29.jpg)

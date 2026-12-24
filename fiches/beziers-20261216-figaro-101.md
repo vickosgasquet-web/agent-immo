@@ -1,6 +1,6 @@
 # Appartement 1 pièces 22 m² - Agde — Agde
 
-> **Poubelle** · Note **14/100** · Cash-flow après impôt **-332 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **14/100** · Cash-flow après impôt **-332 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-109123731.html · id `beziers-20261216-figaro-101`
 
 ![Photo de l'annonce](../data/photos/beziers-20261216-figaro-101.jpg)

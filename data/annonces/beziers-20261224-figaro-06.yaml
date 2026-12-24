@@ -1,0 +1,44 @@
+id: beziers-20261224-figaro-06
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-108567869.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-24'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/2OkyXMsnb4GOZ0hsl7yNj5zC0CJitFntOqMYdWMaKfHoPzOU0WZ3z13SfS-nRjfly_ydOiPfriXTLU1jweInrDBiuyEBUW_70xaj_w=rw-w940-h605-l80
+faits:
+  titre: Appartement 1 pièces 21 m² - Agde
+  ville: Agde
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 70000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 21.0
+  pieces: 1
+  etage: null
+  ascenseur: null
+  dpe: C
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: false
+  bail_connu: null
+  description: 'Charmant studio de 21m2 avec vue mer, piscine et plages à 5 min. Idéalement
+    situé à deux pas de l''île des Pêcheurs, des plages ''''La Plagette'''' et ''''La
+    Conque'''', ce studio fonctionnel et lumineux est une véritable opportunité !
+    Ce que vous allez adorer : Pièce principale avec cuisine équipée, can'
+hypotheses: {}
+evaluation: {}

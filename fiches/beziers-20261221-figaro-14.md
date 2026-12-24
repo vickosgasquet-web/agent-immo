@@ -1,6 +1,6 @@
 # Appartement 2 pièces 33 m² - Portiragnes — Portiragnes
 
-> **Poubelle** · Note **16/100** · Cash-flow après impôt **-344 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **16/100** · Cash-flow après impôt **-344 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-107652741.html · id `beziers-20261221-figaro-14`
 
 ![Photo de l'annonce](../data/photos/beziers-20261221-figaro-14.jpg)

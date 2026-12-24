@@ -1,6 +1,6 @@
 # Appartement 1 pièces 15.84 m² - Beziers — Béziers
 
-> **Poubelle** · Note **19/100** · Cash-flow après impôt **-291 €/mois** (micro_bic) · Analyse du 2026-12-21
+> **Poubelle** · Note **19/100** · Cash-flow après impôt **-291 €/mois** (micro_bic) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-105398647.html · id `beziers-20261217-figaro-15`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-15.jpg)

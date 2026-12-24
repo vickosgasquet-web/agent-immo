@@ -1,6 +1,6 @@
 # Appartement 3 pièces 55 m² - Vias — Vias
 
-> **Poubelle** · Note **30/100** · Cash-flow après impôt **-243 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **30/100** · Cash-flow après impôt **-243 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-110834917.html · id `beziers-20261217-figaro-27`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-27.jpg)

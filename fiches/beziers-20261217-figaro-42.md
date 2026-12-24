@@ -1,6 +1,6 @@
 # Appartement 3 pièces 40 m² - Beziers — Béziers
 
-> **Poubelle** · Note **53/100** · Cash-flow après impôt **31 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **53/100** · Cash-flow après impôt **31 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-111664577.html · id `beziers-20261217-figaro-42`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-42.jpg)

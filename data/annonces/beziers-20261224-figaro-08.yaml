@@ -1,0 +1,44 @@
+id: beziers-20261224-figaro-08
+source:
+  url: https://immobilier.lefigaro.fr/annonces/annonce-90409757.html
+  site: figaro immobilier (veille web)
+  date_vue: '2026-12-24'
+  autres_urls: []
+  photo: https://lh3.googleusercontent.com/U7sUjAci-FS-6Supq83DulOzrANQPhXlRBrkhrh3VIs9k3gJt6EiJ-eO0FRkOyr_ptn2UDmwxt6JEYgmOq9h70SyUzVwWM3z4kIf=rw-w940-h605-l80
+faits:
+  titre: Appartement 2 pièces 36 m² - Pezenas
+  ville: Pezenas
+  code_insee: '34032'
+  quartier: null
+  adresse_approx: null
+  lat: null
+  lon: null
+  prix: 70000.0
+  frais_agence_inclus: true
+  frais_agence: null
+  surface: 36.0
+  pieces: 2
+  etage: null
+  ascenseur: null
+  dpe: null
+  ges: null
+  chauffage: null
+  charges_copro_annuelles: null
+  taxe_fonciere: null
+  nb_lots: null
+  etat: null
+  travaux_mentionnes: null
+  exposition: null
+  exterieur: null
+  parking: null
+  date_publication: null
+  historique_prix: []
+  type_vente: classique
+  occupe: true
+  bail_connu: vendu loué (loyer non indiqué)
+  description: Pézenas – appartement avec bail en cours, idéal investisseur ! À seulement
+    quelques dizaines de mètres du cœur historique de Pézenas, découvrez ce 2 pièces
+    fonctionnel de 36 m², situé au 1-er étage d’un bel immeuble et vendu en partie
+    meublé .loué 570 € cc Actuellement loué avec bail précaire, gar
+hypotheses: {}
+evaluation: {}

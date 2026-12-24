@@ -37,6 +37,7 @@ faits:
   historique_prix: []
   type_vente: classique
   occupe: true
+  loyer_actuel_hc: 343.04
   bail_connu: loué 343,04 € HC + 40 € de charges
   description: Copropriété de 44 lots ; charges 650 €/an.
 hypotheses:

@@ -1,6 +1,6 @@
 # Appartement 3 pièces 67 m² - Cazouls-lès-Béziers — Cazouls-lès-Béziers
 
-> **Poubelle** · Note **35/100** · Cash-flow après impôt **-178 €/mois** (LMNP réel) · Analyse du 2026-12-21
+> **Poubelle** · Note **35/100** · Cash-flow après impôt **-178 €/mois** (LMNP réel) · Analyse du 2026-12-24
 > Annonce : https://immobilier.lefigaro.fr/annonces/annonce-105727571.html · id `beziers-20261217-figaro-55`
 
 ![Photo de l'annonce](../data/photos/beziers-20261217-figaro-55.jpg)
