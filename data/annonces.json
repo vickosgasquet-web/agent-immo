@@ -1511,7 +1511,7 @@
   "beziers-20261201-031": {
    "analyse": {
     "alertes": [
-     "Vendu loué : loyer réel 53 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
+     "Vendu loué : loyer réel 517 € HC (location nue, donc pas de LMNP tant que le bail court) ; demander bail, date d'échéance, dépôt de garantie, historique de paiement.",
      "Demande quartier non évaluée : 1/5 par défaut.",
      "Centre-ville classé QPV « Centre Ville » sur une grande partie : vérifier si l'adresse est dans le périmètre (sig.ville.gouv.fr)."
     ],
@@ -1519,7 +1519,7 @@
      "info manquante",
      "drapeau rouge"
     ],
-    "cashflow": -597.71,
+    "cashflow": -251.36,
     "classement": "Poubelle",
     "date": "2026-12-24",
     "distance_centre_m": 694,
@@ -1531,11 +1531,11 @@
      "charges de copropriété",
      "taxe foncière"
     ],
-    "loyer_retenu": 53,
+    "loyer_retenu": 517,
     "note": 22.0,
-    "prix_max_cf0": null,
-    "raison": "Cash-flow -598 €/mois après impôt (< −50 €/mois).",
-    "rendement_brut": 0.0067
+    "prix_max_cf0": 42165,
+    "raison": "Cash-flow -251 €/mois après impôt (< −50 €/mois).",
+    "rendement_brut": 0.0654
    },
    "cle": [
     "34032",

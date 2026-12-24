@@ -162,6 +162,8 @@ python -m agent dashboard     # régénère dashboard/index.html + partage.html 
   - 2026-12-17 : la veille tourne désormais dans une session dédiée « Veille immo Béziers (session automatique) »
     (dépôt attaché, droit de push), réveillée lun + jeu 7 h 43 par la tâche planifiée `trig_016hikuN7drHatSCzzbb6iNV` ;
     l'ancienne tâche (`trig_01TWTedArBnwxrFNAvejwf6u`, sessions neuves sans droit de push) est désactivée.
+  - 2026-12-24 : défaut corrigé (testé, `tests/test_bail.py`) : le loyer d'un bail à centimes était mal lu
+    (« 401,83 € » → 83 €) et un loyer annuel pris pour mensuel ; aucun bien n'a changé de classement.
 
 ## Tableau de bord
 

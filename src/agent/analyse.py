@@ -67,6 +67,26 @@ COEF_T4_PLUS = 0.9  # T4+ : grille T3 × 0,9 (peu de demande meublée sur les gr
 SURFACE_PLAUSIBLE = {1: (9, 40), 2: (25, 65), 3: (40, 90), 4: (55, 120)}
 
 
+_MONTANT = re.compile(r"(?<![\d,.])(\d{1,3}(?:[\s\u202f.]\d{3})+|\d+)(?:,(\d{1,2}))?\s*(?:€|euros?)")
+
+
+_PAR_AN = re.compile(r"\s*(?:HC|HT|TTC|CC)?\s*(?:/\s*an\b|par an\b|annuel)", re.I)
+
+
+def _montant_euros(texte: str, mensuel: bool = False) -> float | None:
+    """Premier montant en euros d'un texte français : « 401,83 € » → 401.83, « 6 208,53 € » → 6208.53.
+
+    mensuel=True : un montant annoncé « /an », « par an » ou « annuel » est ramené au mois (÷ 12)."""
+    m = _MONTANT.search(texte)
+    if not m:
+        return None
+    entier = re.sub(r"\D", "", m.group(1))
+    montant = float(f"{entier}.{m.group(2)}" if m.group(2) else entier)
+    if mensuel and _PAR_AN.match(texte, m.end()):
+        montant /= 12
+    return montant
+
+
 def bail_en_cours(f: dict) -> dict | None:
     """Bien vendu loué : loyer HC du bail en cours (faits.loyer_actuel_hc ou texte de faits.bail_connu).
 
@@ -76,8 +96,7 @@ def bail_en_cours(f: dict) -> dict | None:
     texte = str(f.get("bail_connu") or "")
     loyer = f.get("loyer_actuel_hc")
     if loyer is None:
-        m = re.search(r"(\d[\d\s\u202f]*)\s*(?:€|euros?)", texte)
-        loyer = float(re.sub(r"\D", "", m.group(1))) if m else None
+        loyer = _montant_euros(texte, mensuel=True)
     if loyer is None:
         return None
     meuble = f.get("bail_meuble")
